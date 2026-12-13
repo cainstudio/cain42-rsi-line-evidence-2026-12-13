@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-SEQ-2-FAMILY-C",
+ "directory": "CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13",
+ "commit": "be9c41bc3",
+ "verdict": "SEQUENTIAL_FAMILY_C_NOT_SUPPORTED",
+ "flags": {
+  "GATE": true,
+  "Q1": true,
+  "Q2": false,
+  "Q3": true,
+  "Q4": true,
+  "Q5": 1.086
+ },
+ "external_replications": 0,
+ "wall_seconds": 7.99,
+ "prereg_file": "RSI_SEQ2_PREREGISTRATION.json",
+ "prereg_sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
+ },
+ "results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+ "report": "RSI_SEQ2_REPORT.md",
+ "title": "RSI-SEQ-2 \u2014 sequential pruning makes the fewest wrong accepts on family C, but the frozen rule fails on a secondary metric",
+ "report_verdict_line": "",
+ "bundle_files": {
+  "RSI_SEQ2_REPORT.md": {
+   "bytes": 6718,
+   "sha256": "0777ae4d25cee18376d7ef062975817144e1b51b2f0715d7f333acb0117509d6"
+  },
+  "RSI_SEQ2_PREREGISTRATION.json": {
+   "bytes": 2795,
+   "sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 627,
+   "sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
+  },
+  "verify_seq2_offline.py": {
+   "bytes": 5428,
+   "sha256": "4f08440b2a3c842070aa5b37f175c9ae64e69da58f9f30b641192f28c18f9a7e"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1757,
+   "sha256": "60c9200726a3b652ea914d37896dc4b97cefdefad4118423d5edd59c401ed835"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 726,
+   "sha256": "6ebac01877016aec794bee146878a7453478f08caaaea5b465bb12e3a11bb269"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 1889,
+   "sha256": "b236b5a8b44dbbd85a816de9db61c5a129a56ae24e9abedcf9d34516df7b6652"
+  }
+ },
+ "raw_results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+ "raw_results_bytes": 1539775
+}

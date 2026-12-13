@@ -1,0 +1,8 @@
+tasks 480 mean |N| 15.71 rows 4320
+harvest: wrong 104 cex 3109 bands {'n': 3109, 'short': 0.0, 'mid': 0.0, 'long': 1.0}
+prior mean len 60.0 imported 14.15
+rejection {'SHORT': 0.0, 'MID': 0.0, 'LONG': 0.969, 'RAND': 0.917, 'LEN': 0.9741, 'LEN16': 0.9705, 'TRUTHRAND': 0.9313, 'IMPORT_C': 0.8044, 'ORACLE': 0.9972}
+mean probe len {'SHORT': 2.8, 'MID': 6.5, 'LONG': 58.1, 'RAND': 22.4, 'LEN': 60.1, 'LEN16': 61.0, 'TRUTHRAND': 25.6, 'IMPORT_C': 14.3, 'ORACLE': 78.9}
+pairs {'LEN_vs_RAND': (277, 32, '3.72e-50'), 'LEN_vs_MID': (480, 0, '3.2e-145'), 'LEN_vs_LONG': (116, 79, '0.00488'), 'LEN_vs_IMPORT': (372, 5, '2.03e-103'), 'LEN_vs_TRUTH': (247, 37, '1.4e-39'), 'MID_vs_RAND': (0, 480, '1')}
+flags {'GATE': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True} VERDICT LONG_BAND_INDUCED
+PGI4 VERIFIED

@@ -1,0 +1,161 @@
+{
+ "schema": "cain42.rsi_pgi3.band_induction.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-3-BAND-INDUCTION",
+ "prereg_sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2",
+ "rfc3161_verified": true,
+ "wall_seconds": 42.5,
+ "external_replications": 0,
+ "verdict": "BAND_INDUCED_FROM_EXPERIENCE",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "stats": {
+  "n_test": 480,
+  "mean_near_n": 168.67291666666668,
+  "mean_rejection": {
+   "SHORT": 0.0,
+   "RAND": 0.7727468510094994,
+   "MID": 0.8962343643624516,
+   "LONG": 0.2486881813273672,
+   "LEN": 0.8804491596324592,
+   "LEN16": 0.8760372105221598,
+   "TRUTHRAND": 0.7979397891262769,
+   "IMPORT": 0.2758529915230239
+  },
+  "replay_wrong_accepts": {
+   "SHORT": 264,
+   "RAND": 115,
+   "MID": 93,
+   "LONG": 310,
+   "LEN": 101,
+   "LEN16": 96,
+   "TRUTHRAND": 104,
+   "IMPORT": 224
+  },
+  "composition": {
+   "SHORT": {
+    "short": 16.0,
+    "mid": 0.0,
+    "long": 0.0
+   },
+   "RAND": {
+    "short": 5.21875,
+    "mid": 5.43125,
+    "long": 5.35
+   },
+   "MID": {
+    "short": 0.0,
+    "mid": 16.0,
+    "long": 0.0
+   },
+   "LONG": {
+    "short": 0.0,
+    "mid": 0.0,
+    "long": 16.0
+   },
+   "LEN": {
+    "short": 0.08541666666666667,
+    "mid": 13.427083333333334,
+    "long": 2.4875
+   },
+   "LEN16": {
+    "short": 0.03333333333333333,
+    "mid": 12.989583333333334,
+    "long": 2.9770833333333333
+   },
+   "TRUTHRAND": {
+    "short": 4.714583333333334,
+    "mid": 6.660416666666666,
+    "long": 4.625
+   },
+   "IMPORT": {
+    "short": 14.058333333333334,
+    "mid": 0.93125,
+    "long": 1.0104166666666667
+   }
+  },
+  "pairs": {
+   "LEN_vs_RAND": {
+    "b": 307,
+    "c": 30,
+    "p": 2.6591986267974865e-59
+   },
+   "LEN_vs_IMPORT": {
+    "b": 447,
+    "c": 2,
+    "p": 6.949684752825065e-131
+   },
+   "LEN_vs_TRUTHRAND": {
+    "b": 277,
+    "c": 44,
+    "p": 9.193066800917615e-43
+   },
+   "LEN_vs_MID": {
+    "b": 108,
+    "c": 162,
+    "p": 0.9996073073088958
+   },
+   "LEN16_vs_RAND": {
+    "b": 304,
+    "c": 41,
+    "p": 4.550257955588067e-51
+   },
+   "MID_vs_RAND": {
+    "b": 321,
+    "c": 25,
+    "p": 6.012765114471165e-67
+   }
+  },
+  "holm": {
+   "LEN_vs_IMPORT": 2.0849054258475194e-130,
+   "LEN_vs_RAND": 5.318397253594973e-59,
+   "LEN_vs_TRUTHRAND": 9.193066800917615e-43
+  },
+  "harvest": {
+   "train_tasks": 120,
+   "wrong_accepts": 61,
+   "cex_inputs": 987,
+   "len_frac": {
+    "short": 0.002026342451874367,
+    "mid": 0.8520770010131712,
+    "long": 0.1458966565349544,
+    "n": 987
+   },
+   "len16_frac": {
+    "short": 0.0,
+    "mid": 0.8142076502732241,
+    "long": 0.18579234972677597,
+    "n": 183
+   },
+   "truthrand_frac": {
+    "short": 0.29584599797365757,
+    "mid": 0.41742654508611954,
+    "long": 0.2867274569402229,
+    "n": 987
+   }
+  },
+  "scan": {
+   "train_scanned": 580,
+   "test_scanned": 2322
+  }
+ },
+ "omitted_fields": [
+  "harvest_records",
+  "model_calls",
+  "priors",
+  "raw_rows",
+  "rfc3161_tsa",
+  "test_tasks",
+  "train_tasks"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+ "raw_results_bytes": 3168972
+}

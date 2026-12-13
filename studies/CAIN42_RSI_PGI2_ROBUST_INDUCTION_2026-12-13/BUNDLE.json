@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-PGI-2-ROBUST-INDUCTION",
+ "directory": "CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13",
+ "commit": "8a439288f",
+ "verdict": "LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "R": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 204.32,
+ "prereg_file": "RSI_PGI2_PREREGISTRATION.json",
+ "prereg_sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
+ },
+ "results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+ "report": "RSI_PGI2_REPORT.md",
+ "title": "RSI-PGI-2 \u2014 the evaluator can induce the short-input rule from its own harvest (length only)",
+ "report_verdict_line": "**`LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 R \u2705) \u2014 as predicted",
+ "bundle_files": {
+  "RSI_PGI2_REPORT.md": {
+   "bytes": 3371,
+   "sha256": "c6c5293dc3179127bb33dbc7680a242275b53058920db38ffc1147763cfa66b1"
+  },
+  "RSI_PGI2_PREREGISTRATION.json": {
+   "bytes": 5697,
+   "sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 665,
+   "sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
+  },
+  "verify_pgi2_offline.py": {
+   "bytes": 4603,
+   "sha256": "acd2ee466de526d2d61f76fd3c9e26813f9b0ede9a81bc21f348ee7e9ade1788"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1613,
+   "sha256": "21432d9683581cbf793dd961007f3921b72c65efb7d43111ff6b2e5cee0f2e29"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "a3a9cb58dbfa3229a1d2178e84b6e78cc1c186c2de63101684b490e6e6805f8c"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 12251,
+   "sha256": "e75f315d4a9c58014e92e52f6e9596617cf1360f7df6e8a2bff713875939147b"
+  }
+ },
+ "raw_results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+ "raw_results_bytes": 2323935
+}

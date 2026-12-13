@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T04:45:10Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 7,
+ "merkle_root": "34206f5ba55ae60aad5646b2635f71874df72dc50c5b6dd54c7aa8e9922bf305",
+ "files": [
+  {
+   "path": "RSI_HO60_PREREGISTRATION.json",
+   "bytes": 284391,
+   "sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed"
+  },
+  {
+   "path": "RSI_HO60_PREREGISTRATION.tsq",
+   "bytes": 69,
+   "sha256": "ecf213819826f5ec71b125de8e8b27a8542af5e5261b42e123ba5b64edce3060"
+  },
+  {
+   "path": "RSI_HO60_PREREGISTRATION.tsr",
+   "bytes": 6636,
+   "sha256": "a561861e4e2597ed089f8da5dc6e57ee25d520d466f801ca79cc788a851475b6"
+  },
+  {
+   "path": "RSI_HO60_REPORT.md",
+   "bytes": 6501,
+   "sha256": "6c56b954853b2818fceeed671d1af68c575f69993b93ad4f3c2d003192f5b723"
+  },
+  {
+   "path": "RSI_HO60_RESULTS.json",
+   "bytes": 1387782,
+   "sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 903,
+   "sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+  },
+  {
+   "path": "verify_ho60_offline.py",
+   "bytes": 9132,
+   "sha256": "eb8a6059712c846d77ecd9207dd4df3e4b7aca885438645fb58f91e6efc6acf4"
+  }
+ ]
+}

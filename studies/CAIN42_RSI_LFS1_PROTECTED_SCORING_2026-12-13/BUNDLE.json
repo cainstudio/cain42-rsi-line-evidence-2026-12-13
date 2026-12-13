@@ -1,0 +1,61 @@
+{
+ "study_id": "cain42.rsi_lfs1.results.v1",
+ "directory": "CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13",
+ "commit": "c9dd4733c",
+ "verdict": "BENEFIT_GENERALIZES",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "ratio_short": 0.9832775919732442
+ },
+ "external_replications": null,
+ "wall_seconds": 184.6,
+ "prereg_file": "RSI_LFS1_PREREGISTRATION.json",
+ "prereg_sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859",
+ "prereg_sha_match": true,
+ "rfc3161": null,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
+ },
+ "results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+ "report": "RSI_LFS1_REPORT.md",
+ "title": "RSI-LFS-1 \u2014 the HO battery results are not inflated by scoring leakage",
+ "report_verdict_line": "**`BENEFIT_GENERALIZES`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705, ratio 0.98) \u2014 as predicted \u00b7 **External replications: 0** \u00b7 **Model calls: 0**",
+ "bundle_files": {
+  "RSI_LFS1_REPORT.md": {
+   "bytes": 4053,
+   "sha256": "e7bfa07a62d75a92bd1fb8b0818bd19e77855a2c768a5d7f8a13cc570b3d2dbf"
+  },
+  "RSI_LFS1_PREREGISTRATION.json": {
+   "bytes": 4627,
+   "sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 2048,
+   "sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
+  },
+  "verify_lfs1_offline.py": {
+   "bytes": 3276,
+   "sha256": "9b7a05eb64c54990e443e769210f5c04a282a464ba583f8e4212ac25fc00a52b"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 899,
+   "sha256": "f7aa170c18e1a59e1281aac913a0150727b743eae4017fb473314de5695f71ea"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "6222bee032805721033b1da031aa5f074df8c7515304662a793463e04cb0deb0"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 642,
+   "sha256": "f88dc4ead30c47641235d971d2cbf6f55ab5561cf174f5c7da02f84f1a7bf2f0"
+  }
+ },
+ "raw_results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+ "raw_results_bytes": 1204304
+}

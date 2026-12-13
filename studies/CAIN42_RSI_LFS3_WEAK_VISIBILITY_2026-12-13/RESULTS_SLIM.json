@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.rsi_lfs3.weak_visibility.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LFS-3-WEAK-VISIBILITY",
+ "prereg_sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3",
+ "rfc3161_verified": true,
+ "wall_seconds": 245.26,
+ "external_replications": 0,
+ "verdict": "SELECTION_ADDS_VALUE",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "stats": {
+  "n_tasks": 192,
+  "P_wrong": {
+   "BASE": 76,
+   "STATIC_SHORT": 15,
+   "ONLINE": 6,
+   "RAND_LONG": 29
+  },
+  "T_wrong": {
+   "BASE": 89,
+   "STATIC_SHORT": 17,
+   "ONLINE": 9,
+   "RAND_LONG": 44
+  },
+  "P_true": {
+   "BASE": 0.5989583333333334,
+   "STATIC_SHORT": 0.90625,
+   "ONLINE": 0.953125,
+   "RAND_LONG": 0.8385416666666666
+  },
+  "STATIC_vs_BASE": {
+   "b": 61,
+   "c": 0,
+   "p_one_sided": 4.336808689942018e-19
+  },
+  "ONLINE_vs_STATIC": {
+   "b": 12,
+   "c": 3,
+   "p_one_sided": 0.017578125
+  },
+  "ONLINE_vs_RAND": {
+   "b": 26,
+   "c": 3,
+   "p_one_sided": 7.618218660354614e-06
+  },
+  "ONLINE_vs_BASE": {
+   "b": 70,
+   "c": 0,
+   "p_one_sided": 8.470329472543003e-22
+  },
+  "rel_STATIC_vs_BASE": 0.8026315789473684,
+  "rel_ONLINE_vs_STATIC": 0.6,
+  "ops_ratio": 1.9231290018365017,
+  "ops": {
+   "BASE": 2623.3072916666665,
+   "STATIC_SHORT": 4756.473958333333,
+   "ONLINE": 5044.958333333333,
+   "RAND_LONG": 4415.333333333333
+  },
+  "battery_sizes": {
+   "BASE": 0,
+   "STATIC_SHORT": 155,
+   "ONLINE": 123,
+   "RAND_LONG": 123
+  }
+ },
+ "harvested": 123,
+ "omitted_fields": [
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+ "raw_results_bytes": 182377
+}

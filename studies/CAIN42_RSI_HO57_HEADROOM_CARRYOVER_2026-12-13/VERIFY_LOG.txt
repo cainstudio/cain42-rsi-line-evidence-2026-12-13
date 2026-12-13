@@ -1,0 +1,4 @@
+THIN: wrong {'BASE': 100, 'EMPTY': 53, 'CARRY': 22, 'CARRY_RAND': 42}  CARRY<EMPTY b=32 c=1 p=3.96e-09  CARRY<RAND b=25 c=5 p=0.000162
+FULL: wrong {'BASE': 46, 'EMPTY': 40, 'CARRY': 20, 'CARRY_RAND': 38}  CARRY<EMPTY b=20 c=0 p=9.54e-07  CARRY<RAND b=18 c=0 p=3.81e-06
+flags {'GATE': True, 'P1': True, 'P2': True, 'P3': True, 'P4': True, 'G1': True} verdict CARRYOVER_SUPPORTED
+HO57 VERIFIED

@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-LFS-3-WEAK-VISIBILITY",
+ "directory": "CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13",
+ "commit": "f49c313f0",
+ "verdict": "SELECTION_ADDS_VALUE",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 245.26,
+ "prereg_file": "RSI_LFS3_PREREGISTRATION.json",
+ "prereg_sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
+ },
+ "results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+ "report": "RSI_LFS3_REPORT.md",
+ "title": "RSI-LFS-3 \u2014 in a selection-favouring regime, harvested counterexamples beat a static short battery \u2014 but the causal contrast is only marginal",
+ "report_verdict_line": "**`SELECTION_ADDS_VALUE`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705) \u00b7 **attribution `SUGGESTIVE_NOT_CONFIRMED`**",
+ "bundle_files": {
+  "RSI_LFS3_REPORT.md": {
+   "bytes": 6247,
+   "sha256": "400d64301dd29798de7ee41b8a5d59b9a0ef5c628778fc09cf2ab12ff53819f7"
+  },
+  "RSI_LFS3_PREREGISTRATION.json": {
+   "bytes": 3099,
+   "sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 491,
+   "sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
+  },
+  "verify_lfs3_offline.py": {
+   "bytes": 6135,
+   "sha256": "4bca02f90def5cf4dea91a5e336f379b5653e96f9654e1abfd270ec079938b76"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1774,
+   "sha256": "729487e40f319fe344a4618c32100ea4b94298e20eab31666fca8a22c3ed407b"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 736,
+   "sha256": "46469b406d688b3d3ddfa4e2520b46c7b279fa985471f478f55dab918f23942b"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 1822,
+   "sha256": "9234a03867d733dfa028bcd9f128b0dad73cc1cbff7e6987495d5a3e50ef9b95"
+  }
+ },
+ "raw_results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+ "raw_results_bytes": 182377
+}

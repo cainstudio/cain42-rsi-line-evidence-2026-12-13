@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_ho62.nearmiss_battery.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-62-NEARMISS-BATTERY",
+ "prereg_sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2",
+ "rfc3161_verified": true,
+ "external_replications": 0,
+ "verdict": "BAND_EFFECT_ONLY",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": false,
+  "H5": false
+ },
+ "stats": {
+  "ALL": {
+   "n_tasks": 480,
+   "mean_rejection": {
+    "SHORT": 0.0,
+    "MID": 0.884737204300179,
+    "LONG": 0.24361946415230182,
+    "RAND": 0.7707330959512947,
+    "DSB": 0.018454761189314963,
+    "DSBM": 0.01851623115210072,
+    "ORACLE": 0.9709067352434038,
+    "DSB_MID": 0.9139501211790239,
+    "DSB_ML": 0.9197460780109336
+   },
+   "mean_near_n": 177.49166666666667,
+   "median_near_n": 143.0,
+   "mean_select_ops": {
+    "SHORT": 16.0,
+    "MID": 16.0,
+    "LONG": 16.0,
+    "RAND": 16.0,
+    "DSB": 8011.589583333333,
+    "DSBM": 8011.589583333333,
+    "ORACLE": 35047.09375,
+    "DSB_MID": 8011.589583333333,
+    "DSB_ML": 8011.589583333333
+   },
+   "ratio_select_vs_short": {
+    "SHORT": 1.0,
+    "MID": 1.0,
+    "LONG": 1.0,
+    "RAND": 1.0,
+    "DSB": 500.72434895833334,
+    "DSBM": 500.72434895833334,
+    "ORACLE": 2190.443359375,
+    "DSB_MID": 500.72434895833334,
+    "DSB_ML": 500.72434895833334
+   },
+   "replay_wrong_accepts": {
+    "SHORT": 254,
+    "MID": 93,
+    "LONG": 305,
+    "RAND": 106,
+    "DSB": 253,
+    "DSBM": 254,
+    "ORACLE": 131,
+    "DSB_MID": 75,
+    "DSB_ML": 70
+   },
+   "short_nonzero_tasks": 0,
+   "unreachable_frac": 0.029093264756596213,
+   "dsb_composition": {
+    "short": 15.775,
+    "mid": 0.11041666666666666,
+    "long": 0.11458333333333333
+   },
+   "pairs": {
+    "MID_vs_RAND": {
+     "b": 325,
+     "c": 27,
+     "p": 2.239546465238953e-66
+    },
+    "MID_vs_LONG": {
+     "b": 420,
+     "c": 20,
+     "p": 7.251748152919736e-99
+    },
+    "DSB_vs_DSBM": {
+     "b": 3,
+     "c": 5,
+     "p": 0.85546875
+    },
+    "DSB_vs_MID": {
+     "b": 1,
+     "c": 462,
+     "p": 1.0
+    },
+    "DSB_vs_ORACLE": {
+     "b": 0,
+     "c": 469,
+     "p": 1.0
+    },
+    "DSBMID_vs_MID": {
+     "b": 188,
+     "c": 96,
+     "p": 2.5725835855451596e-08
+    },
+    "DSBML_vs_MID": {
+     "b": 191,
+     "c": 100,
+     "p": 5.2482840940446007e-08
+    }
+   }
+  },
+  "HEADROOM": {
+   "n_tasks": 480,
+   "mean_rejection": {
+    "SHORT": 0.0,
+    "MID": 0.884737204300179,
+    "LONG": 0.24361946415230182,
+    "RAND": 0.7707330959512947,
+    "DSB": 0.018454761189314963,
+    "DSBM": 0.01851623115210072,
+    "ORACLE": 0.9709067352434038,
+    "DSB_MID": 0.9139501211790239,
+    "DSB_ML": 0.9197460780109336
+   },
+   "mean_near_n": 177.49166666666667,
+   "median_near_n": 143.0,
+   "mean_select_ops": {
+    "SHORT": 16.0,
+    "MID": 16.0,
+    "LONG": 16.0,
+    "RAND": 16.0,
+    "DSB": 8011.589583333333,
+    "DSBM": 8011.589583333333,
+    "ORACLE": 35047.09375,
+    "DSB_MID": 8011.589583333333,
+    "DSB_ML": 8011.589583333333
+   },
+   "ratio_select_vs_short": {
+    "SHORT": 1.0,
+    "MID": 1.0,
+    "LONG": 1.0,
+    "RAND": 1.0,
+    "DSB": 500.72434895833334,
+    "DSBM": 500.72434895833334,
+    "ORACLE": 2190.443359375,
+    "DSB_MID": 500.72434895833334,
+    "DSB_ML": 500.72434895833334
+   },
+   "replay_wrong_accepts": {
+    "SHORT": 254,
+    "MID": 93,
+    "LONG": 305,
+    "RAND": 106,
+    "DSB": 253,
+    "DSBM": 254,
+    "ORACLE": 131,
+    "DSB_MID": 75,
+    "DSB_ML": 70
+   },
+   "short_nonzero_tasks": 0,
+   "unreachable_frac": 0.029093264756596213,
+   "dsb_composition": {
+    "short": 15.775,
+    "mid": 0.11041666666666666,
+    "long": 0.11458333333333333
+   },
+   "pairs": {
+    "MID_vs_RAND": {
+     "b": 325,
+     "c": 27,
+     "p": 2.239546465238953e-66
+    },
+    "MID_vs_LONG": {
+     "b": 420,
+     "c": 20,
+     "p": 7.251748152919736e-99
+    },
+    "DSB_vs_DSBM": {
+     "b": 3,
+     "c": 5,
+     "p": 0.85546875
+    },
+    "DSB_vs_MID": {
+     "b": 1,
+     "c": 462,
+     "p": 1.0
+    },
+    "DSB_vs_ORACLE": {
+     "b": 0,
+     "c": 469,
+     "p": 1.0
+    },
+    "DSBMID_vs_MID": {
+     "b": 188,
+     "c": 96,
+     "p": 2.5725835855451596e-08
+    },
+    "DSBML_vs_MID": {
+     "b": 191,
+     "c": 100,
+     "p": 5.2482840940446007e-08
+    }
+   }
+  }
+ },
+ "scanned": 2294,
+ "omitted_fields": [
+  "n_tasks",
+  "precompute_seconds",
+  "raw_rows",
+  "rfc3161_tsa",
+  "run_seconds"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+ "raw_results_bytes": 1384837
+}

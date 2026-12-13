@@ -1,0 +1,8 @@
+wrong {'BASE': 114, 'SHORT': 45, 'DSB': 26, 'DSBM': 51, 'RAND': 57, 'LONG': 92}
+true  {'BASE': 209, 'SHORT': 252, 'DSB': 266, 'DSBM': 248, 'RAND': 248, 'LONG': 221}
+DSB<BASE b=88 c=0 p=3.23e-27
+DSB<DSBM b=27 c=2 p=8.12e-07
+DSB<SHORT b=25 c=6 p=0.000439
+compute control: DSB 26 vs DSBM_FITS 54; b=33 c=5 p=2.13e-06
+flags {'E1': True, 'E2': True, 'E3': True, 'E4': True, 'E5': True, 'DISJOINT': True} verdict DISCOVERY_SUPPORTED
+HO61 VERIFIED

@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.rsi_lfs2.within_family.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LFS-2-WITHIN-FAMILY",
+ "prereg_sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576",
+ "rfc3161_verified": true,
+ "wall_seconds": 137.27,
+ "external_replications": 0,
+ "verdict": "PROTECTED_SELF_REPAIR_SUPPORTED",
+ "attribution": "CONTENT_SPECIFIC",
+ "flags": {
+  "GATE": true,
+  "L1": true,
+  "L2": true,
+  "L3": true,
+  "L4": true
+ },
+ "stats": {
+  "n_tasks": 192,
+  "P_wrong": {
+   "BASE": 25,
+   "ONLINE": 3,
+   "RANDACC": 21
+  },
+  "P_true": {
+   "BASE": 0.84375,
+   "ONLINE": 0.953125,
+   "RANDACC": 0.8645833333333334
+  },
+  "T_wrong": {
+   "BASE": 38,
+   "ONLINE": 5,
+   "RANDACC": 33
+  },
+  "online_vs_base": {
+   "b": 22,
+   "c": 0,
+   "p_one_sided": 2.384185791015625e-07
+  },
+  "online_vs_rand": {
+   "b": 20,
+   "c": 2,
+   "p_one_sided": 6.0558319091796875e-05
+  },
+  "T_online_vs_base": {
+   "b": 33,
+   "c": 0,
+   "p_one_sided": 1.1641532182693481e-10
+  },
+  "rel_reduction": 0.88,
+  "T_rel_reduction": 0.868421052631579,
+  "P_true_diff": 0.109375,
+  "ops_ratio": 1.1998174965990698,
+  "ops": {
+   "BASE": 5268.166666666667,
+   "ONLINE": 6320.838541666667,
+   "RANDACC": 5474.942708333333
+  }
+ },
+ "harvested": 53,
+ "omitted_fields": [
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+ "raw_results_bytes": 135908
+}

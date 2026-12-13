@@ -1,0 +1,60 @@
+{
+ "study_id": "RSI-SEQ-3-REPLAY-VALIDATION",
+ "directory": "CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13",
+ "commit": "be9c41bc3",
+ "verdict": "REPLAY_VALIDATED",
+ "flags": {
+  "V1": true,
+  "V2": true,
+  "V3": true,
+  "V4": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 10.45,
+ "prereg_file": "RSI_SEQ3_PREREGISTRATION.json",
+ "prereg_sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "3919a7f68c2f1febce5989f5dcaf15ee1c17905ff6db928d273aa8ccd45f5d57"
+ },
+ "results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+ "report": "RSI_SEQ3_REPORT.md",
+ "title": "RSI-SEQ-3 \u2014 the replay endpoint is exact, but SEQ-2's margin over the band-hinted battery does not replicate",
+ "report_verdict_line": "**`REPLAY_VALIDATED`** (V1 \u2705 V2 \u2705) \u00b7 **SEQ-2 margin: `NOT REPLICATED`** \u00b7 **External replications: 0**",
+ "bundle_files": {
+  "RSI_SEQ3_REPORT.md": {
+   "bytes": 4770,
+   "sha256": "e6392b83b9bf955029bbfa249a5f7b84eacccd3bba438239cc85955e7b82dbff"
+  },
+  "RSI_SEQ3_PREREGISTRATION.json": {
+   "bytes": 2335,
+   "sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 376,
+   "sha256": "3919a7f68c2f1febce5989f5dcaf15ee1c17905ff6db928d273aa8ccd45f5d57"
+  },
+  "verify_seq3_offline.py": {
+   "bytes": 4033,
+   "sha256": "5c67e31fd2d9f182c85c7f5ea00b22373ae0b7d6dc83146ddd47fe09cbdab647"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1613,
+   "sha256": "7d17a5c7b638c08ccdcb14d8ae6f4a422ab555f878b7418709d5bf964d901cb0"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "ed691f33533c5c03156b800b09a2f8dfa06c6f394c7ffa3306ee39b819631d34"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 1233,
+   "sha256": "33d326ba88c25e6ca734a4f729e2c423eee6a9382414be864d3b597efa78cc9f"
+  }
+ },
+ "raw_results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+ "raw_results_bytes": 150525
+}

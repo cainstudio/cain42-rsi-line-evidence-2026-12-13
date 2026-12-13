@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.rsi_lfs1.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859",
+ "wall_seconds": 184.6,
+ "verdict": "BENEFIT_GENERALIZES",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "ratio_short": 0.9832775919732442
+ },
+ "omitted_fields": [
+  "analysis",
+  "carried",
+  "carried_sizes",
+  "model_calls",
+  "rows"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+ "raw_results_bytes": 1204304
+}

@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-PGI-1-PRIOR-INDUCTION",
+ "directory": "CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13",
+ "commit": "119e72a84",
+ "verdict": "PRIOR_NOT_INDUCED",
+ "flags": {
+  "GATE": true,
+  "G1": true,
+  "G2": true,
+  "G3": false,
+  "G4": false
+ },
+ "external_replications": 0,
+ "wall_seconds": 96.47,
+ "prereg_file": "RSI_PGI1_PREREGISTRATION.json",
+ "prereg_sha256": "4bf2d83f7eb7386490e2e11b577e4bd176969353d7a39005374559634ad669fc",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
+ },
+ "results_sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed",
+ "report": "RSI_PGI1_REPORT.md",
+ "title": "RSI-PGI-1 \u2014 a generator induced from the harvest does not beat an uninformed generator",
+ "report_verdict_line": "**`PRIOR_NOT_INDUCED`** (GATE \u2705 G1 \u2705 G2 \u2705 G3 \u274c G4 \u274c) \u2014 my preregistered prediction (all pass) was wrong",
+ "bundle_files": {
+  "RSI_PGI1_REPORT.md": {
+   "bytes": 4220,
+   "sha256": "ad51f32617c974f78da812de43ceca67bd64cadd026cdde041c8736d938ac5f5"
+  },
+  "RSI_PGI1_PREREGISTRATION.json": {
+   "bytes": 4764,
+   "sha256": "4bf2d83f7eb7386490e2e11b577e4bd176969353d7a39005374559634ad669fc"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 641,
+   "sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
+  },
+  "verify_pgi1_offline.py": {
+   "bytes": 4886,
+   "sha256": "4b0b71bd49d5d60352512999909e7082c177b052052d6d98411415712c74501e"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1612,
+   "sha256": "a46875b869ae12766d42bb15680e7426fc71366f3b27f0a62ee543979dbf7672"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "16fa161164f5e16815cb60728ea1d841da2756f8023f1980c8d4b02173265b58"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 8760,
+   "sha256": "351e084417f4f6cb5523203027ecdef2274cd6d79cf21d103da1d3a6abb8b77b"
+  }
+ },
+ "raw_results_sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed",
+ "raw_results_bytes": 1359484
+}

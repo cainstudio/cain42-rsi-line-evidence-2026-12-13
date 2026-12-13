@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rsi_seq3.replay_validation.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-SEQ-3-REPLAY-VALIDATION",
+ "frozen_at": "2026-12-13T12:25:09Z",
+ "question": "Does SEQ-2's replay endpoint (first fit not rejected) agree with the program a real attempt_dsl search accepts on the same task and battery?",
+ "construction": {
+  "family": "C (HO-62 table)",
+  "n_tasks": 96,
+  "seed_base": 72026868,
+  "scanned": 456,
+  "headroom_min_n": 8,
+  "k": 16,
+  "budget": 3200,
+  "search_order": "random.Random('ho62b|order|<key>') on atoms then reducers",
+  "task_splits": "train=checks[:4], test=checks[4:], adv=[], hidden_eval=[]",
+  "battery": "labelled (stratum, idx) from U; UnionBatteryEvaluator"
+ },
+ "arms": [
+  "SHORT",
+  "MID",
+  "RAND",
+  "DSB",
+  "SEQ16"
+ ],
+ "endpoints": {
+  "primary": "accepted-program agreement replay vs search",
+  "secondary": "wrong-accept status agreement",
+  "capability": "wrong accepts under the real search"
+ },
+ "hypotheses": {
+  "V1": "exact accepted-program agreement >= 95% of task-arm pairs",
+  "V2": "wrong-status agreement >= 95%",
+  "V3": "real search: wrong(SEQ16) < wrong(MID)",
+  "V4": "real search: wrong(SEQ16) < wrong(DSB)",
+  "V5": "reported: mean real search ops"
+ },
+ "decision": "REPLAY_VALIDATED iff V1 and V2; REPLAY_INVALID otherwise. V3/V4 decide whether SEQ-2's ordering survives real execution; on REPLAY_INVALID, SEQ-2 is withdrawn as an endpoint artefact.",
+ "prediction": "V1 and V2 pass (the replay mirrors attempt_dsl's criteria); V3 and V4 hold. If V1 fails, the SEQ-2 result is invalid.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724453,
+  "randomness": "3303a5788e5fc012e25a7d2656dc2640c248bdc41aa2280e49deff6e7aa06cb7"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_seq3_replay_validation.py": "86cd45913674e7b1c7eb186eb889ffffe6e08c4c09da0beed2556b802adcf40c",
+  "cain/ho10_power/phase_seq2_family_c.py": "319ff1689d6dd0bc19198abfcdd22a5231c3ac14e0de653151934a4a525e4224",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

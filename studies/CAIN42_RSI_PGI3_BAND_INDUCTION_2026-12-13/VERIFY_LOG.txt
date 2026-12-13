@@ -1,0 +1,21 @@
+PASS prereg_sha256 binds
+PASS 480 test tasks x 8 arms
+PASS rejection identity
+PASS battery size 16, no duplicates
+PASS composition matches battery
+PASS SHORT rejection == 0 everywhere (construction)
+PASS near_n identical across arms
+PASS means recompute
+PASS replay counts recompute
+PASS sign tests recompute
+PASS harvest: counterexamples only on wrong accepts
+PASS truthrand control same size per task
+PASS LEN prior == pooled harvest
+PASS LEN16 prior == first 16 tasks
+PASS TRUTHRAND prior == pooled control
+PASS IMPORT prior == PGI-2 harvest lengths
+PASS flags recompute
+PASS verdict recompute
+PASS status line
+PASS model_calls == 0
+RESULT PASS verdict BAND_INDUCED_FROM_EXPERIENCE

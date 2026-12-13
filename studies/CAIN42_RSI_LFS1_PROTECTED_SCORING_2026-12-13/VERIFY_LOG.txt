@@ -1,0 +1,68 @@
+PASS prereg sha bound
+PASS prereg frozen before results
+PASS A rows use frozen seeds
+PASS row count
+PASS THIN wrong[true_ok][BASE]
+PASS THIN wrong[true_ok][EMPTY]
+PASS THIN wrong[true_ok][CARRY]
+PASS THIN wrong[true_ok][CARRY_LEN]
+PASS THIN wrong[true_ok][CARRY_SHORT]
+PASS THIN wrong[true_ok][CARRY_ALLSHORT]
+PASS THIN wrong[p_ok][BASE]
+PASS THIN wrong[p_ok][EMPTY]
+PASS THIN wrong[p_ok][CARRY]
+PASS THIN wrong[p_ok][CARRY_LEN]
+PASS THIN wrong[p_ok][CARRY_SHORT]
+PASS THIN wrong[p_ok][CARRY_ALLSHORT]
+PASS THIN wrong[oob_ok][BASE]
+PASS THIN wrong[oob_ok][EMPTY]
+PASS THIN wrong[oob_ok][CARRY]
+PASS THIN wrong[oob_ok][CARRY_LEN]
+PASS THIN wrong[oob_ok][CARRY_SHORT]
+PASS THIN wrong[oob_ok][CARRY_ALLSHORT]
+PASS THIN pairs_P BASE
+PASS THIN pairs_truth BASE
+PASS THIN pairs_P CARRY
+PASS THIN pairs_truth CARRY
+PASS THIN pairs_P CARRY_LEN
+PASS THIN pairs_truth CARRY_LEN
+PASS THIN pairs_P CARRY_SHORT
+PASS THIN pairs_truth CARRY_SHORT
+PASS THIN pairs_P CARRY_ALLSHORT
+PASS THIN pairs_truth CARRY_ALLSHORT
+PASS FULL wrong[true_ok][BASE]
+PASS FULL wrong[true_ok][EMPTY]
+PASS FULL wrong[true_ok][CARRY]
+PASS FULL wrong[true_ok][CARRY_LEN]
+PASS FULL wrong[true_ok][CARRY_SHORT]
+PASS FULL wrong[true_ok][CARRY_ALLSHORT]
+PASS FULL wrong[p_ok][BASE]
+PASS FULL wrong[p_ok][EMPTY]
+PASS FULL wrong[p_ok][CARRY]
+PASS FULL wrong[p_ok][CARRY_LEN]
+PASS FULL wrong[p_ok][CARRY_SHORT]
+PASS FULL wrong[p_ok][CARRY_ALLSHORT]
+PASS FULL wrong[oob_ok][BASE]
+PASS FULL wrong[oob_ok][EMPTY]
+PASS FULL wrong[oob_ok][CARRY]
+PASS FULL wrong[oob_ok][CARRY_LEN]
+PASS FULL wrong[oob_ok][CARRY_SHORT]
+PASS FULL wrong[oob_ok][CARRY_ALLSHORT]
+PASS FULL pairs_P BASE
+PASS FULL pairs_truth BASE
+PASS FULL pairs_P CARRY
+PASS FULL pairs_truth CARRY
+PASS FULL pairs_P CARRY_LEN
+PASS FULL pairs_truth CARRY_LEN
+PASS FULL pairs_P CARRY_SHORT
+PASS FULL pairs_truth CARRY_SHORT
+PASS FULL pairs_P CARRY_ALLSHORT
+PASS FULL pairs_truth CARRY_ALLSHORT
+PASS flag GATE
+PASS flag H1
+PASS flag H2
+PASS flag H3
+PASS verdict
+PASS status line
+PASS model calls 0
+VERDICT BENEFIT_GENERALIZES | ALL PASS 0

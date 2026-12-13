@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T04:07:26Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 8,
+ "merkle_root": "a8bd1db1dc25bca5fa7887f68382e021dd95185ddf767aa98e1c78e4d27410e5",
+ "files": [
+  {
+   "path": "RSI_HO57_PILOT.txt",
+   "bytes": 1440,
+   "sha256": "3ad862aa3d7095e43c360a6a3b49aa401443eb633e8365141223eca29f81bec1"
+  },
+  {
+   "path": "RSI_HO57_PREREGISTRATION.json",
+   "bytes": 4297,
+   "sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04"
+  },
+  {
+   "path": "RSI_HO57_PREREGISTRATION.tsq",
+   "bytes": 69,
+   "sha256": "cdbd5b22333b2c159d934bab69c013a65130facf7631550aa6463b9a740089be"
+  },
+  {
+   "path": "RSI_HO57_PREREGISTRATION.tsr",
+   "bytes": 6635,
+   "sha256": "e998348ad5f7231ae92b6e4136f82069bc55d8c8b4ba609efc740944fd992590"
+  },
+  {
+   "path": "RSI_HO57_REPORT.md",
+   "bytes": 3489,
+   "sha256": "4140fa79947711f19789750bd02fdb0488eff9e21eebff20380041f9905ced7b"
+  },
+  {
+   "path": "RSI_HO57_RESULTS.json",
+   "bytes": 669116,
+   "sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 392,
+   "sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+  },
+  {
+   "path": "verify_ho57_offline.py",
+   "bytes": 4129,
+   "sha256": "5b226b23579b9c96609dca95c5910acc9c76a97f2026d7c746fe93115d9c6e5f"
+  }
+ ]
+}

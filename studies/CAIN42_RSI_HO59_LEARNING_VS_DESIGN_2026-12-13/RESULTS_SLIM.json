@@ -1,0 +1,150 @@
+{
+ "schema": "cain42.rsi_ho59.learning_vs_design.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-59-LEARNING-VS-DESIGN",
+ "prereg_sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea",
+ "rfc3161_verified": true,
+ "wall_seconds": 193.65,
+ "external_replications": 0,
+ "verdict": "DESIGN_SUFFICES",
+ "flags": {
+  "GATE": true,
+  "Q0": true,
+  "Q1": false,
+  "Q2": false,
+  "Q3": true
+ },
+ "stats": {
+  "A": {
+   "n_tasks": 384,
+   "wrong": {
+    "BASE": 38,
+    "ONLINE": 30,
+    "STATIC_SHORT": 1,
+    "ONLINE_SHORT": 1
+   },
+   "true": {
+    "BASE": 193,
+    "ONLINE": 198,
+    "STATIC_SHORT": 217,
+    "ONLINE_SHORT": 217
+   },
+   "online_vs_base": {
+    "b": 8,
+    "c": 0,
+    "p_one_sided": 0.00390625
+   },
+   "online_vs_static": {
+    "b": 0,
+    "c": 29,
+    "p_one_sided": 1.0
+   },
+   "static_vs_online": {
+    "b": 29,
+    "c": 0,
+    "p_one_sided": 1.862645149230957e-09
+   },
+   "onlineshort_vs_static": {
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0
+   },
+   "ops_vs_base": {
+    "BASE": 1.0,
+    "ONLINE": 1.020290358701108,
+    "STATIC_SHORT": 1.1388663654967373,
+    "ONLINE_SHORT": 1.1388663654967373
+   }
+  },
+  "B": {
+   "n_tasks": 384,
+   "wrong": {
+    "BASE": 57,
+    "ONLINE": 44,
+    "STATIC_SHORT": 4,
+    "ONLINE_SHORT": 4
+   },
+   "true": {
+    "BASE": 312,
+    "ONLINE": 325,
+    "STATIC_SHORT": 361,
+    "ONLINE_SHORT": 361
+   },
+   "online_vs_base": {
+    "b": 13,
+    "c": 0,
+    "p_one_sided": 0.0001220703125
+   },
+   "online_vs_static": {
+    "b": 0,
+    "c": 40,
+    "p_one_sided": 1.0
+   },
+   "static_vs_online": {
+    "b": 40,
+    "c": 0,
+    "p_one_sided": 9.094947017729282e-13
+   },
+   "onlineshort_vs_static": {
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0
+   },
+   "ops_vs_base": {
+    "BASE": 1.0,
+    "ONLINE": 1.0560748431227895,
+    "STATIC_SHORT": 1.2392064936871778,
+    "ONLINE_SHORT": 1.239221895196834
+   }
+  },
+  "POOLED": {
+   "n_tasks": 768,
+   "wrong": {
+    "BASE": 95,
+    "ONLINE": 74,
+    "STATIC_SHORT": 5,
+    "ONLINE_SHORT": 5
+   },
+   "true": {
+    "BASE": 505,
+    "ONLINE": 523,
+    "STATIC_SHORT": 578,
+    "ONLINE_SHORT": 578
+   },
+   "online_vs_base": {
+    "b": 21,
+    "c": 0,
+    "p_one_sided": 4.76837158203125e-07
+   },
+   "online_vs_static": {
+    "b": 0,
+    "c": 69,
+    "p_one_sided": 1.0
+   },
+   "static_vs_online": {
+    "b": 69,
+    "c": 0,
+    "p_one_sided": 1.6940658945086007e-21
+   },
+   "onlineshort_vs_static": {
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0
+   },
+   "ops_vs_base": {
+    "BASE": 1.0,
+    "ONLINE": 1.0463668050487966,
+    "STATIC_SHORT": 1.2119850372217627,
+    "ONLINE_SHORT": 1.2119962604277612
+   }
+  }
+ },
+ "omitted_fields": [
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+ "raw_results_bytes": 596247
+}

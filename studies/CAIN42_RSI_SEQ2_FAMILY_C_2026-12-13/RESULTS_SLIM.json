@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.rsi_seq2.family_c.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-SEQ-2-FAMILY-C",
+ "prereg_sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528",
+ "rfc3161_verified": true,
+ "wall_seconds": 7.99,
+ "external_replications": 0,
+ "verdict": "SEQUENTIAL_FAMILY_C_NOT_SUPPORTED",
+ "attribution": "NOT_LABEL_EFFICIENT",
+ "flags": {
+  "GATE": true,
+  "Q1": true,
+  "Q2": false,
+  "Q3": true,
+  "Q4": true,
+  "Q5": 1.086
+ },
+ "stats": {
+  "n_tasks": 480,
+  "mean_near": 156.85625,
+  "wrong": {
+   "SHORT": 265,
+   "MID": 92,
+   "LONG": 317,
+   "RAND": 106,
+   "DSB": 257,
+   "DSBM": 262,
+   "SEQ8": 115,
+   "SEQ16": 68,
+   "SEQ_CTRL": 112
+  },
+  "rejection": {
+   "SHORT": 0.0,
+   "MID": 0.894899,
+   "LONG": 0.244829,
+   "RAND": 0.768604,
+   "DSB": 0.024653,
+   "DSBM": 0.021499,
+   "SEQ8": 0.750145,
+   "SEQ16": 0.843222,
+   "SEQ_CTRL": 0.775425
+  },
+  "select_ops": {
+   "SHORT": 16.0,
+   "MID": 16.0,
+   "LONG": 16.0,
+   "RAND": 16.0,
+   "DSB": 8000.5,
+   "DSBM": 8000.5,
+   "SEQ8": 8772.7,
+   "SEQ16": 8692.5,
+   "SEQ_CTRL": 8692.5
+  },
+  "Q1": {
+   "b": 195,
+   "c": 6,
+   "p_one_sided": 2.726052930136477e-50
+  },
+  "Q3": {
+   "b": 61,
+   "c": 17,
+   "p_one_sided": 2.8318698127091183e-07
+  },
+  "Q4": {
+   "b": 156,
+   "c": 14,
+   "p_one_sided": 8.168446556836889e-32
+  },
+  "rej_SEQ_minus_MID": -0.051676551268291404,
+  "cost_x_seq_vs_dsb": 1.0864979441335545,
+  "mean_steps": 3.7645833333333334,
+  "mean_V_final": 11.372916666666667
+ },
+ "tasks": 480,
+ "scanned": 2341,
+ "seed_base": 70050342,
+ "omitted_fields": [
+  "precompute_seconds",
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+ "raw_results_bytes": 1539775
+}

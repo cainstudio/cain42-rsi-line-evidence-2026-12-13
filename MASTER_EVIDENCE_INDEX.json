@@ -1,0 +1,2632 @@
+{
+ "schema": "cain42.master_evidence_index.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-13T12:30:16Z",
+ "scope": "Every CAIN42_RSI_* study directory that contains a results JSON. Includes failed, partial and negative studies.",
+ "definitions": {
+  "internal_merkle_seal": "RFC-6962-style manifest inside the study directory; integrity of recorded evidence, not external review.",
+  "offline_verifier": "zero-CAIN-import script that recomputes the study's statistics from raw rows.",
+  "external_replication": "an unaffiliated third party re-ran the experiment. Invitations and internal re-runs do NOT count."
+ },
+ "summary": {
+  "studies": 109,
+  "with_prereg_sha_match": 83,
+  "with_merkle_seal": 83,
+  "with_offline_verifier_pass": 37,
+  "claiming_external_replication": 0,
+  "verdict_counts": {
+   "NONE": 2,
+   "TRANSFER_SUPPORTED": 2,
+   "PARTIAL": 2,
+   "PRIOR_5DOM_REPL_SUPPORTED": 1,
+   "EFT_DEPLOYMENT_NOT_SUPPORTED": 1,
+   "CORRECTED_IDENTIFIABILITY_NOT_CONFIRMED": 1,
+   "SUBSTRATE_IDENTIFIABILITY_NOT_SUPPORTED": 1,
+   "CM_SELECTOR_NOT_REPLICATED": 1,
+   "SUBSTRATE_CANNOT_SUPPORT_SELECTION": 1,
+   "COMPOSITIONAL_SYNTHESIS_NOT_SUPPORTED": 1,
+   "DEPTH3_REPRESENTATION_SUPPORTED": 1,
+   "META_DISCOVERY_ZERO_FP_NOT_SUPPORTED": 1,
+   "META_DISCOVERY_BEATS_PAIR_WITH_FP_PARITY": 1,
+   "POOLED_META_DISCOVERY_NOT_SUPPORTED": 1,
+   "META_DISCOVERS_REPRESENTATION": 1,
+   "PRIMITIVE_CONSTRUCTION_SUPPORTED": 1,
+   "SYNTH_NO_DIAG_SUPPORTED": 1,
+   "AMBIGUITY_NOT_DEMONSTRATED": 1,
+   "NONLINEAR_RECOVERY_AND_AMBIGUITY_DEMONSTRATED": 1,
+   "ACTIVE_DISCRIMINATION_SUPERIOR": 1,
+   "SCALED_ACTIVE_DESIGN_SUPERIOR": 1,
+   "COST_AWARE_SELECTION_NOT_SUPERIOR": 1,
+   "MI_COST_SELECTION_SUPERIOR": 1,
+   "DISCOVERY_DEPENDS_ON_HAND_BUNDLE": 1,
+   "GENERATIONAL_COMPOUNDING_SUPPORTED": 1,
+   "SYNTH_PARAM_INFERENCE_SUPPORTED": 1,
+   "LEARNED_BUNDLES_REPLACE_PRIOR": 1,
+   "GUIDED_CONSTRUCTION_SUPPORTED": 1,
+   "CANDIDATE_GENERATION_SUPPORTED": 1,
+   "CHEAP_SCREEN_SUPPORTED": 1,
+   "UNLABELED_DISCOVERY_NOT_SUPPORTED_PILOT": 1,
+   "RECURSIVE_CONSTRUCTION_NOT_SUPPORTED": 1,
+   "IDENTIFIABILITY_FIRST_SUPPORTED": 1,
+   "PARAM_INVENTION_SUPPORTED": 1,
+   "ACTIVE_PROBING_SUPPORTED": 1,
+   "EVALUATOR_BLIND_SPOT_CONFIRMED \u00b7 REPAIR_NOT_CONFIRMED": 1,
+   "UNKNOWN_READOUT_ACTIVE_SUPPORTED": 1,
+   "ADE_NOT_SUPPORTED \u00b7 COST_OK": 1,
+   "NOISY_COST_AWARE_SUPPORTED": 1,
+   "WITNESS_NOT_EFFICIENT": 1,
+   "INCONCLUSIVE_PILOT": 1,
+   "CONSTRUCTION_NOT_SUPPORTED \u00b7 COST_OK": 1,
+   "RECALL_REPAIR_NOT_SUPPORTED": 1,
+   "PREVALENCE_CHARACTERISED_WARRANTED": 1,
+   "P32_PREFERRED": 1,
+   "BAYES_NOISE_AVERAGING_SUPPORTED": 1,
+   "UNION_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH": 1,
+   "BALANCED_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH \u00b7 RESIDUAL_OK": 1,
+   "CROSSING_NOT_SUPPORTED \u00b7 COST_OK": 1,
+   "UNION_SPEED_SUPPORTED \u00b7 COST_OK \u00b7 SPECIFICITY_OK": 1,
+   "CALIBRATED_EVAL_SUPPORTED \u00b7 COST_OK": 1,
+   "PUBLISHED_CLAIM_ROBUST": 1,
+   "CALIBRATION_CURVE_NOT_SUPPORTED": 1,
+   "TRUTH_REPAIR_SUPPORTED": 1,
+   "P32_NOT_CONFIRMED": 1,
+   "REPLICATED": 1,
+   "GENERALIZED_FULLY": 1,
+   "DEPTH_SCALING_NOT_MONOTONE": 1,
+   "CALIBRATION_DIAL_CONFIRMED": 1,
+   "ADJACENCY_LEAKS": 1,
+   "PRECHECK_VIABLE": 1,
+   "REPLICATES_REPAIRED_TRUTH": 1,
+   "CURRICULUM_PRECHECK_CONFIRMED": 1,
+   "UNION_HARMFUL \u00b7 CRITERION_UNCLEAR": 1,
+   "ACTIVE_PRECHECK_NOT_POWERED": 1,
+   "ADAPTIVE_ESCALATION_NOT_SUPPORTED": 1,
+   "TERMINAL_TIEBREAK_NOT_SUPPORTED": 1,
+   "SHORT_BUDGET_NOT_SUPPORTED": 1,
+   "ADAPTIVE_LENGTH_NOT_SUPPORTED": 1,
+   "INCONCLUSIVE": 1,
+   "SHORT_SPECIFIC": 1,
+   "CALIBRATION_TRANSFER_SUPPORTED": 1,
+   "BREADTH_MATTERS": 1,
+   "BREADTH_MORE_AT_HIGH_BUDGET": 1,
+   "CEGIS_BATTERY_NOT_SUPPORTED": 1,
+   "CEGIS_BATTERY_SUPPORTED": 1,
+   "ONLINE_SELF_REPAIR_NOT_SUPPORTED": 1,
+   "ONLINE_SELF_REPAIR_SUPPORTED": 1,
+   "ONLINE_SELF_REPAIR_ROBUST": 1,
+   "CARRYOVER_NOT_SUPPORTED": 1,
+   "CARRYOVER_SUPPORTED": 1,
+   "LENGTH_EXPLAINS": 1,
+   "DESIGN_SUFFICES": 1,
+   "STATIC_SHORT_DOMINATES": 1,
+   "DISCOVERY_SUPPORTED": 1,
+   "BAND_EFFECT_ONLY": 1,
+   "CHEAP_DISCOVERY_SUPPORTED": 1,
+   "SEQUENTIAL_LABEL_SAVING_NOT_SUPPORTED": 1,
+   "BAND_DISCOVERY_SUPPORTED": 1,
+   "RSI_HO6_NOT_SUPPORTED": 1,
+   "DEPTH4_NOT_SUPPORTED": 1,
+   "GRADED_TIEBREAK_NOT_SUPPORTED": 1,
+   "BENEFIT_GENERALIZES": 1,
+   "PROTECTED_SELF_REPAIR_SUPPORTED": 1,
+   "SELECTION_ADDS_VALUE": 1,
+   "CLOSED_WORLD_ACTIVE_ROBUST": 1,
+   "NEAR_MISS_NOT_SEVERE": 1,
+   "MODEL_NOT_CALIBRATED": 1,
+   "OBSERVABILITY_MODEL_FAILS": 1,
+   "POINT_MODEL_MISCALIBRATED": 1,
+   "PRIOR_NOT_INDUCED": 1,
+   "LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN": 1,
+   "BAND_INDUCED_FROM_EXPERIENCE": 1,
+   "LONG_BAND_INDUCED": 1,
+   "SEQUENTIAL_FAMILY_C_NOT_SUPPORTED": 1,
+   "REPLAY_VALIDATED": 1
+  }
+ },
+ "studies": [
+  {
+   "study_id": "cain42.rsi.cross_domain_transfer.v1",
+   "directory": "CAIN42_RSI_2026-12-12",
+   "commit": "493730de3",
+   "verdict": null,
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "CAIN_SECOND_ORDER_RSI_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "995640185247b4bc97084bd4eb328847cf614c2a0b39d7e867ebabd967d4172e",
+   "report": "CAIN_GENERATIONAL_INHERITANCE_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-10P-SELECTION-INSTRUMENT-POWER",
+   "directory": "CAIN42_RSI_HO10P_2026-12-12",
+   "commit": "9282e1a0c",
+   "verdict": null,
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 346.02,
+   "prereg_file": "RSI_HO10P_PREREGISTRATION.json",
+   "prereg_sha256": "b9de423c7855ab7c593e1bafd4a16cccd711d42fc3722b9cd4da3a0aec8c3b00",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "431360fa980074558949e79c8ce28b84c6dc6c9ff7420d5cf2982942bea87fe6",
+   "report": "RSI_HO10P_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-11-PRIOR-5DOM-REPL",
+   "directory": "CAIN42_RSI_HO11_2026-12-12",
+   "commit": "84f36d9a9",
+   "verdict": "PRIOR_5DOM_REPL_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "PRIOR_5DOM_PREREGISTRATION.json",
+   "prereg_sha256": "68083e259fe75175db2fb40811875594a8e482d73aefbd5a9265e9d68ca9e512",
+   "prereg_sha_match": false,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "9fbca68390b02ddad56bb1abb3dc17eb53dce904e470fc6f74f3439155d3ec84",
+   "report": "COMPOSITION_PROBE_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-12-EFT-DEPLOYMENT",
+   "directory": "CAIN42_RSI_HO12_2026-12-12",
+   "commit": "5f3aba7cc",
+   "verdict": "EFT_DEPLOYMENT_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 60.69,
+   "prereg_file": "RSI_HO12_PREREGISTRATION.json",
+   "prereg_sha256": "c9504112335dc77b817086aba9b845578a4e3478c2453f60ef04794cf9a25bb5",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "6ca47cfcce07214c95174435fbaf878b934e98a9691500e2a1e348101252da0f",
+   "report": "RSI_HO12_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-10-CORRECTED-CONFIRMATION",
+   "directory": "CAIN42_RSI_HO12_IDENT_HO10_2026-12-12",
+   "commit": "268e7f441",
+   "verdict": "CORRECTED_IDENTIFIABILITY_NOT_CONFIRMED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 82.57,
+   "prereg_file": "RSI_HO10_PREREGISTRATION.json",
+   "prereg_sha256": "602b505e7ad7421d0dc153cb6f2f6643edf807748b1356635bc485d1e0878f72",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "e58ea42dc7a6213f48ab5e0e6cc7a20959cce64f0b537cf24c9a58fabcac4a2d",
+   "report": "RSI_HO9_HO10_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-9-SUBSTRATE-IDENTIFIABILITY",
+   "directory": "CAIN42_RSI_HO12_IDENT_HO9_2026-12-12",
+   "commit": "268e7f441",
+   "verdict": "SUBSTRATE_IDENTIFIABILITY_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 139.68,
+   "prereg_file": "RSI_HO9_PREREGISTRATION.json",
+   "prereg_sha256": "efd785f67ff8fa848c198e884dbce731beb4f517de6ac1311c6fc0cfaacfb0ef",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "42a98d01dae531fc9946114bf1794f9c182146c454d0198456eb46b0c70d129d",
+   "report": "RSI_HO9_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-13A-CM-PRIMARY",
+   "directory": "CAIN42_RSI_HO13A_CM_PRIMARY_2026-12-12",
+   "commit": "76fe27a8d",
+   "verdict": "CM_SELECTOR_NOT_REPLICATED",
+   "flags": {
+    "C1": true,
+    "C2": false
+   },
+   "external_replications": null,
+   "wall_seconds": 55.02,
+   "prereg_file": "RSI_HO13A_PREREGISTRATION.json",
+   "prereg_sha256": "093a314b23a765159acfc28a1fbe7da32fcd31ffcd5dee1feaf160696c414e50",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "a531ab2cc997f1a69e4bec0f7c824675cb22b6dc946ca2bf6f76227e96720621",
+   "report": "RSI_HO13A_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-13B-DIVERSITY-GATE",
+   "directory": "CAIN42_RSI_HO13B_DIVERSITY_2026-12-12",
+   "commit": "76fe27a8d",
+   "verdict": "SUBSTRATE_CANNOT_SUPPORT_SELECTION",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 53.42,
+   "prereg_file": "RSI_HO13B_PREREGISTRATION.json",
+   "prereg_sha256": "cf7cbb66e1e7108bada55f103402edaecb2487585d3467a8021c57283bd9af25",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "7b7db1595553c0c89d281445a3f63d7567ac6c522cea9824985afae2598d6445",
+   "report": "RSI_HO13B_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-13-COMPOSITIONAL-SYNTHESIS",
+   "directory": "CAIN42_RSI_HO13_COMPOSE_2026-12-12",
+   "commit": "2d8999eff",
+   "verdict": "COMPOSITIONAL_SYNTHESIS_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 13.97,
+   "prereg_file": "RSI_HO13_PREREGISTRATION.json",
+   "prereg_sha256": "b6922055b9cc33b35e9b8ebee8aac6d955ee36fb60beca7881faa46bd11c16c3",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "ecbf9b4bd26ae6b2f603bc079f6407320db19c5f64672e090aa8443538ad14f4",
+   "report": "RSI_HO13_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-14-DEPTH3-REPRESENTATION",
+   "directory": "CAIN42_RSI_HO14_DEPTH3_2026-12-12",
+   "commit": "0198dbe24",
+   "verdict": "DEPTH3_REPRESENTATION_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 5.99,
+   "prereg_file": "RSI_HO14_PREREGISTRATION.json",
+   "prereg_sha256": "37b1755b623d397ceb4b953e1a407f77a6db5df3a2d3e38ce7146508b8163e84",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "9c90a1a6d46d4f9d545ebacebbacb54b47ef25c66119e2cb5664152d0cdfc848",
+   "report": "RSI_HO14_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-15-META-DISCOVERS-REPRESENTATION",
+   "directory": "CAIN42_RSI_HO15B_ZERO_FP_2026-12-12",
+   "commit": "148f84970",
+   "verdict": "META_DISCOVERY_ZERO_FP_NOT_SUPPORTED",
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": null,
+   "wall_seconds": 2.67,
+   "prereg_file": "RSI_HO15B_PREREGISTRATION.json",
+   "prereg_sha256": "a4ea94ef04f88e96615c52a61cdbb0b96900c42c6835eccf1f924c50a33ff2f0",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "5a0564afb89598868611846a7444d44228b62328acb1fc44d9aa569af0a82109",
+   "report": "HO15B_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-15-META-DISCOVERS-REPRESENTATION",
+   "directory": "CAIN42_RSI_HO15C_FP_PARITY_2026-12-12",
+   "commit": "68e656f32",
+   "verdict": "META_DISCOVERY_BEATS_PAIR_WITH_FP_PARITY",
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true,
+    "FP_PARITY": true
+   },
+   "external_replications": null,
+   "wall_seconds": 10.7,
+   "prereg_file": "RSI_HO15C_PREREGISTRATION.json",
+   "prereg_sha256": "dbdee57ff8f8458163ce56f84e8a959359093be7df894177db03b38ed1c04c34",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "8c34df656bcfa67f803b154368a0f5e5216f52f70e9c1b686866496650afcb0f",
+   "report": "HO15C_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-15D-POOLED-REPLICATION",
+   "directory": "CAIN42_RSI_HO15D_POOLED_2026-12-12",
+   "commit": "0b2acc2f5",
+   "verdict": "POOLED_META_DISCOVERY_NOT_SUPPORTED",
+   "flags": {
+    "pooled_mean_ge_sesoi": true,
+    "pooled_ci_low_gt_zero": false,
+    "all_beacons_positive": true,
+    "all_loo_positive": false,
+    "fp_parity": false
+   },
+   "external_replications": null,
+   "wall_seconds": 16.97,
+   "prereg_file": "RSI_HO15D_PREREGISTRATION.json",
+   "prereg_sha256": "904a788a19d15bdda161c3cca86251e6e07966b8be6230f984e3881e01b7a57f",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "a9b76497fee5c05f393c2e1b7f6c94c866d3647b79aeeb090cea72ed79833d62",
+   "report": "HO15D_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-15-META-DISCOVERS-REPRESENTATION",
+   "directory": "CAIN42_RSI_HO15_DISCOVERY_2026-12-12",
+   "commit": "96e987521",
+   "verdict": "META_DISCOVERS_REPRESENTATION",
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": null,
+   "wall_seconds": 7.16,
+   "prereg_file": "RSI_HO15_PREREGISTRATION.json",
+   "prereg_sha256": "a16331863c79a6dd7a2a8257f1d99cb3a44ff3baac0d456b879a6fedd9f3c3a8",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "7be87c15ba73d3979c6bbcce80ae324785fd75c42537a8f7921a5bfb24e80d05",
+   "report": "RSI_HO15_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-15-PRIMITIVE-CONSTRUCTION",
+   "directory": "CAIN42_RSI_HO15_PRIMITIVES_2026-12-12",
+   "commit": "962261600",
+   "verdict": "PRIMITIVE_CONSTRUCTION_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 3.17,
+   "prereg_file": "RSI_HO15_PREREGISTRATION.json",
+   "prereg_sha256": "fc3afb66e8b3bce2b66cc8483d27115a2d829f00dd7f8bb73d0ef18776e6e556",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "cbbe6e5998375df7adbce24b7f725f6185882f474c3276e334c19962d5c0428e",
+   "report": "RSI_HO15_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-16B-NODIAG",
+   "directory": "CAIN42_RSI_HO16B_NODIAG_2026-12-12",
+   "commit": "1450bac9f",
+   "verdict": "SYNTH_NO_DIAG_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO16B_PREREGISTRATION.json",
+   "prereg_sha256": "420f720ee97ca1811f018b3b4bf6f986204cf0876cd6acf900c75aa07f6c691c",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "e614adfa517de51f8dc63682e23b4e199f2ff033c0763b63fbd0afab4c196895",
+   "report": "HO16B_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16c.ambiguity.v1",
+   "directory": "CAIN42_RSI_HO16C_AMBIG_2026-12-12",
+   "commit": "510861a1e",
+   "verdict": "AMBIGUITY_NOT_DEMONSTRATED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "96bab63afe570876df1a878976160cb109acae2e519a9ca6acfee2b3a4dbe3f2",
+   "report": "HO16C_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16d.nonlinear.v1",
+   "directory": "CAIN42_RSI_HO16D_NONLINEAR_2026-12-12",
+   "commit": "6c1e8abdc",
+   "verdict": "NONLINEAR_RECOVERY_AND_AMBIGUITY_DEMONSTRATED",
+   "flags": {
+    "nonlinear_recovery": true,
+    "calibrated_ambiguity": true
+   },
+   "external_replications": null,
+   "wall_seconds": 0.25,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "fe2375c96c9fa015adb9c573e95d69c2e3bccffeb28427058a1a5ffe2cee82c5",
+   "report": "HO16D_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16e.active.v1",
+   "directory": "CAIN42_RSI_HO16E_ACTIVE_2026-12-12",
+   "commit": "167f3fb42",
+   "verdict": "ACTIVE_DISCRIMINATION_SUPERIOR",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "580d89613a9d89c40d358d60db8d33331c3b255d9a27b5ba35f5c05c829f36b6",
+   "report": "HO16E_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16f.entropy.v1",
+   "directory": "CAIN42_RSI_HO16F_ENTROPY_2026-12-12",
+   "commit": "ff1b4d973",
+   "verdict": "SCALED_ACTIVE_DESIGN_SUPERIOR",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "172ce6268127861fd808d2e951791371f52d86dd63e7f0b116943f4feb678232",
+   "report": "HO16F_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16g.cost.v1",
+   "directory": "CAIN42_RSI_HO16G_COST_2026-12-12",
+   "commit": "c4df197c4",
+   "verdict": "COST_AWARE_SELECTION_NOT_SUPERIOR",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "78d671a7d8808f42b707336d574e25e80986b7dcf2f7b188a204a08ab307aa6d",
+   "report": "HO16G_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho16h.mi.v1",
+   "directory": "CAIN42_RSI_HO16H_MI_2026-12-12",
+   "commit": "799ccc9f6",
+   "verdict": "MI_COST_SELECTION_SUPERIOR",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "d58a42ca1d583bcdd58882f160912e05fc25db3420b3d3309badfadf7e27e3d0",
+   "report": "HO16H_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-16-BUNDLE-ABLATION",
+   "directory": "CAIN42_RSI_HO16_BUNDLE_ABLATION_2026-12-12",
+   "commit": "96e987521",
+   "verdict": "DISCOVERY_DEPENDS_ON_HAND_BUNDLE",
+   "flags": {
+    "R1": false,
+    "R2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 2.09,
+   "prereg_file": "RSI_HO16_PREREGISTRATION.json",
+   "prereg_sha256": "0f5ae6187cb0376a27afdda59c233bb6c4ee7dc2473215a311235b4580c8b3b0",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "b32b0a37e04f07d17a23cf9194cd7dfef1b097268f477eb69c52a9996ddd6c7e",
+   "report": "RSI_HO16_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-16-GENERATIONAL-COMPOUNDING",
+   "directory": "CAIN42_RSI_HO16_GENERATIONS_2026-12-12",
+   "commit": "625a7f369",
+   "verdict": "GENERATIONAL_COMPOUNDING_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 4.1,
+   "prereg_file": "RSI_HO16_PREREGISTRATION.json",
+   "prereg_sha256": "fb23d48622828f3aee53118dd11d0988fd0cdf628f1531dbe222738eb8a01463",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "f7c6016b6662efebfd6e7aadcc6eb6a61ae98e0b50c6513d769284a8b1152ad1",
+   "report": "RSI_HO16_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-16-SYNTH",
+   "directory": "CAIN42_RSI_HO16_SYNTH_2026-12-12",
+   "commit": "63ee1138f",
+   "verdict": "SYNTH_PARAM_INFERENCE_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO16_PREREGISTRATION.json",
+   "prereg_sha256": "0597810806c12c3daa081b430032e81230588e50e309dd056e49efe1c29c1453",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "16b5249357bf7589201911b31b4ecb1ce1ea1d765ad4f523f840bb4a9274b6a4",
+   "report": "HO16_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-17-LEARNED-BUNDLES",
+   "directory": "CAIN42_RSI_HO17_LEARNED_BUNDLES_2026-12-12",
+   "commit": "52c70c25f",
+   "verdict": "LEARNED_BUNDLES_REPLACE_PRIOR",
+   "flags": {
+    "P1": true,
+    "P2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 3.95,
+   "prereg_file": "RSI_HO17_PREREGISTRATION.json",
+   "prereg_sha256": "570f76ba78249eee6df5b7b6d68a55fec93db7e8c717e3473462e7c641b62205",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "7a13cc99e3af4a4b11e019eb06be77d9223fd53b01d608fba0fc0c6e7067a54b",
+   "report": "RSI_HO17_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-17-GUIDED-CONSTRUCTION",
+   "directory": "CAIN42_RSI_HO17_VOCAB_2026-12-12",
+   "commit": "1b4191443",
+   "verdict": "GUIDED_CONSTRUCTION_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 1.92,
+   "prereg_file": "RSI_HO17_PREREGISTRATION.json",
+   "prereg_sha256": "08a193b42cf71fa854989d01ab13fd3b1e62a736c4525f1ba2c61160264fcbdd",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "4bcf819e8b78fec9b6e4bde3b7703c042332e9b47016cb6ddc26eed6c74e445d",
+   "report": "RSI_HO17_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-18-CANDIDATE-GENERATION",
+   "directory": "CAIN42_RSI_HO18_CANDGEN_2026-12-12",
+   "commit": "0a5d799e8",
+   "verdict": "CANDIDATE_GENERATION_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 2.89,
+   "prereg_file": "RSI_HO18_PREREGISTRATION.json",
+   "prereg_sha256": "633779e422e7b193dc86abc28e9e65285c1b9ef658671b1225bc4624562c8bca",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "3df085a58ccb937aba15c1fc98204ff90e0cd3b0ff224fdec1034e8f141db95c",
+   "report": "RSI_HO18_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-18-SCREEN-FRONTIER",
+   "directory": "CAIN42_RSI_HO18_SCREEN_FRONTIER_2026-12-12",
+   "commit": "4a49941ab",
+   "verdict": "CHEAP_SCREEN_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 5.16,
+   "prereg_file": "RSI_HO18_PREREGISTRATION.json",
+   "prereg_sha256": "2c7eb56967901f05093f6f26b645bd77b61a058353b8dfa162fc63d15cb68c14",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "9c945ad258575c063ccb50f884afc674af3bb72655583d1781b1050c28b513e2",
+   "report": "RSI_HO18_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho19.pilot.v1",
+   "directory": "CAIN42_RSI_HO19_PILOT_2026-12-12",
+   "commit": "bff9a2bc0",
+   "verdict": "UNLABELED_DISCOVERY_NOT_SUPPORTED_PILOT",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "71d2cfc8d02f5d4c6e5da10bf5e5bae7460dc43e8b39aa8cb0987744b367492b",
+   "report": "RSI_HO19_PILOT_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-19-RECURSIVE-CONSTRUCTION",
+   "directory": "CAIN42_RSI_HO19_RECURSIVE_CONSTRUCTION_2026-12-12",
+   "commit": "bb85b20f5",
+   "verdict": "RECURSIVE_CONSTRUCTION_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 66.42,
+   "prereg_file": "RSI_HO19_PREREGISTRATION.json",
+   "prereg_sha256": "dc2b920ef0b1a3cc4c7083dba8aadcd8f3387cd877f242c01e92cb8fa1afca24",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "176b020643d5bc9345d6b92e667a90e817142a0bfc99528ea6d589a86aced05c",
+   "report": "RSI_HO19_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-20-IDENTIFIABILITY-FIRST",
+   "directory": "CAIN42_RSI_HO20_IDENTIFIABLE_2026-12-12",
+   "commit": "5211a5835",
+   "verdict": "IDENTIFIABILITY_FIRST_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 11.92,
+   "prereg_file": "RSI_HO20_PREREGISTRATION.json",
+   "prereg_sha256": "629fea5c92278d9cac7312ef9657a6c4e7941ff0043227418ada4b1dbaac83aa",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "e6beb58b5542103bb15fecadaf4b1f68e52b7968003dbd5f9b28f92afe825434",
+   "report": "RSI_HO20_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-20-PARAMETER-INVENTION",
+   "directory": "CAIN42_RSI_HO20_PARAM_INVENTION_2026-12-12",
+   "commit": "a80b0b876",
+   "verdict": "PARAM_INVENTION_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 2.67,
+   "prereg_file": "RSI_HO20_PREREGISTRATION.json",
+   "prereg_sha256": "33706aa79284be0ab25fa32a27ac34b437f2761552baedf869978f7e6471682e",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "fdd2f91dc2607790b9b12b04a192ec5abdee404d43c08c2a2808fe4b348cefe3",
+   "report": "RSI_HO20_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-21-ACTIVE-PROBING",
+   "directory": "CAIN42_RSI_HO21_ACTIVE_2026-12-12",
+   "commit": "e560aff0c",
+   "verdict": "ACTIVE_PROBING_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 1.42,
+   "prereg_file": "RSI_HO21_PREREGISTRATION.json",
+   "prereg_sha256": "48d780e14f2d815fb2e89ca55151052407c5a476edb607c93346210384c608ca",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "b16264ccf3c88e895c286057c5bfcebe4579693527d81e9e2ad8a56c69635787",
+   "report": "RSI_HO21_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-21-EVALUATOR-SHIFT-AUDIT",
+   "directory": "CAIN42_RSI_HO21_EVALUATOR_AUDIT_2026-12-12",
+   "commit": "306f7e291",
+   "verdict": "EVALUATOR_BLIND_SPOT_CONFIRMED \u00b7 REPAIR_NOT_CONFIRMED",
+   "flags": {
+    "A1": true,
+    "B1": true,
+    "B2": false
+   },
+   "external_replications": null,
+   "wall_seconds": 2.84,
+   "prereg_file": "RSI_HO21_PREREGISTRATION.json",
+   "prereg_sha256": "6ebd69c8f99d40832b3752613b97ecb71bee0760842e0f55fdf6282f05b790c5",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "b2a43b403b2a057f660348fb8a644f223aca1c025e2b042cd90995d0eb0501b4",
+   "report": "RSI_HO21_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-22-UNKNOWN-READOUT",
+   "directory": "CAIN42_RSI_HO22_UNKNOWN_2026-12-12",
+   "commit": "b4d20d68f",
+   "verdict": "UNKNOWN_READOUT_ACTIVE_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 28.13,
+   "prereg_file": "RSI_HO22_PREREGISTRATION.json",
+   "prereg_sha256": "2f816aa9968cd1f96d1cf8da285c846549441f6ca654b9fbb1bde01057674d67",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "2baa54227c0bd0f466b48da119cd868d8abf567b1cb252f42581c9998ab6af08",
+   "report": "RSI_HO22_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-22-WITNESS-REPAIR",
+   "directory": "CAIN42_RSI_HO22_WITNESS_REPAIR_2026-12-12",
+   "commit": "bcd15e642",
+   "verdict": "ADE_NOT_SUPPORTED \u00b7 COST_OK",
+   "flags": {
+    "D1": true,
+    "D2": false,
+    "D3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 3.36,
+   "prereg_file": "RSI_HO22_PREREGISTRATION.json",
+   "prereg_sha256": "8a1429bb34828f87b53035dc3c3359be1fcf21d9d22ce996d824ad7b0ff34956",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "204763bc3af2f78e9a065252f337bbbb8f1bb88225ad92e1e52ac5f3c3f18720",
+   "report": "RSI_HO22_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-23-NOISY-COST",
+   "directory": "CAIN42_RSI_HO23_NOISY_2026-12-12",
+   "commit": "ff255d74e",
+   "verdict": "NOISY_COST_AWARE_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 5.97,
+   "prereg_file": "RSI_HO23_PREREGISTRATION.json",
+   "prereg_sha256": "677522bd77873c7714dbb50527e39b26ee62bb32d47d4aaaf60736e4b9e1559e",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "0a90cd621855df148773af7f2100cb9371f09ba9e2872d104f2781d1be5cf2ac",
+   "report": "RSI_HO23_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-23-QUERY-FRONTIER",
+   "directory": "CAIN42_RSI_HO23_QUERY_FRONTIER_2026-12-12",
+   "commit": "b7df40606",
+   "verdict": "WITNESS_NOT_EFFICIENT",
+   "flags": {
+    "E1": false,
+    "E2": false
+   },
+   "external_replications": null,
+   "wall_seconds": 5.18,
+   "prereg_file": "RSI_HO23_PREREGISTRATION.json",
+   "prereg_sha256": "d59ccd4ca432c3c2888bf0bf22431e296fd9b9038bdb9605db02da697cb37a7b",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "e50ad44999f38bd2b39d11abad07e11d49eeac993c95a51a60c50784043513fb",
+   "report": "RSI_HO23_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho24.pilot.v1",
+   "directory": "CAIN42_RSI_HO24_PILOT_2026-12-12",
+   "commit": "09fec0c8f",
+   "verdict": "INCONCLUSIVE_PILOT",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "eb7d18ace56a09b6ab610352443036402f9b805b56a913e6da3b022b2d551bab",
+   "report": "RSI_HO24_PILOT_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-24-WITNESS-CONSTRUCTION",
+   "directory": "CAIN42_RSI_HO24_WITNESS_CONSTRUCTION_2026-12-12",
+   "commit": "3303ba2eb",
+   "verdict": "CONSTRUCTION_NOT_SUPPORTED \u00b7 COST_OK",
+   "flags": {
+    "W1": false,
+    "W2": false,
+    "W3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 7.29,
+   "prereg_file": "RSI_HO24_PREREGISTRATION.json",
+   "prereg_sha256": "06c71e9a0ebc2ac269e084a56f780a050685248f9e4645df9d1977182022e699",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "84c23bd49081f24c113868d86500c4865a186aa2de8aeb28058a7e9240d44897",
+   "report": "RSI_HO24_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho25b.recall_repair.v1",
+   "directory": "CAIN42_RSI_HO25B_RECALL_2026-12-12",
+   "commit": "ae227fd9f",
+   "verdict": "RECALL_REPAIR_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "0aa9922865cc8465f71c4c0b41fdcece61211c5902cd55623b9649c9ef5ee707",
+   "report": "RECALL_REPAIR_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho25c.prevalence.v1",
+   "directory": "CAIN42_RSI_HO25C_PREVALENCE_2026-12-12",
+   "commit": "e3904bf10",
+   "verdict": "PREVALENCE_CHARACTERISED_WARRANTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "f75c51d6b621038ffb76ff55998010b5c96e7909edf29af6b9f6ff9de0bbaa88",
+   "report": "PREVALENCE_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho25d.endtoend.v1",
+   "directory": "CAIN42_RSI_HO25D_ENDTOEND_2026-12-12",
+   "commit": "3534d4942",
+   "verdict": "P32_PREFERRED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "32fa60ccb65070666df957cebc2509e479ab3f6358f8695c3e7d3c147625a36d",
+   "report": "ENDTOEND_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-25-BAYES-NOISE",
+   "directory": "CAIN42_RSI_HO25_BAYES_2026-12-12",
+   "commit": "3bd832cab",
+   "verdict": "BAYES_NOISE_AVERAGING_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 15.32,
+   "prereg_file": "RSI_HO25_PREREGISTRATION.json",
+   "prereg_sha256": "ca493e2fb71b8e4b4e3035dd7d245ea01f25317cb56e7b73a48530613fcd1811",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "b5e271d9ae4673908bc07e406471ffea99f89f921346bc596f0507867cb733e4",
+   "report": "RSI_HO25_EVOLUTION_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-25-UNION-WITNESS",
+   "directory": "CAIN42_RSI_HO25_UNION_WITNESS_2026-12-12",
+   "commit": "14e9bd1fe",
+   "verdict": "UNION_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH",
+   "flags": {
+    "U1": false,
+    "U2": false,
+    "U3": false
+   },
+   "external_replications": null,
+   "wall_seconds": 9.43,
+   "prereg_file": "RSI_HO25_PREREGISTRATION.json",
+   "prereg_sha256": "4c1f61c4c9c4fb244ebbe8d17579021695c20ea28f9fe4fb18d8e4dac81412ed",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "f19dead96201c0b2ed887171e59dbced935a47cff5d0eb22bd43cd2f5c007d44",
+   "report": "RSI_HO25_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-26-BALANCED-WITNESS",
+   "directory": "CAIN42_RSI_HO26_BALANCED_WITNESS_2026-12-12",
+   "commit": "d0bf5f5db",
+   "verdict": "BALANCED_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH \u00b7 RESIDUAL_OK",
+   "flags": {
+    "B1": true,
+    "B2": false,
+    "B3": false,
+    "B4": true
+   },
+   "external_replications": null,
+   "wall_seconds": 7.16,
+   "prereg_file": "RSI_HO26_PREREGISTRATION.json",
+   "prereg_sha256": "2429511dcd3cc1beee8e4b8e8cea8e3d7fca3b1a8e28cc45dd921e54326105c7",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "dcdbba5acce3f4175281cc4a28bc5aa1fb5b28f22ea3b95b3f64520f6cbe7118",
+   "report": "RSI_HO26_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-27-CROSSING-ENDPOINT",
+   "directory": "CAIN42_RSI_HO27_CROSSING_ENDPOINT_2026-12-12",
+   "commit": "05348b65a",
+   "verdict": "CROSSING_NOT_SUPPORTED \u00b7 COST_OK",
+   "flags": {
+    "C1": true,
+    "C2": false,
+    "C3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 12.19,
+   "prereg_file": "RSI_HO27_PREREGISTRATION.json",
+   "prereg_sha256": "fe3d8a63b5b248a8ab6a45d14c19c9ab1614435b5b2f1f93d0a7673a3af9b51d",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "edf1a8d156eb0777f92413784004787cdb999fbbba650e4464d41523998b47e7",
+   "report": "RSI_HO27_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-28-INFORMATIVE-CROSSING",
+   "directory": "CAIN42_RSI_HO28_INFORMATIVE_CROSSING_2026-12-12",
+   "commit": "7f96b0bbb",
+   "verdict": "UNION_SPEED_SUPPORTED \u00b7 COST_OK \u00b7 SPECIFICITY_OK",
+   "flags": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": true
+   },
+   "external_replications": null,
+   "wall_seconds": 47.12,
+   "prereg_file": "RSI_HO28_PREREGISTRATION.json",
+   "prereg_sha256": "a5c0b78d728d987af7883742174cb82994420d7356cf81e97cff0d7792fe61ba",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "44239d7ba3d22fbd507585a823d3d1a1fb0edf3b23b233462657ee8f123a03fc",
+   "report": "RSI_HO28_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-29-CALIBRATED-LOOP",
+   "directory": "CAIN42_RSI_HO29_CALIBRATED_LOOP_2026-12-12",
+   "commit": "d5bdf6130",
+   "verdict": "CALIBRATED_EVAL_SUPPORTED \u00b7 COST_OK",
+   "flags": {
+    "E1": true,
+    "E2": true,
+    "E3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 6.1,
+   "prereg_file": "RSI_HO29_PREREGISTRATION.json",
+   "prereg_sha256": "cff933557f0c0e236059ce22af0921ebcadfe55f37329108bd7947bb8762fbcd",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "478c555aff9d2016197605a365128951fb3f0898ac64b3215f185b77774ba244",
+   "report": "RSI_HO29_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-30-DEPTH4-REAUDIT",
+   "directory": "CAIN42_RSI_HO30_DEPTH4_REAUDIT_2026-12-12",
+   "commit": "be7a539bc",
+   "verdict": "PUBLISHED_CLAIM_ROBUST",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 22.13,
+   "prereg_file": "RSI_HO30_PREREGISTRATION.json",
+   "prereg_sha256": "6af7319aa859411c8c423fede0a8c444354d865bae308b871d78ceabd0c791a0",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "3f1517f9475d359b96b84aa962c60b4a44a8fbb35cce72cdf8b3365940b614d5",
+   "report": "RSI_HO30_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-31-CALIBRATION-CURVE",
+   "directory": "CAIN42_RSI_HO31_CALIBRATION_CURVE_2026-12-12",
+   "commit": "78d0cfd1c",
+   "verdict": "CALIBRATION_CURVE_NOT_SUPPORTED",
+   "flags": {
+    "V1": false,
+    "V2": true,
+    "V3": false
+   },
+   "external_replications": null,
+   "wall_seconds": 12.77,
+   "prereg_file": "RSI_HO31_PREREGISTRATION.json",
+   "prereg_sha256": "1fd360ffc785cf2d4eb9e61911f644bdd9def287316d4dd20bd77595ed12a5bd",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "0ade86189dfd97ce68025df028163ab5e0d02280a613ab4681d0f6efb57e25f9",
+   "report": "RSI_HO31_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-32-TRUTH-REPAIR",
+   "directory": "CAIN42_RSI_HO32_TRUTH_REPAIR_2026-12-12",
+   "commit": "b76e7e1c3",
+   "verdict": "TRUTH_REPAIR_SUPPORTED",
+   "flags": {
+    "T1": true,
+    "T2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 12.73,
+   "prereg_file": "RSI_HO32_PREREGISTRATION.json",
+   "prereg_sha256": "48b907852b7bbd49906ab949bee9f5fef2f4498d74be6bdd455a44b07380c033",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "cec4ec7ac51409563489643fd64b245acbbe8d6ed72bb82080780a40c93b0df9",
+   "report": "RSI_HO32_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho33.recall_gated.v1",
+   "directory": "CAIN42_RSI_HO33_RECALL_GATED_2026-12-12",
+   "commit": "e5aa211ae",
+   "verdict": "P32_NOT_CONFIRMED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "aa5d94580b4076bf91249edae5fb10bbcec4cb77ccbe9505c51ddd2fe5e65a17",
+   "report": "RECALL_GATED_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho34.fresh_replication.v1",
+   "directory": "CAIN42_RSI_HO34_FRESH_REPL_2026-12-12",
+   "commit": "ac401fe03",
+   "verdict": "REPLICATED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "014af1e6920d1cad83c9d095d8626115c05542396654051a7ea6316fc8218d44",
+   "report": "FRESH_REPL_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho35.depth5.v1",
+   "directory": "CAIN42_RSI_HO35_DEPTH5_2026-12-12",
+   "commit": "e58c8530c",
+   "verdict": "GENERALIZED_FULLY",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "3f185c503f9f864ebfa9de1653ff4dac14ec15d28e1cafd5e312aec2dd462721",
+   "report": "DEPTH5_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho36.depth_scaling.v1",
+   "directory": "CAIN42_RSI_HO36_DEPTH_SCALING_2026-12-12",
+   "commit": "e397b5d72",
+   "verdict": "DEPTH_SCALING_NOT_MONOTONE",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "1cd729703407097a693f9b59103ab05b0e8bc5fd6063fa5c95efda8eb40970ea",
+   "report": "DEPTH_SCALING_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho37b.calibration_dial.v1",
+   "directory": "CAIN42_RSI_HO37B_CALIB_DIAL_2026-12-12",
+   "commit": "c811ad3a2",
+   "verdict": "CALIBRATION_DIAL_CONFIRMED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "e389a1e9c0e7225ea456d20d3143e82dfe5eeae083cf9a0b0f98757cd6070043",
+   "report": "CALIB_DIAL_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-37-BEHAVIOURAL-INDEPENDENCE",
+   "directory": "CAIN42_RSI_HO37_BEHAVIOURAL_INDEPENDENCE_2026-12-12",
+   "commit": "e419f3d45",
+   "verdict": "ADJACENCY_LEAKS",
+   "flags": {
+    "V1": true,
+    "V2": false,
+    "V3": true
+   },
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO37_PREREGISTRATION.json",
+   "prereg_sha256": "b1b48197cd308633253808b2d0668271bc50881bebf76e74d5a2e28038917be3",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "74fbb95881523657f52a466c6a9661ecc4b7f60409c45c9e960b3b3afd3ec29b",
+   "report": "RSI_HO37_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho38b.precheck_fn.v1",
+   "directory": "CAIN42_RSI_HO38B_PRECHECK_FN_2026-12-12",
+   "commit": "2090e2f3b",
+   "verdict": "PRECHECK_VIABLE",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "0476aa7ddec63ff874586513deaee8576a19d57aeffc5e1c40d5de9eb3ba99b1",
+   "report": "PRECHECK_FN_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-38-REPAIRED-TRUTH-SPEEDUP",
+   "directory": "CAIN42_RSI_HO38_REPAIRED_TRUTH_SPEEDUP_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "REPLICATES_REPAIRED_TRUTH",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 82.47,
+   "prereg_file": "RSI_HO38_PREREGISTRATION.json",
+   "prereg_sha256": "f6c02c80ceb2ef2e5ece471e28b98b0b47ee6d463b4830e81d5bce0159201a2e",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c83a097f4907300a1c84900be373f056bdd7e97028215ee61514361157bbcb70"
+   },
+   "results_sha256": "ec9bc4ca0f2a491b7e0203a1e17376e4900c375c24110fc12195fa9f9682a0bf",
+   "report": "RSI_HO38_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho39b.curriculum_precheck.v1",
+   "directory": "CAIN42_RSI_HO39B_CURRICULUM_PRECHECK_2026-12-12",
+   "commit": "69f4f9188",
+   "verdict": "CURRICULUM_PRECHECK_CONFIRMED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "0fcb722420063cd48516d29a49ac04730f5fff355f0d3083fa99a8e8f2b2b927",
+   "report": "CURRICULUM_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-39-UNION-ABLATION",
+   "directory": "CAIN42_RSI_HO39_UNION_ABLATION_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "UNION_HARMFUL \u00b7 CRITERION_UNCLEAR",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 45.98,
+   "prereg_file": "RSI_HO39_PREREGISTRATION.json",
+   "prereg_sha256": "8777f039704bbfd6864a9c6e0e58afc8755324622165ada7dd9e888457730b35",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "200ebda5c3494c5c91face1590f541aaa3e20111adb3eee2e3bfbe1d216eb9aa"
+   },
+   "results_sha256": "fa90d5c71ff8a95a7208577daa9fc27f9889c12c213bd324565484bab4271527",
+   "report": "RSI_HO39_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho40b.powered_precheck.v1",
+   "directory": "CAIN42_RSI_HO40B_POWERED_PRECHECK_2026-12-12",
+   "commit": "0759f3ceb",
+   "verdict": "ACTIVE_PRECHECK_NOT_POWERED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": null,
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "8fdf5dce0b020a3e1f912632da17f6f95ba4ee2934e49dabe5e8fb4dd9cfcae1",
+   "report": "POWERED_PRECHECK_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-40-ESCALATE",
+   "directory": "CAIN42_RSI_HO40_ESCALATE_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "ADAPTIVE_ESCALATION_NOT_SUPPORTED",
+   "flags": {
+    "E1": true,
+    "E2": false,
+    "E3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 90.78,
+   "prereg_file": "RSI_HO40_PREREGISTRATION.json",
+   "prereg_sha256": "5766adffdc8b172a9e25d096c3af08b0b5c636d116d174d69b7bb323259799de",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "418f21e92093cfbb8efcb9838c594632568e6d068549ed59c715a0ebf3d739aa"
+   },
+   "results_sha256": "733e14347a4cb262cfff239355a33af921707f5aa05cb52945954a564179bce7",
+   "report": "RSI_HO40_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-41-ESCALATE-SIZE",
+   "directory": "CAIN42_RSI_HO41_ESCALATE_SIZE_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "TERMINAL_TIEBREAK_NOT_SUPPORTED",
+   "flags": {
+    "F1": false,
+    "F2": false,
+    "F3": false
+   },
+   "external_replications": null,
+   "wall_seconds": 46.28,
+   "prereg_file": "RSI_HO41_PREREGISTRATION.json",
+   "prereg_sha256": "976bc3cc472afc72aa81631b2fcbecdb8aff0ebead5a802c0dfda40e17603ff9",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "abf398c550eb86b7a166bd1b48fe082529f42908d72541a5f4f662920e739809"
+   },
+   "results_sha256": "aa648872ec590ae909bb0158e06107f905bb5367044e0eacb670283ee66a1c56",
+   "report": "RSI_HO41_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-42-SHORT-BUDGET",
+   "directory": "CAIN42_RSI_HO42_SHORT_BUDGET_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "SHORT_BUDGET_NOT_SUPPORTED",
+   "flags": {
+    "G1": false,
+    "G2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 45.78,
+   "prereg_file": "RSI_HO42_PREREGISTRATION.json",
+   "prereg_sha256": "2026de6c741a079053e91d10b950b2a022e535d771b6ae3d23f165729fb8e119",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c2b0e6b4482b0f48b24c4422b94863724cdd44e2fe1eb8b6de73fa19268b3a76"
+   },
+   "results_sha256": "a48c79cf4836ebfa51d374c2d92ffb5d0a7605e0fe765b924bacef8cfda204bf",
+   "report": "RSI_HO42_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-43-L2-THEN-L3",
+   "directory": "CAIN42_RSI_HO43_L2_THEN_L3_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "ADAPTIVE_LENGTH_NOT_SUPPORTED",
+   "flags": {
+    "H1": false,
+    "H2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 67.74,
+   "prereg_file": "RSI_HO43_PREREGISTRATION.json",
+   "prereg_sha256": "8d7b98d2903d4e842a7f24f28c8400ef9862585dadb6a22c874c65dd3e5b688d",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "f6d476d424c440c45eab7d6d60bcdd20a30af076a8a09963e2b8b29d6d580b16"
+   },
+   "results_sha256": "294bdc54ca3c7f6bcc2ec97b3af2a4bf9b8489db4aa704887aae7d95313c11cf",
+   "report": "RSI_HO43_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-44-TRANSFER",
+   "directory": "CAIN42_RSI_HO44_TRANSFER_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "TRANSFER_SUPPORTED",
+   "flags": {
+    "T1": true,
+    "T2": true,
+    "T3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 101.45,
+   "prereg_file": "RSI_HO44_PREREGISTRATION.json",
+   "prereg_sha256": "87b6eceafd54eafa68fd5bc74d49801067a4575a839efac94c063d83de3a7540",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "281787cf087fbcb70b31b9c514df44464e26597d678c02786938340f7af4149f"
+   },
+   "results_sha256": "44fdfe86cb4f6b79b3404dc95d91e8637c32a08cc131b7c547cbfb9160768e91",
+   "report": "RSI_HO44_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-45-MECHANISM-FALSIFICATION",
+   "directory": "CAIN42_RSI_HO45_MECHANISM_FALSIFICATION_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "INCONCLUSIVE",
+   "flags": {
+    "M1_short_specific": false,
+    "M2_any_diversity": false
+   },
+   "external_replications": null,
+   "wall_seconds": 82.87,
+   "prereg_file": "RSI_HO45_PREREGISTRATION.json",
+   "prereg_sha256": "c0d95a1b6b9465592ed8e0d4c978f514ebeaa1086c89b2144d2ef4c02e48a5f4",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "70b826d720e5f5b865ed8ad16c05d200bb242cdc5b497ab16ba1006d7d02cdc9"
+   },
+   "results_sha256": "bd40ba7f85d09f698ff40b4f682935e2425c825a2da0113c5360188a75e6ec31",
+   "report": "RSI_HO45_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-46-POWERED-MECHANISM",
+   "directory": "CAIN42_RSI_HO46_POWERED_MECHANISM_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "SHORT_SPECIFIC",
+   "flags": {
+    "M1_short_specific": true,
+    "M2_any_diversity": false
+   },
+   "external_replications": null,
+   "wall_seconds": 335.15,
+   "prereg_file": "RSI_HO46_PREREGISTRATION.json",
+   "prereg_sha256": "11c0d3ff4881eef1852123f786fe27b2c156dc40aff1d8efd82503047737bb38",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "7a88a94d3ed4fd4a0b65d709615dd0e82ea810c44da9696793fed239c005d1f0"
+   },
+   "results_sha256": "83d421bc3d1363a76eaa6da6bdd8eb8ae5288d6607f72473f718f6d0c24811f8",
+   "report": "RSI_HO46_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-47-CALIBRATION-TRANSFER",
+   "directory": "CAIN42_RSI_HO47_CALIBRATION_TRANSFER_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "CALIBRATION_TRANSFER_SUPPORTED",
+   "flags": {
+    "T1": true,
+    "K1": true,
+    "K2": true,
+    "K3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 15.25,
+   "prereg_file": "RSI_HO47_PREREGISTRATION.json",
+   "prereg_sha256": "4e73fb0ecd9f7cd7e9c41cb6e1f4b6636f93e2b0674c06af18798fb6eaa35257",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "5f5d16dc7e0b00e873875a55d50790d74ee4652009106b852e0894408302024c"
+   },
+   "results_sha256": "9e2bde689f243b0258f6f67b192197553403ae1cdb285192331ed5dbdc42d47a",
+   "report": "RSI_HO47_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-48-COMPOSITION",
+   "directory": "CAIN42_RSI_HO48_COMPOSITION_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "BREADTH_MATTERS",
+   "flags": {
+    "J1": true,
+    "J2": true,
+    "J3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 16.49,
+   "prereg_file": "RSI_HO48_PREREGISTRATION.json",
+   "prereg_sha256": "f0bffea326eced74dc1b94e39a79c54453175b5571ca3e3002150e6a4274bb36",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "18a59705849dfb7ebc5ee8ab028cd23c13bd462a421fd99052df1bcf48b09633"
+   },
+   "results_sha256": "2efeaeee49771347396811d596240a2dcb6538ca9d282540c385e4ac41aa710d",
+   "report": "RSI_HO48_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-49-BUDGET-BREADTH",
+   "directory": "CAIN42_RSI_HO49_BUDGET_BREADTH_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "BREADTH_MORE_AT_HIGH_BUDGET",
+   "flags": {
+    "L1": "BREADTH_MORE_AT_HIGH_BUDGET",
+    "L2": true,
+    "L3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 35.86,
+   "prereg_file": "RSI_HO49_PREREGISTRATION.json",
+   "prereg_sha256": "2034d6ed4499fc3b4553ded09f3e5fa7b95b12064f956dd6e26a51b1d1d6b0a2",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "1c7e5b7ded9da2f1f67356a9588974adf3a85dc4406e2cfea4f2d963ca73c359"
+   },
+   "results_sha256": "033bdffbd0891252ef915bf241340eb1d4af6b23fd4692517f5491a6e3622496",
+   "report": "RSI_HO49_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-50-CEGIS-BATTERY",
+   "directory": "CAIN42_RSI_HO50_CEGIS_BATTERY_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "CEGIS_BATTERY_NOT_SUPPORTED",
+   "flags": {
+    "M0": false,
+    "M1": false,
+    "M2": true
+   },
+   "external_replications": null,
+   "wall_seconds": 14.2,
+   "prereg_file": "RSI_HO50_PREREGISTRATION.json",
+   "prereg_sha256": "65bbf557e576be1007e50714a9e28441e863164af4352a57e49ec791eebe8b4f",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c3cc728dc02c89e1362eda0db90db917bb87e0293907b4c6179a82ba11edfe67"
+   },
+   "results_sha256": "27cc63b1ea41ca09581e3bfcbc34ce62541cf4f522987d9d79211edc3ee6dde4",
+   "report": "RSI_HO50_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-51-CEGIS-POOL",
+   "directory": "CAIN42_RSI_HO51_CEGIS_POOL_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "CEGIS_BATTERY_SUPPORTED",
+   "flags": {
+    "N0": true,
+    "N1": true,
+    "N2": true,
+    "N3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 15.81,
+   "prereg_file": "RSI_HO51_PREREGISTRATION.json",
+   "prereg_sha256": "1e7526d53f48fcee60b41b60aaad86bcdc616e3fab341d8ee8b942f053113f91",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c14ed225a8e251834e9c017a1d1f42006312e5c02f4e7b9b0b3f19f3b1f1ab03"
+   },
+   "results_sha256": "296a8d93fc7d08f0328b6d80dd0d2a3a5b4dca16f4c9c63ddac732102b6bb617",
+   "report": "RSI_HO51_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-52-ONLINE-SELF-REPAIR",
+   "directory": "CAIN42_RSI_HO52_ONLINE_SELF_REPAIR_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "ONLINE_SELF_REPAIR_NOT_SUPPORTED",
+   "flags": {
+    "P1": false,
+    "P2": false,
+    "P3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 77.24,
+   "prereg_file": "RSI_HO52_PREREGISTRATION.json",
+   "prereg_sha256": "06bf38f5263f0ad8cad3bd5fe13c8e6f809fa2da16b0347c8d0c3ffb8755358f",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "05f8f763992f3ba72fa6602bf2c64aa51c61e83dd53fcacd4abf3bc43802f4bb"
+   },
+   "results_sha256": "265f046905a85a4b2d5338bef937eb48dcaf62587b98fe63871dc96c93d5a211",
+   "report": "RSI_HO52_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-53-ONLINE-REPAIR-FIXED",
+   "directory": "CAIN42_RSI_HO53_ONLINE_REPAIR_FIXED_2026-12-12",
+   "commit": "7cbec8117",
+   "verdict": "ONLINE_SELF_REPAIR_SUPPORTED",
+   "flags": {
+    "P1": true,
+    "P2": true,
+    "P3": true
+   },
+   "external_replications": null,
+   "wall_seconds": 88.51,
+   "prereg_file": "RSI_HO53_PREREGISTRATION.json",
+   "prereg_sha256": "0563604f52cce7ea472c72f54802c18b2b761c3cf0b0e9804dfea73dc7286fef",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "96181de032e4aa165c7dad7497ddc65e275caa20006454173f619da333df5cb4"
+   },
+   "results_sha256": "4d23c0cc1d79669bc7e18e7a4092bf13a658bfd9b94b1d308cb2e2bbaed9cac7",
+   "report": "RSI_HO53_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-54-ORDER-ROBUSTNESS",
+   "directory": "CAIN42_RSI_HO54_ORDER_ROBUSTNESS_2026-12-13",
+   "commit": "75bff788a",
+   "verdict": "ONLINE_SELF_REPAIR_ROBUST",
+   "flags": {
+    "Q1": true,
+    "Q3": true,
+    "Q4": true
+   },
+   "external_replications": null,
+   "wall_seconds": 169.41,
+   "prereg_file": "RSI_HO54_PREREGISTRATION.json",
+   "prereg_sha256": "898be849c43fc2bfdf859b4725aa6ce56f6a80c3438d146c56a3db4e06fd2e58",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "3313ac35e89d35f1da4ff48685b931f4359a9e125c05e7bca8bc6e26374f0c26"
+   },
+   "results_sha256": "118d4e9345e31eb2b730aca0a897449694ad48ac01e77bb8545650cd9a7a6bda",
+   "report": "RSI_HO54_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-55-FRESH-TRANSFER",
+   "directory": "CAIN42_RSI_HO55_FRESH_TRANSFER_2026-12-13",
+   "commit": "40d29532f",
+   "verdict": "TRANSFER_SUPPORTED",
+   "flags": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 52.58,
+   "prereg_file": "RSI_HO55_PREREGISTRATION.json",
+   "prereg_sha256": "62d8439ada74ab0fa3e8eee14761151ee48cc3ac272a87c4dbb36c49b5b16c1e",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "72c8b255fb02c31a4c5cc9cf1f6cad11dae39edbc020a40a17e952a688fbc613"
+   },
+   "results_sha256": "b61e030579a95969622cea1275d2fd512c11aac96f6e9989464e51ce6e9c345c",
+   "report": "RSI_HO55_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-56-CARRYOVER",
+   "directory": "CAIN42_RSI_HO56_CARRYOVER_2026-12-13",
+   "commit": "831f18546",
+   "verdict": "CARRYOVER_NOT_SUPPORTED",
+   "flags": {
+    "C1": false,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 25.98,
+   "prereg_file": "RSI_HO56_PREREGISTRATION.json",
+   "prereg_sha256": "eeaa2cf801f109f544b3c3759e7c30d7df688993f89fc15ad498596ebb90bf91",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "92561ad53b7665a3c94b3861eeb884d15537731f5b0c97fc986777627bce0ccb"
+   },
+   "results_sha256": "a4800ccd0baeebe96f87a895f2a1d1e6b45cd98add02a827e7f3b5c6a3a0e8ce",
+   "report": "RSI_HO56_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-57-HEADROOM-CARRYOVER",
+   "directory": "CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13",
+   "commit": "9be6c4395",
+   "verdict": "CARRYOVER_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "G1": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 67.29,
+   "prereg_file": "RSI_HO57_PREREGISTRATION.json",
+   "prereg_sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+   },
+   "results_sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822",
+   "report": "RSI_HO57_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-58-LENGTH-FALSIFICATION",
+   "directory": "CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13",
+   "commit": "119e72a84",
+   "verdict": "LENGTH_EXPLAINS",
+   "flags": {
+    "GATE": true,
+    "R": true,
+    "F1": false,
+    "F2": false,
+    "G_FULL_F1": false
+   },
+   "external_replications": 0,
+   "wall_seconds": 131.92,
+   "prereg_file": "RSI_HO58_PREREGISTRATION.json",
+   "prereg_sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a",
+   "prereg_sha_match": true,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+   },
+   "results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+   "report": "RSI_HO58_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-59-LEARNING-VS-DESIGN",
+   "directory": "CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "DESIGN_SUFFICES",
+   "flags": {
+    "GATE": true,
+    "Q0": true,
+    "Q1": false,
+    "Q2": false,
+    "Q3": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 193.65,
+   "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+   "prereg_sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
+   },
+   "results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+   "report": "RSI_HO59_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-59-STATIC-SHORT",
+   "directory": "CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "STATIC_SHORT_DOMINATES",
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": false,
+    "H5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 80.32,
+   "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+   "prereg_sha256": "33c153c074dd4df1284183bdedf12ae0d359a35976b50807110f890715f4e159",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
+   },
+   "results_sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396",
+   "report": "RSI_HO59_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-60-DISJOINT-COVERAGE",
+   "directory": "CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "PARTIAL",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 158.17,
+   "prereg_file": "RSI_HO60_PREREGISTRATION.json",
+   "prereg_sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+   },
+   "results_sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d",
+   "report": "RSI_HO60_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-61-DISJOINT-DISCOVERY",
+   "directory": "CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13",
+   "commit": "acc51acce",
+   "verdict": "DISCOVERY_SUPPORTED",
+   "flags": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "DISJOINT": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 63.47,
+   "prereg_file": "RSI_HO61_PREREGISTRATION.json",
+   "prereg_sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+   },
+   "results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+   "report": "RSI_HO61_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-62-NEARMISS-BATTERY",
+   "directory": "CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13",
+   "commit": "dfdd8507d",
+   "verdict": "BAND_EFFECT_ONLY",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": false,
+    "H5": false
+   },
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO62_PREREGISTRATION.json",
+   "prereg_sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+   },
+   "results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+   "report": "RSI_HO62_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-63-CHEAP-DISCOVERY",
+   "directory": "CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13",
+   "commit": "1effa4bb0",
+   "verdict": "CHEAP_DISCOVERY_SUPPORTED",
+   "flags": {
+    "DISJOINT": true,
+    "C0_replicates_HO61": false,
+    "C1_noninferior_and_cheap": true,
+    "C2_ranking_causal": true,
+    "C3_beats_designed16": true,
+    "C4_label_efficient": false,
+    "C5_selection_dominated_on_ops": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 65.71,
+   "prereg_file": "RSI_HO63_PREREGISTRATION.json",
+   "prereg_sha256": "e7818c8e8bd613bea721e6d1717317b436ba83829b649a862395041aef3b5e6c",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
+   },
+   "results_sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b",
+   "report": "RSI_HO63_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-64-LABEL-CURVE",
+   "directory": "CAIN42_RSI_HO64_LABEL_CURVE_2026-12-13",
+   "commit": "",
+   "verdict": "SEQUENTIAL_LABEL_SAVING_NOT_SUPPORTED",
+   "flags": {
+    "DISJOINT": true,
+    "G1_artifact_reproduced": true,
+    "C1_corrected_selector": true,
+    "C2_seq_beats_oneshot_C": false,
+    "C3_seq8_matches_mid16": false,
+    "A1_seq_beats_oneshot_A": false,
+    "A2_seq8_le_short16": false
+   },
+   "external_replications": 0,
+   "wall_seconds": 473.6,
+   "prereg_file": "RSI_HO64_PREREGISTRATION.json",
+   "prereg_sha256": "31eb7b7fa33c9e0397c046926c080988a6857428cb064ad33bd37aa0f9fc51c7",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "84d57ccf5bf51d29fbd18734408adcebd55e42743546ca83a584d021419cd624",
+   "report": null
+  },
+  {
+   "study_id": "RSI-HO-65-INDEPENDENT-SEQ",
+   "directory": "CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13",
+   "commit": "e11f52517",
+   "verdict": "BAND_DISCOVERY_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "S1": true,
+    "S2": true,
+    "S3": true,
+    "S4": true,
+    "S5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 133.01,
+   "prereg_file": "RSI_HO65_PREREGISTRATION.json",
+   "prereg_sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
+   },
+   "results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+   "report": "RSI_HO65_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-6",
+   "directory": "CAIN42_RSI_HO6_2026-12-12",
+   "commit": "1b07c8c45",
+   "verdict": "RSI_HO6_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 30.1,
+   "prereg_file": "RSI_HO6_PREREGISTRATION.json",
+   "prereg_sha256": "193059f928bed5c438e1007a5e579ebb990a26c1e6c40610eac0168a1fda1540",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "c4ea118d2b86301dedd6b78669db95679b7e8170a6d11e71773515fdcb84c018",
+   "report": "RSI_HO6_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_ho15.depth4.results.v1",
+   "directory": "CAIN42_RSI_HO7_2026-12-12",
+   "commit": "450165822",
+   "verdict": "DEPTH4_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO15_DEPTH4_PREREGISTRATION.json",
+   "prereg_sha256": "ec6b60ea4ff9cc63664a8a8958a2e00e31e5912ea1948a8425ca8c04ab29c71b",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "eb262b6e458eb62a0a58576f4d34b759d234c4ade4cc6506788f42fc70fb4b4b",
+   "report": "RSI_HO42_GRID_AUTO_REPORT.md"
+  },
+  {
+   "study_id": "RSI-HO-8-GRADED-TIEBREAK",
+   "directory": "CAIN42_RSI_HO8_2026-12-12",
+   "commit": "ea0014018",
+   "verdict": "GRADED_TIEBREAK_NOT_SUPPORTED",
+   "flags": null,
+   "external_replications": null,
+   "wall_seconds": 32.98,
+   "prereg_file": "RSI_HO8_PREREGISTRATION.json",
+   "prereg_sha256": "24257ece206ee65ef970cbe5ac235c3ef913b3f6faa1572a42f3ec6e61eb58a3",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "cb9ad2f306d3b6a36179fa1c30ca65a3e5e5a349f0d1d07b7439f04b5e224030",
+   "report": "RSI_HO8_THOMPSON_PROXY_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_lfs1.results.v1",
+   "directory": "CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13",
+   "commit": "c9dd4733c",
+   "verdict": "BENEFIT_GENERALIZES",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "ratio_short": 0.9832775919732442
+   },
+   "external_replications": null,
+   "wall_seconds": 184.6,
+   "prereg_file": "RSI_LFS1_PREREGISTRATION.json",
+   "prereg_sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859",
+   "prereg_sha_match": true,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
+   },
+   "results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+   "report": "RSI_LFS1_REPORT.md"
+  },
+  {
+   "study_id": "RSI-LFS-2-WITHIN-FAMILY",
+   "directory": "CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13",
+   "commit": "e9386aa4a",
+   "verdict": "PROTECTED_SELF_REPAIR_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "L1": true,
+    "L2": true,
+    "L3": true,
+    "L4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 137.27,
+   "prereg_file": "RSI_LFS2_PREREGISTRATION.json",
+   "prereg_sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
+   },
+   "results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+   "report": "RSI_LFS2_REPORT.md"
+  },
+  {
+   "study_id": "RSI-LFS-3-WEAK-VISIBILITY",
+   "directory": "CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13",
+   "commit": "f49c313f0",
+   "verdict": "SELECTION_ADDS_VALUE",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 245.26,
+   "prereg_file": "RSI_LFS3_PREREGISTRATION.json",
+   "prereg_sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
+   },
+   "results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+   "report": "RSI_LFS3_REPORT.md"
+  },
+  {
+   "study_id": "RSI-OW-1-OPEN-WORLD-IDENTIFICATION",
+   "directory": "CAIN42_RSI_OW1_OPENWORLD_2026-12-12",
+   "commit": "60cdb3424",
+   "verdict": "CLOSED_WORLD_ACTIVE_ROBUST",
+   "flags": null,
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "OW1_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "31ae118b170cee652a7742d3dde8aec48c554d3092c440444894d735bf856c8a",
+   "report": null
+  },
+  {
+   "study_id": "RSI-OW-2-NEAR-MISS-OPEN-WORLD",
+   "directory": "CAIN42_RSI_OW2_NEARMISS_2026-12-12",
+   "commit": "31e03e27e",
+   "verdict": "NEAR_MISS_NOT_SEVERE",
+   "flags": null,
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "OW2_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "a0cda73a94b2f7e93a98661db1f1c8d785a4bc7eeeb4a6cdc43ea3d5227c0123",
+   "report": null
+  },
+  {
+   "study_id": "RSI-OW-3-PREDICT-BEFORE-PROBE",
+   "directory": "CAIN42_RSI_OW3_PREDICT_2026-12-12",
+   "commit": "fe275a486",
+   "verdict": "MODEL_NOT_CALIBRATED",
+   "flags": null,
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "OW3_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "1470748f1a87d9c1f0e0fb1d99f2be55813d34deddafbd2f8a2d630a84dca3f4",
+   "report": null
+  },
+  {
+   "study_id": "RSI-OW-4-OBSERVABILITY",
+   "directory": "CAIN42_RSI_OW4_OBSERVABILITY_2026-12-12",
+   "commit": "4f69527be",
+   "verdict": "OBSERVABILITY_MODEL_FAILS",
+   "flags": null,
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "OW4_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "058047edcca0a97f6e277d7914a2e9a3faf340bd3ce9901859b299e3b1365e93",
+   "report": null
+  },
+  {
+   "study_id": "RSI-OW-5-UCB-CALIBRATION",
+   "directory": "CAIN42_RSI_OW5_UCB_2026-12-12",
+   "commit": "651b897de",
+   "verdict": "POINT_MODEL_MISCALIBRATED",
+   "flags": null,
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "OW5_PREREGISTRATION.json",
+   "prereg_sha256": "",
+   "prereg_sha_match": false,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "32eb245b9da2bbfd7ba77356e807aee81299e2fc0da5d87137cd5975dfb63567",
+   "report": null
+  },
+  {
+   "study_id": "RSI-PGI-1-PRIOR-INDUCTION",
+   "directory": "CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13",
+   "commit": "119e72a84",
+   "verdict": "PRIOR_NOT_INDUCED",
+   "flags": {
+    "GATE": true,
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": false
+   },
+   "external_replications": 0,
+   "wall_seconds": 96.47,
+   "prereg_file": "RSI_PGI1_PREREGISTRATION.json",
+   "prereg_sha256": "4bf2d83f7eb7386490e2e11b577e4bd176969353d7a39005374559634ad669fc",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
+   },
+   "results_sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed",
+   "report": "RSI_PGI1_REPORT.md"
+  },
+  {
+   "study_id": "RSI-PGI-2-ROBUST-INDUCTION",
+   "directory": "CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13",
+   "commit": "8a439288f",
+   "verdict": "LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "R": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 204.32,
+   "prereg_file": "RSI_PGI2_PREREGISTRATION.json",
+   "prereg_sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
+   },
+   "results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+   "report": "RSI_PGI2_REPORT.md"
+  },
+  {
+   "study_id": "RSI-PGI-3-BAND-INDUCTION",
+   "directory": "CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13",
+   "commit": "593754449",
+   "verdict": "BAND_INDUCED_FROM_EXPERIENCE",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 42.5,
+   "prereg_file": "RSI_PGI3_PREREGISTRATION.json",
+   "prereg_sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
+   },
+   "results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+   "report": "RSI_PGI3_REPORT.md"
+  },
+  {
+   "study_id": "RSI-PGI-4-LONG-BAND",
+   "directory": "CAIN42_RSI_PGI4_LONG_BAND_2026-12-13",
+   "commit": "02d7cbc7a",
+   "verdict": "LONG_BAND_INDUCED",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true,
+    "H6": true
+   },
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "RSI_PGI4_PREREGISTRATION.json",
+   "prereg_sha256": "cac881ef21223dd3f9a33655061a2eac9f5132a7ceef8bdfd171790038f7cfd7",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "11b8b910f825c93fb8a75b4f4eb5d037faf92f333ecf51a0eb6cc1bcd203cf97"
+   },
+   "results_sha256": "93da782f344d78fab41447b169344d200e676d272189a00e24789efa8ea2eff5",
+   "report": "RSI_PGI4_REPORT.md"
+  },
+  {
+   "study_id": "cain42.rsi_rgd1.results.v1",
+   "directory": "CAIN42_RSI_RGD1_REGION_DISCOVERY_2026-12-13",
+   "commit": "",
+   "verdict": "PARTIAL",
+   "flags": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "best_fixed_worst_case": 0.17694386052899616,
+    "region_worst_case": 0.3275,
+    "GATE": true
+   },
+   "external_replications": null,
+   "wall_seconds": 248.7,
+   "prereg_file": "RSI_RGD1_PREREGISTRATION.json",
+   "prereg_sha256": "73f4b5162c6cbb14caea0d52d9f5285fd685b4e27c1924c96a9b580b3f03a4e3",
+   "prereg_sha_match": true,
+   "rfc3161": null,
+   "merkle_sealed": false,
+   "offline_verifier": {
+    "present": false,
+    "result": "NONE"
+   },
+   "results_sha256": "fa16e3c8fec1655c2d4c4f20ebb6074eb81bffb584ad27484d5072c89d9a325a",
+   "report": null
+  },
+  {
+   "study_id": "RSI-SEQ-2-FAMILY-C",
+   "directory": "CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13",
+   "commit": "be9c41bc3",
+   "verdict": "SEQUENTIAL_FAMILY_C_NOT_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "Q1": true,
+    "Q2": false,
+    "Q3": true,
+    "Q4": true,
+    "Q5": 1.086
+   },
+   "external_replications": 0,
+   "wall_seconds": 7.99,
+   "prereg_file": "RSI_SEQ2_PREREGISTRATION.json",
+   "prereg_sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
+   },
+   "results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+   "report": "RSI_SEQ2_REPORT.md"
+  },
+  {
+   "study_id": "RSI-SEQ-3-REPLAY-VALIDATION",
+   "directory": "CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13",
+   "commit": "be9c41bc3",
+   "verdict": "REPLAY_VALIDATED",
+   "flags": {
+    "V1": true,
+    "V2": true,
+    "V3": true,
+    "V4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 10.45,
+   "prereg_file": "RSI_SEQ3_PREREGISTRATION.json",
+   "prereg_sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "3919a7f68c2f1febce5989f5dcaf15ee1c17905ff6db928d273aa8ccd45f5d57"
+   },
+   "results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+   "report": "RSI_SEQ3_REPORT.md"
+  }
+ ]
+}

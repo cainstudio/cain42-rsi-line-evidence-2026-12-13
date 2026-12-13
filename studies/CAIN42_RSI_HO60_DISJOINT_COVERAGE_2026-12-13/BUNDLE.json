@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-HO-60-DISJOINT-COVERAGE",
+ "directory": "CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13",
+ "commit": "af44a09ef",
+ "verdict": "PARTIAL",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 158.17,
+ "prereg_file": "RSI_HO60_PREREGISTRATION.json",
+ "prereg_sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+ },
+ "results_sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d",
+ "report": "RSI_HO60_REPORT.md",
+ "title": "RSI-HO-60B \u2014 disjoint-battery re-test: the short-input advantage survives, but it is not a coverage effect",
+ "report_verdict_line": "**`PARTIAL`** \u2014 H1 \u2705 (short battery beats long/empty under disjointness), H2 \u274c (a mixed battery is *not* the best on mixed truth), H3 \u2705 (deployment-matched sampling is competitive), H4 \u2705 (zero overlap)",
+ "bundle_files": {
+  "RSI_HO60_REPORT.md": {
+   "bytes": 6501,
+   "sha256": "6c56b954853b2818fceeed671d1af68c575f69993b93ad4f3c2d003192f5b723"
+  },
+  "RSI_HO60_PREREGISTRATION.json": {
+   "bytes": 284391,
+   "sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 903,
+   "sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+  },
+  "verify_ho60_offline.py": {
+   "bytes": 9132,
+   "sha256": "eb8a6059712c846d77ecd9207dd4df3e4b7aca885438645fb58f91e6efc6acf4"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1616,
+   "sha256": "64e5128a40084495790d15fd797d8276388751e32afed6eee8ad7521ef1413eb"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "00eabfe096ad066c083b89cef7be700b76656f37d59ee0c548f12ee782b17c46"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 3842,
+   "sha256": "0d84e5d95776f9834afe03dcce04510c527095f57e65c2512b470b205636a616"
+  }
+ },
+ "raw_results_sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d",
+ "raw_results_bytes": 1387782
+}

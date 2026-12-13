@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-HO-59-LEARNING-VS-DESIGN",
+ "directory": "CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13",
+ "commit": "af44a09ef",
+ "verdict": "DESIGN_SUFFICES",
+ "flags": {
+  "GATE": true,
+  "Q0": true,
+  "Q1": false,
+  "Q2": false,
+  "Q3": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 193.65,
+ "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+ "prereg_sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
+ },
+ "results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+ "report": "RSI_HO59_REPORT.md",
+ "title": "RSI-HO-59A \u2014 online self-repair is dominated by a static short-input battery",
+ "report_verdict_line": "**`DESIGN_SUFFICES`** \u2014 the fixed design beats the learning mechanism outright; learning adds nothing on top",
+ "bundle_files": {
+  "RSI_HO59_REPORT.md": {
+   "bytes": 5325,
+   "sha256": "b1372ef3361547caef8ef89c7a466c50d6f1dc71459c5bc3b859a0581cdcb63b"
+  },
+  "RSI_HO59_PREREGISTRATION.json": {
+   "bytes": 4588,
+   "sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 624,
+   "sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
+  },
+  "verify_ho59_offline.py": {
+   "bytes": 6050,
+   "sha256": "3dd40e7a3128abdea69651cdce3a7bc5c642d94386c50bdb9af136505c128bc9"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1614,
+   "sha256": "1ae13b83fe38ae95ca82760a607c3ca2d53f58533d3dc8e1e618738fe7ddaf1e"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "3de4d53f48c79c78aa9ee84372d1c5b1a6706adcf2f4f8e0e504b3bf6121f009"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 2971,
+   "sha256": "a7577d5d980e1347a436f6e202e3cfb4fe625ee11b08c2644f6709920739e347"
+  }
+ },
+ "raw_results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+ "raw_results_bytes": 596247
+}

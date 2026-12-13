@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T04:23:18Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 10,
+ "merkle_root": "668089642c229f1873042ae8730c612e09aae07156adc90383903b8b4efc05d6",
+ "files": [
+  {
+   "path": "PROVENANCE.md",
+   "bytes": 2778,
+   "sha256": "8c0f9355664d94047f7eed4113ca29050f3a87d391080598db637116219d9c44"
+  },
+  {
+   "path": "RSI_HO58_PREREGISTRATION.json",
+   "bytes": 4320,
+   "sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a"
+  },
+  {
+   "path": "RSI_HO58_PREREGISTRATION.tsq",
+   "bytes": 69,
+   "sha256": "f6a4f74e440d8caca4870b83c73ffe4eaacf41f6977afcb44d4fd25b7395d031"
+  },
+  {
+   "path": "RSI_HO58_PREREGISTRATION.tsr",
+   "bytes": 6636,
+   "sha256": "38a18cc76e47f0d96cc00444c4d17fdf3953d236736ae8157096510f8e86967e"
+  },
+  {
+   "path": "RSI_HO58_REPORT.md",
+   "bytes": 6003,
+   "sha256": "a1888428f38f1c5dedab59f968c4861224688f8309489b79f874f9f6d239b5e1"
+  },
+  {
+   "path": "RSI_HO58_RESULTS.json",
+   "bytes": 1018509,
+   "sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176"
+  },
+  {
+   "path": "RUN_HO58_ALTERNATE_UNEXECUTED.py",
+   "bytes": 6569,
+   "sha256": "8b7416dc7f81f8498646a32bdf15b38e29f1831c1f39066972ca9b718c1523bd"
+  },
+  {
+   "path": "RUN_HO58_EXECUTED.py",
+   "bytes": 4153,
+   "sha256": "894d0cdc97251f387332e63ee0b9534b593618d827f9364a4ea69a8b91ac2202"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 696,
+   "sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+  },
+  {
+   "path": "verify_ho58_offline.py",
+   "bytes": 7204,
+   "sha256": "53b8760e430e075c521bf1ad2c28903bcd59cab96f4d834d7755721a867b2039"
+  }
+ ]
+}

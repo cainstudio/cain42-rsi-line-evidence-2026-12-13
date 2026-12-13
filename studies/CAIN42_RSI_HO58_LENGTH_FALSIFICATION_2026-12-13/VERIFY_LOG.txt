@@ -1,0 +1,6 @@
+THIN: wrong {'BASE': 92, 'EMPTY': 55, 'CARRY': 6, 'CARRY_LEN': 13, 'CARRY_SHORT': 2, 'CARRY_ALLSHORT': 2}  CARRY<EMPTY b=49 c=0 p=1.78e-15  CARRY<LEN b=13 c=6 p=0.0835  CARRY<SHORT b=1 c=5 p=0.984
+FULL: wrong {'BASE': 42, 'EMPTY': 36, 'CARRY': 6, 'CARRY_LEN': 11, 'CARRY_SHORT': 1, 'CARRY_ALLSHORT': 1}  CARRY<EMPTY b=30 c=0 p=9.31e-10  CARRY<LEN b=11 c=6 p=0.166  CARRY<SHORT b=0 c=5 p=1
+H_B lengths {1: 4, 2: 15, 3: 59, 16: 1, 20: 1, 26: 1, 45: 1, 58: 1, 77: 1, 81: 1, 82: 1}
+len-matched: 12/86 exact-length substitutions, all upward-only (CARRY_LEN biased longer, i.e. weaker)
+flags {'GATE': True, 'R': True, 'F1': False, 'F2': False, 'G_FULL_F1': False} verdict LENGTH_EXPLAINS
+HO58 VERIFIED

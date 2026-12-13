@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T04:47:13Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 10,
+ "merkle_root": "97cd7a75e1a8f9d86d489717357b3e1d7121694d88f2ddc428bbd4d4590b230d",
+ "files": [
+  {
+   "path": "HO61_COMPUTE_CONTROL.json",
+   "bytes": 121573,
+   "sha256": "d2bc9dfe71c43947bd97087f5a2db381d6cb77b6737cdf619bd109adf0cb4926"
+  },
+  {
+   "path": "RSI_HO61_ADDENDUM_CONVERGENCE.md",
+   "bytes": 4239,
+   "sha256": "cc8f80d3f07ff5465c5ebabec11031cabfe51e36041567e9131a093cbd487c05"
+  },
+  {
+   "path": "RSI_HO61_PREREGISTRATION.json",
+   "bytes": 3997,
+   "sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510"
+  },
+  {
+   "path": "RSI_HO61_PREREGISTRATION.tsq",
+   "bytes": 70,
+   "sha256": "0ebd972f6a880d08cd285b9fa7a254a271b3bdcb5a5fa79ae181d1b5d4ff9620"
+  },
+  {
+   "path": "RSI_HO61_PREREGISTRATION.tsr",
+   "bytes": 6636,
+   "sha256": "430008554e35be0095ea8ae00dbbadbad82ef23a35d61b702902eb461ebd1364"
+  },
+  {
+   "path": "RSI_HO61_REPORT.md",
+   "bytes": 6888,
+   "sha256": "07741ab53a459e7cab336bd75645e83a93f79461296b6e34efdaa5e1ac3b1380"
+  },
+  {
+   "path": "RSI_HO61_RESULTS.json",
+   "bytes": 964444,
+   "sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8"
+  },
+  {
+   "path": "RUN_HO61_COMPUTE_CONTROL.py",
+   "bytes": 4726,
+   "sha256": "a42bd3d844dece3bef335f9a7e68927ab3a7debbaf5dd7d2854325b9a17239f1"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 441,
+   "sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+  },
+  {
+   "path": "verify_ho61_offline.py",
+   "bytes": 6507,
+   "sha256": "11de6c6f4d073c36ac63c8fe41953d57f0a4dc4f5e6689789235979b3f6e90a0"
+  }
+ ]
+}

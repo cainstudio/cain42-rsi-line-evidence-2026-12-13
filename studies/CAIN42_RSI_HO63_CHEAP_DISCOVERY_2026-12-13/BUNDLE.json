@@ -1,0 +1,63 @@
+{
+ "study_id": "RSI-HO-63-CHEAP-DISCOVERY",
+ "directory": "CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13",
+ "commit": "1effa4bb0",
+ "verdict": "CHEAP_DISCOVERY_SUPPORTED",
+ "flags": {
+  "DISJOINT": true,
+  "C0_replicates_HO61": false,
+  "C1_noninferior_and_cheap": true,
+  "C2_ranking_causal": true,
+  "C3_beats_designed16": true,
+  "C4_label_efficient": false,
+  "C5_selection_dominated_on_ops": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 65.71,
+ "prereg_file": "RSI_HO63_PREREGISTRATION.json",
+ "prereg_sha256": "e7818c8e8bd613bea721e6d1717317b436ba83829b649a862395041aef3b5e6c",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
+ },
+ "results_sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b",
+ "report": "RSI_HO63_REPORT.md",
+ "title": "RSI-HO-63 \u2014 disagreement selection made cheap, and what it is actually worth",
+ "report_verdict_line": "**`CHEAP_DISCOVERY_SUPPORTED`** (C1 \u2705 C2 \u2705 C3 \u2705) \u2014 with two results that bound it: **C0 \u274c** (HO-61's own headline did not replicate) and **C5 \u2705** (selection is beaten on compute by simply buying more labels)",
+ "bundle_files": {
+  "RSI_HO63_REPORT.md": {
+   "bytes": 6489,
+   "sha256": "f6cd92d33a331883830ecfad216807b287aad1df8437bf421e35b83a6359f5b3"
+  },
+  "RSI_HO63_PREREGISTRATION.json": {
+   "bytes": 4860,
+   "sha256": "e7818c8e8bd613bea721e6d1717317b436ba83829b649a862395041aef3b5e6c"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 422,
+   "sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
+  },
+  "verify_ho63_offline.py": {
+   "bytes": 6289,
+   "sha256": "60c8d68619c436e3bc594c431985a1b882ebabb5dbbdc6c663f53b8dd9876eab"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1761,
+   "sha256": "c94f96bbc44373c22a1a6941f04f40a3d2639295b2370725dc5c85ed050d2e0e"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 722,
+   "sha256": "65060e32ebb4bfba138fff0f48477b43f3b437d55bdea77b1889851865f6d3b8"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 3186,
+   "sha256": "398f900e2aa4456117ea092791875863b2f3bcf2c352bdc90319d2f5ef6a2472"
+  }
+ },
+ "raw_results_sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b",
+ "raw_results_bytes": 1297552
+}

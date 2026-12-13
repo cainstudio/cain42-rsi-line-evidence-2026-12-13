@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-HO-58-LENGTH-FALSIFICATION",
+ "directory": "CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13",
+ "commit": "119e72a84",
+ "verdict": "LENGTH_EXPLAINS",
+ "flags": {
+  "GATE": true,
+  "R": true,
+  "F1": false,
+  "F2": false,
+  "G_FULL_F1": false
+ },
+ "external_replications": 0,
+ "wall_seconds": 131.92,
+ "prereg_file": "RSI_HO58_PREREGISTRATION.json",
+ "prereg_sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a",
+ "prereg_sha_match": true,
+ "rfc3161": null,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+ },
+ "results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+ "report": "RSI_HO58_REPORT.md",
+ "title": "RSI-HO-58 \u2014 length falsification: the cross-family \"content\" advantage is short-input exposure",
+ "report_verdict_line": "**`LENGTH_EXPLAINS`** \u2014 replication \u2705, selection \u274c, short-input control \u274c (short control is *better*)",
+ "bundle_files": {
+  "RSI_HO58_REPORT.md": {
+   "bytes": 6003,
+   "sha256": "a1888428f38f1c5dedab59f968c4861224688f8309489b79f874f9f6d239b5e1"
+  },
+  "RSI_HO58_PREREGISTRATION.json": {
+   "bytes": 4320,
+   "sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 696,
+   "sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+  },
+  "verify_ho58_offline.py": {
+   "bytes": 7204,
+   "sha256": "53b8760e430e075c521bf1ad2c28903bcd59cab96f4d834d7755721a867b2039"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 2049,
+   "sha256": "3407ac1baae12f9b6492298fd4284070d678092b240b4a00e5698f5a1c258236"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 895,
+   "sha256": "8c3809c05b61110ac4c49d8816156c8c4b4d4f5b3a750b373e109098ecd7d9e5"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 2283,
+   "sha256": "4de51681180b35f98a2d0d175ef548775788e59b85bc9fc8c209a21671c88d17"
+  }
+ },
+ "raw_results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+ "raw_results_bytes": 1018509
+}

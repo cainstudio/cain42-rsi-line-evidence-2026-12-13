@@ -1,0 +1,10 @@
+tasks 480  mean |N| 156.9
+wrong {'SHORT': 265, 'MID': 92, 'LONG': 317, 'RAND': 106, 'DSB': 257, 'DSBM': 262, 'SEQ8': 115, 'SEQ16': 68, 'SEQ_CTRL': 112}
+rejection SHORT=0.000, MID=0.895, LONG=0.245, RAND=0.769, DSB=0.025, DSBM=0.021, SEQ8=0.750, SEQ16=0.843, SEQ_CTRL=0.775
+Q1 SEQ16 vs DSB  b=195 c=6 p=2.73e-50
+Q3 SEQ16 vs CTRL b=61 c=17 p=2.83e-07
+Q4 SEQ8 vs DSB   b=156 c=14 p=8.17e-32
+Q2 rejection SEQ16 0.8432 vs MID 0.8949 (delta -0.0517, bar -0.05)
+select_ops SEQ16 8692.5 / DSB 8000.5 = 1.086x
+flags {'GATE': True, 'Q1': True, 'Q2': False, 'Q3': True, 'Q4': True} verdict SEQUENTIAL_FAMILY_C_NOT_SUPPORTED
+SEQ2 VERIFIED

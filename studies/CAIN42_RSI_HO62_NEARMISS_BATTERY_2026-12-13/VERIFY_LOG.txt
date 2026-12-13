@@ -1,0 +1,6 @@
+rows 4320 tasks 480 scanned 2294
+mean |N| 177.49 short_nonzero 0
+mean rejection {'SHORT': 0.0, 'MID': 0.8847, 'LONG': 0.2436, 'RAND': 0.7707, 'DSB': 0.0185, 'DSBM': 0.0185, 'ORACLE': 0.9709, 'DSB_MID': 0.914, 'DSB_ML': 0.9197}
+pairs {'MID_vs_RAND': (325, 27, '2.24e-66'), 'MID_vs_LONG': (420, 20, '7.25e-99'), 'DSB_vs_DSBM': (3, 5, '0.855'), 'DSB_vs_MID': (1, 462, '1'), 'DSB_vs_ORACLE': (0, 469, '1'), 'DSBMID_vs_MID': (188, 96, '2.57e-08'), 'DSBML_vs_MID': (191, 100, '5.25e-08')}
+flags {'GATE': True, 'H1': True, 'H2': True, 'H3': False, 'H4': False, 'H5': False} VERDICT BAND_EFFECT_ONLY
+HO62 VERIFIED

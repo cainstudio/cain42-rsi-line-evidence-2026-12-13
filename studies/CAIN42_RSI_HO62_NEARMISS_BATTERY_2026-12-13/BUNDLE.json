@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-HO-62-NEARMISS-BATTERY",
+ "directory": "CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13",
+ "commit": "dfdd8507d",
+ "verdict": "BAND_EFFECT_ONLY",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": false,
+  "H5": false
+ },
+ "external_replications": 0,
+ "wall_seconds": null,
+ "prereg_file": "RSI_HO62_PREREGISTRATION.json",
+ "prereg_sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+ },
+ "results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+ "report": "RSI_HO62_REPORT.md",
+ "title": "RSI-HO-62 \u2014 length-blind disagreement selection fails on a short-insufficient family; the ranking only helps once the band is known",
+ "report_verdict_line": "**`BAND_EFFECT_ONLY`** \u2014 GATE \u2705, H1 \u2705, H2 \u2705, H3 \u274c, H4 \u274c, H5 \u274c",
+ "bundle_files": {
+  "RSI_HO62_REPORT.md": {
+   "bytes": 9403,
+   "sha256": "bedd001773fa9b6a1536fa1020fac231bd70bb851a597239fe71ee3a933c4e3a"
+  },
+  "RSI_HO62_PREREGISTRATION.json": {
+   "bytes": 11793,
+   "sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 606,
+   "sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+  },
+  "verify_ho62_offline.py": {
+   "bytes": 7185,
+   "sha256": "6bae2ffb367a1c70aa9ecc9d296e00aa0e0be86a5b75022c810ddbb6ba943faf"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1614,
+   "sha256": "b176255cb492966f8efa6d483a3b8f3268dae76fd4f858df09426b4575644502"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "1aef0c6f9f7ce3f33db2b3f0c099ebb3f68e07d9b0ab2b9f1ca68840e5ce8acc"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 4628,
+   "sha256": "be6eb9dc941928570053b49aa4c0150f20573d6626e400694f6df27591e32318"
+  }
+ },
+ "raw_results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+ "raw_results_bytes": 1384837
+}

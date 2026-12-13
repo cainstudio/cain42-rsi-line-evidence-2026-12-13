@@ -1,0 +1,9 @@
+mean rejection {'SHORT': 0.0, 'MID': 0.8983, 'LONG': 0.2546, 'RAND': 0.7522, 'DSB': 0.2942, 'SEQ': 0.9374, 'RANDSEQ': 0.7499, 'ORACLE': 0.976}
+SEQ_vs_RAND {'b': 345, 'c': 9, 'p': 6.074852670002466e-90}
+SEQ_vs_DSB {'b': 442, 'c': 0, 'p': 8.805254571710335e-134}
+SEQ_vs_MID {'b': 162, 'c': 89, 'p': 2.379126147523665e-06}
+SEQ_vs_RANDSEQ {'b': 358, 'c': 5, 'p': 2.7575502984284898e-99}
+curve {8: {'SHORT': 0.0, 'MID': 0.808, 'RAND': 0.588, 'DSB': 0.022, 'SEQ': 0.876, 'RANDSEQ': 0.586}, 16: {'SHORT': 0.0, 'MID': 0.898, 'RAND': 0.752, 'DSB': 0.294, 'SEQ': 0.937, 'RANDSEQ': 0.75}, 32: {'SHORT': 0.0, 'MID': 0.955, 'RAND': 0.871, 'DSB': 0.905, 'SEQ': 0.965, 'RANDSEQ': 0.871}}
+seq mid frac 0.73 mean |N| 168.1
+flags {'GATE': True, 'S1': True, 'S2': True, 'S3': True, 'S4': True, 'S5': True} verdict BAND_DISCOVERY_SUPPORTED
+HO65 VERIFIED

@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-HO-57-HEADROOM-CARRYOVER",
+ "directory": "CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13",
+ "commit": "9be6c4395",
+ "verdict": "CARRYOVER_SUPPORTED",
+ "flags": {
+  "GATE": true,
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "P4": true,
+  "G1": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 67.29,
+ "prereg_file": "RSI_HO57_PREREGISTRATION.json",
+ "prereg_sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+ },
+ "results_sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822",
+ "report": "RSI_HO57_REPORT.md",
+ "title": "RSI-HO-57 \u2014 cross-family carry-over of self-repair: SUPPORTED, with a length confound in the content control",
+ "report_verdict_line": "**`CARRYOVER_SUPPORTED` \u00b7 `CONTENT_SPECIFIC` (vs a random B-pool battery only \u2014 see confound)** \u00b7 **External replications: 0**",
+ "bundle_files": {
+  "RSI_HO57_REPORT.md": {
+   "bytes": 3987,
+   "sha256": "5e3bd7682ff5c27c302a4127598df8245834a2a785184a5dcd7d9e1be3991538"
+  },
+  "RSI_HO57_PREREGISTRATION.json": {
+   "bytes": 4297,
+   "sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 392,
+   "sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+  },
+  "verify_ho57_offline.py": {
+   "bytes": 4129,
+   "sha256": "5b226b23579b9c96609dca95c5910acc9c76a97f2026d7c746fe93115d9c6e5f"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1754,
+   "sha256": "9adfe25d2b848e2c2b656070ec6a4bdda6583a839460b57ab24f64524b08ecdf"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 714,
+   "sha256": "a284c68b1e1bfaab9ca69d5ec80a1f3a7ff5476b3995573f6f9d7342c3e9d7d8"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 2774,
+   "sha256": "a17958b954a418764fb4293e9e8afeeaf794142b36610468fde8373ba6ac6417"
+  }
+ },
+ "raw_results_sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822",
+ "raw_results_bytes": 669116
+}

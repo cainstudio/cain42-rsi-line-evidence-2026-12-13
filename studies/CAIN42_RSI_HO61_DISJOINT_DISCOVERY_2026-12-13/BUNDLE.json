@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-HO-61-DISJOINT-DISCOVERY",
+ "directory": "CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13",
+ "commit": "acc51acce",
+ "verdict": "DISCOVERY_SUPPORTED",
+ "flags": {
+  "E1": true,
+  "E2": true,
+  "E3": true,
+  "E4": true,
+  "E5": true,
+  "DISJOINT": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 63.47,
+ "prereg_file": "RSI_HO61_PREREGISTRATION.json",
+ "prereg_sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+ },
+ "results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+ "report": "RSI_HO61_REPORT.md",
+ "title": "RSI-HO-61 \u2014 disagreement-selected probes beat the designed short battery under disjoint truth",
+ "report_verdict_line": "**`DISCOVERY_SUPPORTED`** \u2014 E1\u2013E5 all pass; disjointness verified (0 overlap)",
+ "bundle_files": {
+  "RSI_HO61_REPORT.md": {
+   "bytes": 6888,
+   "sha256": "07741ab53a459e7cab336bd75645e83a93f79461296b6e34efdaa5e1ac3b1380"
+  },
+  "RSI_HO61_PREREGISTRATION.json": {
+   "bytes": 3997,
+   "sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 441,
+   "sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+  },
+  "verify_ho61_offline.py": {
+   "bytes": 6507,
+   "sha256": "11de6c6f4d073c36ac63c8fe41953d57f0a4dc4f5e6689789235979b3f6e90a0"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 2067,
+   "sha256": "54bf1c172865fc89f0905e18545114b8041953c7ee415d413a7ea147036344ac"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 914,
+   "sha256": "817a6d3afe00fb20267decaabe8cbd30749bd037488c1c2b3643ec2f9c3530e3"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 2173,
+   "sha256": "07a3168575c36039bf08b2f7fbfc58f9b07f47aea64fce5c3dd151ea4a2e1cf3"
+  }
+ },
+ "raw_results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+ "raw_results_bytes": 964444
+}

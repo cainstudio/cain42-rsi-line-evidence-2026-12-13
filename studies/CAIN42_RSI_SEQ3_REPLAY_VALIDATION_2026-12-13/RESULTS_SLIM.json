@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.rsi_seq3.replay_validation.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-SEQ-3-REPLAY-VALIDATION",
+ "prereg_sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa",
+ "rfc3161_verified": true,
+ "wall_seconds": 10.45,
+ "external_replications": 0,
+ "verdict": "REPLAY_VALIDATED",
+ "flags": {
+  "V1": true,
+  "V2": true,
+  "V3": true,
+  "V4": true
+ },
+ "stats": {
+  "n_tasks": 96,
+  "wrong_replay": {
+   "SHORT": 56,
+   "MID": 16,
+   "RAND": 22,
+   "DSB": 57,
+   "SEQ16": 15
+  },
+  "wrong_search": {
+   "SHORT": 56,
+   "MID": 16,
+   "RAND": 22,
+   "DSB": 57,
+   "SEQ16": 15
+  },
+  "agree_pid": 1.0,
+  "agree_wrong": 1.0,
+  "V3": {
+   "b": 7,
+   "c": 6,
+   "p_one_sided": 0.5
+  },
+  "V4": {
+   "b": 42,
+   "c": 0,
+   "p_one_sided": 2.2737367544323206e-13
+  },
+  "search_ops_mean": 970.2
+ },
+ "tasks": 96,
+ "scanned": 456,
+ "seed_base": 72026868,
+ "omitted_fields": [
+  "precompute_seconds",
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+ "raw_results_bytes": 150525
+}

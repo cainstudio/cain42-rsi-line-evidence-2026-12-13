@@ -1,0 +1,653 @@
+{
+ "schema": "cain42.rsi_pgi2.robust_induction.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-2-ROBUST-INDUCTION",
+ "prereg_sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219",
+ "rfc3161_verified": true,
+ "wall_seconds": 204.32,
+ "external_replications": 0,
+ "verdict": "LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "R": true
+ },
+ "stats": {
+  "8": {
+   "POOLED": {
+    "n": 768,
+    "P_wrong": {
+     "EMPTY": 107,
+     "LEN": 56,
+     "LEN_RANDPOOL": 78,
+     "CLIPPED": 57,
+     "UNIFORM": 76,
+     "DESIGNED": 40
+    },
+    "len_vs_uniform": {
+     "b": 28,
+     "c": 8,
+     "p_one_sided": 0.0005966214812360704
+    },
+    "len_vs_lenrandpool": {
+     "b": 33,
+     "c": 11,
+     "p_one_sided": 0.0006300169081328022
+    },
+    "clipped_vs_uniform": {
+     "b": 30,
+     "c": 11,
+     "p_one_sided": 0.002162002467230195
+    },
+    "len_vs_designed": {
+     "b": 12,
+     "c": 28,
+     "p_one_sided": 0.9967867119521543
+    },
+    "designed_vs_len": {
+     "b": 28,
+     "c": 12,
+     "p_one_sided": 0.008294501687487355
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0681,
+     "LEN_RANDPOOL": 1.0366,
+     "CLIPPED": 1.0729,
+     "UNIFORM": 1.0441,
+     "DESIGNED": 1.0924
+    }
+   },
+   "H0": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 30,
+     "LEN": 18,
+     "LEN_RANDPOOL": 21,
+     "CLIPPED": 15,
+     "UNIFORM": 20,
+     "DESIGNED": 8
+    },
+    "len_vs_uniform": {
+     "b": 7,
+     "c": 5,
+     "p_one_sided": 0.38720703125
+    },
+    "len_vs_lenrandpool": {
+     "b": 6,
+     "c": 3,
+     "p_one_sided": 0.25390625
+    },
+    "clipped_vs_uniform": {
+     "b": 10,
+     "c": 5,
+     "p_one_sided": 0.15087890625
+    },
+    "len_vs_designed": {
+     "b": 2,
+     "c": 12,
+     "p_one_sided": 0.99908447265625
+    },
+    "designed_vs_len": {
+     "b": 12,
+     "c": 2,
+     "p_one_sided": 0.0064697265625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0648,
+     "LEN_RANDPOOL": 1.0347,
+     "CLIPPED": 1.0813,
+     "UNIFORM": 1.0504,
+     "DESIGNED": 1.1151
+    }
+   },
+   "H1": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 29,
+     "LEN": 13,
+     "LEN_RANDPOOL": 25,
+     "CLIPPED": 15,
+     "UNIFORM": 24,
+     "DESIGNED": 10
+    },
+    "len_vs_uniform": {
+     "b": 12,
+     "c": 1,
+     "p_one_sided": 0.001708984375
+    },
+    "len_vs_lenrandpool": {
+     "b": 13,
+     "c": 1,
+     "p_one_sided": 0.00091552734375
+    },
+    "clipped_vs_uniform": {
+     "b": 9,
+     "c": 0,
+     "p_one_sided": 0.001953125
+    },
+    "len_vs_designed": {
+     "b": 3,
+     "c": 6,
+     "p_one_sided": 0.91015625
+    },
+    "designed_vs_len": {
+     "b": 6,
+     "c": 3,
+     "p_one_sided": 0.25390625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0854,
+     "LEN_RANDPOOL": 1.018,
+     "CLIPPED": 1.0881,
+     "UNIFORM": 1.018,
+     "DESIGNED": 1.1029
+    }
+   },
+   "H2": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 24,
+     "LEN": 13,
+     "LEN_RANDPOOL": 16,
+     "CLIPPED": 14,
+     "UNIFORM": 16,
+     "DESIGNED": 9
+    },
+    "len_vs_uniform": {
+     "b": 5,
+     "c": 2,
+     "p_one_sided": 0.2265625
+    },
+    "len_vs_lenrandpool": {
+     "b": 7,
+     "c": 4,
+     "p_one_sided": 0.2744140625
+    },
+    "clipped_vs_uniform": {
+     "b": 6,
+     "c": 4,
+     "p_one_sided": 0.376953125
+    },
+    "len_vs_designed": {
+     "b": 0,
+     "c": 4,
+     "p_one_sided": 1.0
+    },
+    "designed_vs_len": {
+     "b": 4,
+     "c": 0,
+     "p_one_sided": 0.0625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0411,
+     "LEN_RANDPOOL": 1.0505,
+     "CLIPPED": 1.0473,
+     "UNIFORM": 1.0487,
+     "DESIGNED": 1.0774
+    }
+   },
+   "H3": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 24,
+     "LEN": 12,
+     "LEN_RANDPOOL": 16,
+     "CLIPPED": 13,
+     "UNIFORM": 16,
+     "DESIGNED": 13
+    },
+    "len_vs_uniform": {
+     "b": 4,
+     "c": 0,
+     "p_one_sided": 0.0625
+    },
+    "len_vs_lenrandpool": {
+     "b": 7,
+     "c": 3,
+     "p_one_sided": 0.171875
+    },
+    "clipped_vs_uniform": {
+     "b": 5,
+     "c": 2,
+     "p_one_sided": 0.2265625
+    },
+    "len_vs_designed": {
+     "b": 7,
+     "c": 6,
+     "p_one_sided": 0.5
+    },
+    "designed_vs_len": {
+     "b": 6,
+     "c": 7,
+     "p_one_sided": 0.70947265625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0802,
+     "LEN_RANDPOOL": 1.0432,
+     "CLIPPED": 1.0739,
+     "UNIFORM": 1.058,
+     "DESIGNED": 1.0738
+    }
+   },
+   "A": {
+    "n": 384,
+    "P_wrong": {
+     "EMPTY": 60,
+     "LEN": 29,
+     "LEN_RANDPOOL": 42,
+     "CLIPPED": 32,
+     "UNIFORM": 39,
+     "DESIGNED": 18
+    },
+    "len_vs_uniform": {
+     "b": 15,
+     "c": 5,
+     "p_one_sided": 0.020694732666015625
+    },
+    "len_vs_lenrandpool": {
+     "b": 19,
+     "c": 6,
+     "p_one_sided": 0.007316648960113525
+    },
+    "clipped_vs_uniform": {
+     "b": 15,
+     "c": 8,
+     "p_one_sided": 0.10501980781555176
+    },
+    "len_vs_designed": {
+     "b": 8,
+     "c": 19,
+     "p_one_sided": 0.9904213547706604
+    },
+    "designed_vs_len": {
+     "b": 19,
+     "c": 8,
+     "p_one_sided": 0.026119492948055267
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.073,
+     "LEN_RANDPOOL": 1.0346,
+     "CLIPPED": 1.0787,
+     "UNIFORM": 1.0454,
+     "DESIGNED": 1.1017
+    }
+   },
+   "C": {
+    "n": 384,
+    "P_wrong": {
+     "EMPTY": 47,
+     "LEN": 27,
+     "LEN_RANDPOOL": 36,
+     "CLIPPED": 25,
+     "UNIFORM": 37,
+     "DESIGNED": 22
+    },
+    "len_vs_uniform": {
+     "b": 13,
+     "c": 3,
+     "p_one_sided": 0.0106353759765625
+    },
+    "len_vs_lenrandpool": {
+     "b": 14,
+     "c": 5,
+     "p_one_sided": 0.0317840576171875
+    },
+    "clipped_vs_uniform": {
+     "b": 15,
+     "c": 3,
+     "p_one_sided": 0.0037689208984375
+    },
+    "len_vs_designed": {
+     "b": 4,
+     "c": 9,
+     "p_one_sided": 0.953857421875
+    },
+    "designed_vs_len": {
+     "b": 9,
+     "c": 4,
+     "p_one_sided": 0.1334228515625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0626,
+     "LEN_RANDPOOL": 1.0389,
+     "CLIPPED": 1.0663,
+     "UNIFORM": 1.0425,
+     "DESIGNED": 1.0819
+    }
+   }
+  },
+  "16": {
+   "POOLED": {
+    "n": 768,
+    "P_wrong": {
+     "EMPTY": 107,
+     "LEN": 41,
+     "LEN_RANDPOOL": 72,
+     "CLIPPED": 29,
+     "UNIFORM": 43,
+     "DESIGNED": 30
+    },
+    "len_vs_uniform": {
+     "b": 20,
+     "c": 18,
+     "p_one_sided": 0.43570733968226705
+    },
+    "len_vs_lenrandpool": {
+     "b": 42,
+     "c": 11,
+     "p_one_sided": 1.1237797011620643e-05
+    },
+    "clipped_vs_uniform": {
+     "b": 28,
+     "c": 14,
+     "p_one_sided": 0.021779260961920954
+    },
+    "len_vs_designed": {
+     "b": 12,
+     "c": 23,
+     "p_one_sided": 0.9795202042441815
+    },
+    "designed_vs_len": {
+     "b": 23,
+     "c": 12,
+     "p_one_sided": 0.04476553946733475
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0913,
+     "LEN_RANDPOOL": 1.0457,
+     "CLIPPED": 1.1108,
+     "UNIFORM": 1.0872,
+     "DESIGNED": 1.1006
+    }
+   },
+   "H0": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 30,
+     "LEN": 7,
+     "LEN_RANDPOOL": 17,
+     "CLIPPED": 10,
+     "UNIFORM": 10,
+     "DESIGNED": 10
+    },
+    "len_vs_uniform": {
+     "b": 5,
+     "c": 2,
+     "p_one_sided": 0.2265625
+    },
+    "len_vs_lenrandpool": {
+     "b": 12,
+     "c": 2,
+     "p_one_sided": 0.0064697265625
+    },
+    "clipped_vs_uniform": {
+     "b": 6,
+     "c": 6,
+     "p_one_sided": 0.61279296875
+    },
+    "len_vs_designed": {
+     "b": 6,
+     "c": 3,
+     "p_one_sided": 0.25390625
+    },
+    "designed_vs_len": {
+     "b": 3,
+     "c": 6,
+     "p_one_sided": 0.91015625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.1144,
+     "LEN_RANDPOOL": 1.0714,
+     "CLIPPED": 1.099,
+     "UNIFORM": 1.1057,
+     "DESIGNED": 1.0702
+    }
+   },
+   "H1": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 29,
+     "LEN": 14,
+     "LEN_RANDPOOL": 24,
+     "CLIPPED": 6,
+     "UNIFORM": 12,
+     "DESIGNED": 4
+    },
+    "len_vs_uniform": {
+     "b": 7,
+     "c": 9,
+     "p_one_sided": 0.7727508544921875
+    },
+    "len_vs_lenrandpool": {
+     "b": 13,
+     "c": 3,
+     "p_one_sided": 0.0106353759765625
+    },
+    "clipped_vs_uniform": {
+     "b": 9,
+     "c": 3,
+     "p_one_sided": 0.072998046875
+    },
+    "len_vs_designed": {
+     "b": 0,
+     "c": 10,
+     "p_one_sided": 1.0
+    },
+    "designed_vs_len": {
+     "b": 10,
+     "c": 0,
+     "p_one_sided": 0.0009765625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0809,
+     "LEN_RANDPOOL": 1.021,
+     "CLIPPED": 1.1358,
+     "UNIFORM": 1.0947,
+     "DESIGNED": 1.1197
+    }
+   },
+   "H2": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 24,
+     "LEN": 10,
+     "LEN_RANDPOOL": 16,
+     "CLIPPED": 8,
+     "UNIFORM": 14,
+     "DESIGNED": 10
+    },
+    "len_vs_uniform": {
+     "b": 7,
+     "c": 3,
+     "p_one_sided": 0.171875
+    },
+    "len_vs_lenrandpool": {
+     "b": 7,
+     "c": 1,
+     "p_one_sided": 0.03515625
+    },
+    "clipped_vs_uniform": {
+     "b": 9,
+     "c": 3,
+     "p_one_sided": 0.072998046875
+    },
+    "len_vs_designed": {
+     "b": 3,
+     "c": 3,
+     "p_one_sided": 0.65625
+    },
+    "designed_vs_len": {
+     "b": 3,
+     "c": 3,
+     "p_one_sided": 0.65625
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0764,
+     "LEN_RANDPOOL": 1.0442,
+     "CLIPPED": 1.0848,
+     "UNIFORM": 1.0552,
+     "DESIGNED": 1.0822
+    }
+   },
+   "H3": {
+    "n": 192,
+    "P_wrong": {
+     "EMPTY": 24,
+     "LEN": 10,
+     "LEN_RANDPOOL": 15,
+     "CLIPPED": 5,
+     "UNIFORM": 7,
+     "DESIGNED": 6
+    },
+    "len_vs_uniform": {
+     "b": 1,
+     "c": 4,
+     "p_one_sided": 0.96875
+    },
+    "len_vs_lenrandpool": {
+     "b": 10,
+     "c": 5,
+     "p_one_sided": 0.15087890625
+    },
+    "clipped_vs_uniform": {
+     "b": 4,
+     "c": 2,
+     "p_one_sided": 0.34375
+    },
+    "len_vs_designed": {
+     "b": 3,
+     "c": 7,
+     "p_one_sided": 0.9453125
+    },
+    "designed_vs_len": {
+     "b": 7,
+     "c": 3,
+     "p_one_sided": 0.171875
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0916,
+     "LEN_RANDPOOL": 1.0445,
+     "CLIPPED": 1.123,
+     "UNIFORM": 1.0912,
+     "DESIGNED": 1.1301
+    }
+   },
+   "A": {
+    "n": 384,
+    "P_wrong": {
+     "EMPTY": 60,
+     "LEN": 25,
+     "LEN_RANDPOOL": 36,
+     "CLIPPED": 14,
+     "UNIFORM": 26,
+     "DESIGNED": 15
+    },
+    "len_vs_uniform": {
+     "b": 11,
+     "c": 10,
+     "p_one_sided": 0.5
+    },
+    "len_vs_lenrandpool": {
+     "b": 17,
+     "c": 6,
+     "p_one_sided": 0.01734483242034912
+    },
+    "clipped_vs_uniform": {
+     "b": 16,
+     "c": 4,
+     "p_one_sided": 0.005908966064453125
+    },
+    "len_vs_designed": {
+     "b": 7,
+     "c": 17,
+     "p_one_sided": 0.9886720776557922
+    },
+    "designed_vs_len": {
+     "b": 17,
+     "c": 7,
+     "p_one_sided": 0.03195732831954956
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.098,
+     "LEN_RANDPOOL": 1.0563,
+     "CLIPPED": 1.1168,
+     "UNIFORM": 1.0899,
+     "DESIGNED": 1.1083
+    }
+   },
+   "C": {
+    "n": 384,
+    "P_wrong": {
+     "EMPTY": 47,
+     "LEN": 16,
+     "LEN_RANDPOOL": 36,
+     "CLIPPED": 15,
+     "UNIFORM": 17,
+     "DESIGNED": 15
+    },
+    "len_vs_uniform": {
+     "b": 9,
+     "c": 8,
+     "p_one_sided": 0.5
+    },
+    "len_vs_lenrandpool": {
+     "b": 25,
+     "c": 5,
+     "p_one_sided": 0.00016245711594820023
+    },
+    "clipped_vs_uniform": {
+     "b": 12,
+     "c": 10,
+     "p_one_sided": 0.4159059524536133
+    },
+    "len_vs_designed": {
+     "b": 5,
+     "c": 6,
+     "p_one_sided": 0.7255859375
+    },
+    "designed_vs_len": {
+     "b": 6,
+     "c": 5,
+     "p_one_sided": 0.5
+    },
+    "ops_vs_empty": {
+     "EMPTY": 1.0,
+     "LEN": 1.0836,
+     "LEN_RANDPOOL": 1.0335,
+     "CLIPPED": 1.1039,
+     "UNIFORM": 1.084,
+     "DESIGNED": 1.0919
+    }
+   }
+  }
+ },
+ "omitted_fields": [
+  "batteries",
+  "extra",
+  "harvest_summaries",
+  "harvests",
+  "model_calls",
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+ "raw_results_bytes": 2323935
+}

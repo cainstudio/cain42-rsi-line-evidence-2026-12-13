@@ -1,0 +1,147 @@
+{
+ "schema": "cain42.rsi_ho65.independent_seq.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-65-INDEPENDENT-SEQ",
+ "prereg_sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d",
+ "rfc3161_verified": true,
+ "wall_seconds": 133.01,
+ "external_replications": 0,
+ "verdict": "BAND_DISCOVERY_SUPPORTED",
+ "flags": {
+  "GATE": true,
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true
+ },
+ "stats": {
+  "n_tasks": 480,
+  "mean_near_n": 168.09583333333333,
+  "mean_rejection": {
+   "SHORT": 0.0,
+   "MID": 0.8983428899123508,
+   "LONG": 0.2545521257741428,
+   "RAND": 0.7521629993814122,
+   "DSB": 0.29417262255537197,
+   "SEQ": 0.9374064268318292,
+   "RANDSEQ": 0.7499081997380761,
+   "ORACLE": 0.9759687793976867
+  },
+  "composition": {
+   "SHORT": {
+    "short": 16.0,
+    "mid": 0.0,
+    "long": 0.0
+   },
+   "MID": {
+    "short": 0.0,
+    "mid": 16.0,
+    "long": 0.0
+   },
+   "LONG": {
+    "short": 0.0,
+    "mid": 0.0,
+    "long": 16.0
+   },
+   "RAND": {
+    "short": 5.4125,
+    "mid": 5.258333333333334,
+    "long": 5.329166666666667
+   },
+   "DSB": {
+    "short": 14.729166666666666,
+    "mid": 1.0791666666666666,
+    "long": 0.19166666666666668
+   },
+   "SEQ": {
+    "short": 3.277083333333333,
+    "mid": 11.675,
+    "long": 1.0479166666666666
+   },
+   "RANDSEQ": {
+    "short": 5.4625,
+    "mid": 5.227083333333334,
+    "long": 5.310416666666667
+   },
+   "ORACLE": {
+    "short": 0.0,
+    "mid": 4.747916666666667,
+    "long": 0.4166666666666667
+   }
+  },
+  "mean_select_ops": {
+   "SHORT": 32.0,
+   "MID": 32.0,
+   "LONG": 32.0,
+   "RAND": 32.0,
+   "DSB": 5143.9875,
+   "SEQ": 302344.30625,
+   "RANDSEQ": 302344.30625,
+   "ORACLE": 117654.5
+  },
+  "pairs": {
+   "SEQ_vs_RAND": {
+    "b": 345,
+    "c": 9,
+    "p": 6.074852670002466e-90
+   },
+   "SEQ_vs_DSB": {
+    "b": 442,
+    "c": 0,
+    "p": 8.805254571710335e-134
+   },
+   "SEQ_vs_MID": {
+    "b": 162,
+    "c": 89,
+    "p": 2.379126147523665e-06
+   },
+   "SEQ_vs_RANDSEQ": {
+    "b": 358,
+    "c": 5,
+    "p": 2.7575502984284898e-99
+   },
+   "MID_vs_RAND": {
+    "b": 322,
+    "c": 24,
+    "p": 4.651548753556786e-68
+   }
+  },
+  "curve": {
+   "8": {
+    "SHORT": 0.0,
+    "MID": 0.8077766962379587,
+    "RAND": 0.5883880576290608,
+    "DSB": 0.022362927971576227,
+    "SEQ": 0.8764129974206283,
+    "RANDSEQ": 0.5855367976048466
+   },
+   "16": {
+    "SHORT": 0.0,
+    "MID": 0.8983428899123508,
+    "RAND": 0.7521629993814122,
+    "DSB": 0.29417262255537197,
+    "SEQ": 0.9374064268318292,
+    "RANDSEQ": 0.7499081997380761
+   },
+   "32": {
+    "SHORT": 0.0,
+    "MID": 0.9549470623557429,
+    "RAND": 0.8707972228308031,
+    "DSB": 0.9053366691087117,
+    "SEQ": 0.9649013965714007,
+    "RANDSEQ": 0.8714356805762667
+   }
+  },
+  "seq_mid_frac": 0.7296875
+ },
+ "omitted_fields": [
+  "precompute_seconds",
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+ "raw_results_bytes": 4282266
+}

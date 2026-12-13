@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.rsi_ho61.disjoint_discovery.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-61-DISJOINT-DISCOVERY",
+ "prereg_sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510",
+ "rfc3161_verified": true,
+ "wall_seconds": 63.47,
+ "external_replications": 0,
+ "verdict": "DISCOVERY_SUPPORTED",
+ "flags": {
+  "E1": true,
+  "E2": true,
+  "E3": true,
+  "E4": true,
+  "E5": true,
+  "DISJOINT": true
+ },
+ "stats": {
+  "n_tasks": 480,
+  "wrong": {
+   "BASE": 114,
+   "SHORT": 45,
+   "DSB": 26,
+   "DSBM": 51,
+   "RAND": 57,
+   "LONG": 92
+  },
+  "true": {
+   "BASE": 209,
+   "SHORT": 252,
+   "DSB": 266,
+   "DSBM": 248,
+   "RAND": 248,
+   "LONG": 221
+  },
+  "search_ops": {
+   "BASE": 1591.4979166666667,
+   "SHORT": 1823.7458333333334,
+   "DSB": 1856.46875,
+   "DSBM": 1799.225,
+   "RAND": 1770.0520833333333,
+   "LONG": 1661.6104166666667
+  },
+  "select_ops": {
+   "BASE": 0.0,
+   "SHORT": 16.0,
+   "DSB": 5028.0,
+   "DSBM": 16.0,
+   "RAND": 16.0,
+   "LONG": 16.0
+  },
+  "total_ops": {
+   "BASE": 1591.4979166666667,
+   "SHORT": 1839.7458333333334,
+   "DSB": 6884.46875,
+   "DSBM": 1815.225,
+   "RAND": 1786.0520833333333,
+   "LONG": 1677.6104166666667
+  },
+  "dsb_vs_base": {
+   "b": 88,
+   "c": 0,
+   "p": 3.2311742677852644e-27
+  },
+  "dsb_vs_rand": {
+   "b": 34,
+   "c": 3,
+   "p": 6.165646482259035e-08
+  },
+  "dsb_vs_match": {
+   "b": 27,
+   "c": 2,
+   "p": 8.121132850646973e-07
+  },
+  "dsb_vs_short": {
+   "b": 25,
+   "c": 6,
+   "p": 0.0004389551468193531
+  },
+  "short_vs_base": {
+   "b": 69,
+   "c": 0,
+   "p": 1.6940658945086007e-21
+  },
+  "short_vs_match": {
+   "b": 19,
+   "c": 13,
+   "p": 0.18854279373772442
+  },
+  "reduction_dsb": 0.7719298245614035,
+  "reduction_short": 0.6052631578947368,
+  "short_frac_dsb": 0.5828125,
+  "fits_mean": 14.15625,
+  "overlap_max": 0,
+  "universe_truth_overlap_max": 0
+ },
+ "omitted_fields": [
+  "raw_rows",
+  "rfc3161_tsa"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+ "raw_results_bytes": 964444
+}

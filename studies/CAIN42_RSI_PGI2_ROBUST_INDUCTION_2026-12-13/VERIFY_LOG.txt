@@ -1,0 +1,6 @@
+N=8 pooled {'EMPTY': 107, 'LEN': 56, 'LEN_RANDPOOL': 78, 'CLIPPED': 57, 'UNIFORM': 76, 'DESIGNED': 40}  LEN<UNIF (28, 8) p=0.000597  LEN<LENRP (33, 11) p=0.00063  CLIP<UNIF (30, 11) p=0.00216
+   per-harvest LEN/UNIFORM: [(18, 20), (13, 24), (13, 16), (12, 16)]
+N=16 pooled {'EMPTY': 107, 'LEN': 41, 'LEN_RANDPOOL': 72, 'CLIPPED': 29, 'UNIFORM': 43, 'DESIGNED': 30}  LEN<UNIF (20, 18) p=0.436  LEN<LENRP (42, 11) p=1.12e-05  CLIP<UNIF (28, 14) p=0.0218
+   per-harvest LEN/UNIFORM: [(7, 10), (14, 12), (10, 14), (10, 7)]
+flags {'GATE': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'R': True} verdict LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN
+PGI2 VERIFIED

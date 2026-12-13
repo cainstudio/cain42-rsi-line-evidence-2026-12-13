@@ -1,0 +1,1100 @@
+{
+ "schema": "cain42.rsi_line_evidence.bundle.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-13T12:30:16Z",
+ "scope": "Curated Dec-2026 RSI line: every study named in README.md, with report, preregistration, verifier, verification log, Merkle manifest and results metadata (raw_rows omitted; sha256 recorded).",
+ "curated_studies": [
+  {
+   "study_id": "RSI-HO-57-HEADROOM-CARRYOVER",
+   "directory": "CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13",
+   "commit": "9be6c4395",
+   "verdict": "CARRYOVER_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "G1": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 67.29,
+   "prereg_file": "RSI_HO57_PREREGISTRATION.json",
+   "prereg_sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+   },
+   "results_sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822",
+   "report": "RSI_HO57_REPORT.md",
+   "title": "RSI-HO-57 \u2014 cross-family carry-over of self-repair: SUPPORTED, with a length confound in the content control",
+   "report_verdict_line": "**`CARRYOVER_SUPPORTED` \u00b7 `CONTENT_SPECIFIC` (vs a random B-pool battery only \u2014 see confound)** \u00b7 **External replications: 0**",
+   "bundle_files": {
+    "RSI_HO57_REPORT.md": {
+     "bytes": 3987,
+     "sha256": "5e3bd7682ff5c27c302a4127598df8245834a2a785184a5dcd7d9e1be3991538"
+    },
+    "RSI_HO57_PREREGISTRATION.json": {
+     "bytes": 4297,
+     "sha256": "373e60f1c0f992d5fcc01e5843c9c402b03ca6abeea00cb05f1efa4e249d1b04"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 392,
+     "sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
+    },
+    "verify_ho57_offline.py": {
+     "bytes": 4129,
+     "sha256": "5b226b23579b9c96609dca95c5910acc9c76a97f2026d7c746fe93115d9c6e5f"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1754,
+     "sha256": "9adfe25d2b848e2c2b656070ec6a4bdda6583a839460b57ab24f64524b08ecdf"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 714,
+     "sha256": "a284c68b1e1bfaab9ca69d5ec80a1f3a7ff5476b3995573f6f9d7342c3e9d7d8"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 2774,
+     "sha256": "a17958b954a418764fb4293e9e8afeeaf794142b36610468fde8373ba6ac6417"
+    }
+   },
+   "raw_results_sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822",
+   "raw_results_bytes": 669116
+  },
+  {
+   "study_id": "RSI-HO-58-LENGTH-FALSIFICATION",
+   "directory": "CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13",
+   "commit": "119e72a84",
+   "verdict": "LENGTH_EXPLAINS",
+   "flags": {
+    "GATE": true,
+    "R": true,
+    "F1": false,
+    "F2": false,
+    "G_FULL_F1": false
+   },
+   "external_replications": 0,
+   "wall_seconds": 131.92,
+   "prereg_file": "RSI_HO58_PREREGISTRATION.json",
+   "prereg_sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a",
+   "prereg_sha_match": true,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+   },
+   "results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+   "report": "RSI_HO58_REPORT.md",
+   "title": "RSI-HO-58 \u2014 length falsification: the cross-family \"content\" advantage is short-input exposure",
+   "report_verdict_line": "**`LENGTH_EXPLAINS`** \u2014 replication \u2705, selection \u274c, short-input control \u274c (short control is *better*)",
+   "bundle_files": {
+    "RSI_HO58_REPORT.md": {
+     "bytes": 6003,
+     "sha256": "a1888428f38f1c5dedab59f968c4861224688f8309489b79f874f9f6d239b5e1"
+    },
+    "RSI_HO58_PREREGISTRATION.json": {
+     "bytes": 4320,
+     "sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 696,
+     "sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
+    },
+    "verify_ho58_offline.py": {
+     "bytes": 7204,
+     "sha256": "53b8760e430e075c521bf1ad2c28903bcd59cab96f4d834d7755721a867b2039"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 2049,
+     "sha256": "3407ac1baae12f9b6492298fd4284070d678092b240b4a00e5698f5a1c258236"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 895,
+     "sha256": "8c3809c05b61110ac4c49d8816156c8c4b4d4f5b3a750b373e109098ecd7d9e5"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 2283,
+     "sha256": "4de51681180b35f98a2d0d175ef548775788e59b85bc9fc8c209a21671c88d17"
+    }
+   },
+   "raw_results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+   "raw_results_bytes": 1018509
+  },
+  {
+   "study_id": "RSI-HO-59-LEARNING-VS-DESIGN",
+   "directory": "CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "DESIGN_SUFFICES",
+   "flags": {
+    "GATE": true,
+    "Q0": true,
+    "Q1": false,
+    "Q2": false,
+    "Q3": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 193.65,
+   "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+   "prereg_sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
+   },
+   "results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+   "report": "RSI_HO59_REPORT.md",
+   "title": "RSI-HO-59A \u2014 online self-repair is dominated by a static short-input battery",
+   "report_verdict_line": "**`DESIGN_SUFFICES`** \u2014 the fixed design beats the learning mechanism outright; learning adds nothing on top",
+   "bundle_files": {
+    "RSI_HO59_REPORT.md": {
+     "bytes": 5325,
+     "sha256": "b1372ef3361547caef8ef89c7a466c50d6f1dc71459c5bc3b859a0581cdcb63b"
+    },
+    "RSI_HO59_PREREGISTRATION.json": {
+     "bytes": 4588,
+     "sha256": "a806045e095639907a52569c7d4f9dff6bf5cae68e47334f9ea662a813ef0dea"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 624,
+     "sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
+    },
+    "verify_ho59_offline.py": {
+     "bytes": 6050,
+     "sha256": "3dd40e7a3128abdea69651cdce3a7bc5c642d94386c50bdb9af136505c128bc9"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1614,
+     "sha256": "1ae13b83fe38ae95ca82760a607c3ca2d53f58533d3dc8e1e618738fe7ddaf1e"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "3de4d53f48c79c78aa9ee84372d1c5b1a6706adcf2f4f8e0e504b3bf6121f009"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 2971,
+     "sha256": "a7577d5d980e1347a436f6e202e3cfb4fe625ee11b08c2644f6709920739e347"
+    }
+   },
+   "raw_results_sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8",
+   "raw_results_bytes": 596247
+  },
+  {
+   "study_id": "RSI-HO-59-STATIC-SHORT",
+   "directory": "CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "STATIC_SHORT_DOMINATES",
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": false,
+    "H5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 80.32,
+   "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+   "prereg_sha256": "33c153c074dd4df1284183bdedf12ae0d359a35976b50807110f890715f4e159",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
+   },
+   "results_sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396",
+   "report": "RSI_HO59_REPORT.md",
+   "title": "RSI-HO-59B \u2014 the short-input advantage is length-specific, not battery volume; static short dominates the harvest",
+   "report_verdict_line": "**`STATIC_SHORT_DOMINATES`** (H1, H2, H3 all pass; H4 fails; H5 passes)",
+   "bundle_files": {
+    "RSI_HO59_REPORT.md": {
+     "bytes": 4965,
+     "sha256": "07d9af5e0130dc3ffdad57b0400821d7e85e7071909f2f2a21f09fb2b77e07cc"
+    },
+    "RSI_HO59_PREREGISTRATION.json": {
+     "bytes": 29329,
+     "sha256": "33c153c074dd4df1284183bdedf12ae0d359a35976b50807110f890715f4e159"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 591,
+     "sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
+    },
+    "verify_ho59_offline.py": {
+     "bytes": 6339,
+     "sha256": "613a4fd64b8851cbd3c960f30e1435533e85af137b3135463ea4347d3a4ac097"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1609,
+     "sha256": "e219414545f27cde70b3c7a0d78dcd294586e53e9613f0b06f10e4ca071faa87"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "bbcd343e332fc0d401803b2ea9be06da04ce0817abaf7d7a2d8003623f868904"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 2703,
+     "sha256": "1ceb5c3b79262333d04222ddcd9f8b5b69566c1e4a461f6001a35dd3e9703fae"
+    }
+   },
+   "raw_results_sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396",
+   "raw_results_bytes": 982551
+  },
+  {
+   "study_id": "RSI-HO-60-DISJOINT-COVERAGE",
+   "directory": "CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13",
+   "commit": "af44a09ef",
+   "verdict": "PARTIAL",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 158.17,
+   "prereg_file": "RSI_HO60_PREREGISTRATION.json",
+   "prereg_sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+   },
+   "results_sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d",
+   "report": "RSI_HO60_REPORT.md",
+   "title": "RSI-HO-60B \u2014 disjoint-battery re-test: the short-input advantage survives, but it is not a coverage effect",
+   "report_verdict_line": "**`PARTIAL`** \u2014 H1 \u2705 (short battery beats long/empty under disjointness), H2 \u274c (a mixed battery is *not* the best on mixed truth), H3 \u2705 (deployment-matched sampling is competitive), H4 \u2705 (zero overlap)",
+   "bundle_files": {
+    "RSI_HO60_REPORT.md": {
+     "bytes": 6501,
+     "sha256": "6c56b954853b2818fceeed671d1af68c575f69993b93ad4f3c2d003192f5b723"
+    },
+    "RSI_HO60_PREREGISTRATION.json": {
+     "bytes": 284391,
+     "sha256": "3d0bc95853808989cba66c1038e209f3298623bc4b532dba46144b02961880ed"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 903,
+     "sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
+    },
+    "verify_ho60_offline.py": {
+     "bytes": 9132,
+     "sha256": "eb8a6059712c846d77ecd9207dd4df3e4b7aca885438645fb58f91e6efc6acf4"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1616,
+     "sha256": "64e5128a40084495790d15fd797d8276388751e32afed6eee8ad7521ef1413eb"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "00eabfe096ad066c083b89cef7be700b76656f37d59ee0c548f12ee782b17c46"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 3842,
+     "sha256": "0d84e5d95776f9834afe03dcce04510c527095f57e65c2512b470b205636a616"
+    }
+   },
+   "raw_results_sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d",
+   "raw_results_bytes": 1387782
+  },
+  {
+   "study_id": "RSI-HO-61-DISJOINT-DISCOVERY",
+   "directory": "CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13",
+   "commit": "acc51acce",
+   "verdict": "DISCOVERY_SUPPORTED",
+   "flags": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "DISJOINT": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 63.47,
+   "prereg_file": "RSI_HO61_PREREGISTRATION.json",
+   "prereg_sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+   },
+   "results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+   "report": "RSI_HO61_REPORT.md",
+   "title": "RSI-HO-61 \u2014 disagreement-selected probes beat the designed short battery under disjoint truth",
+   "report_verdict_line": "**`DISCOVERY_SUPPORTED`** \u2014 E1\u2013E5 all pass; disjointness verified (0 overlap)",
+   "bundle_files": {
+    "RSI_HO61_REPORT.md": {
+     "bytes": 6888,
+     "sha256": "07741ab53a459e7cab336bd75645e83a93f79461296b6e34efdaa5e1ac3b1380"
+    },
+    "RSI_HO61_PREREGISTRATION.json": {
+     "bytes": 3997,
+     "sha256": "4857f73208870569192da6ede7af96cf48c3ccb887fc0ca0bde7f37271a06510"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 441,
+     "sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
+    },
+    "verify_ho61_offline.py": {
+     "bytes": 6507,
+     "sha256": "11de6c6f4d073c36ac63c8fe41953d57f0a4dc4f5e6689789235979b3f6e90a0"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 2067,
+     "sha256": "54bf1c172865fc89f0905e18545114b8041953c7ee415d413a7ea147036344ac"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 914,
+     "sha256": "817a6d3afe00fb20267decaabe8cbd30749bd037488c1c2b3643ec2f9c3530e3"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 2173,
+     "sha256": "07a3168575c36039bf08b2f7fbfc58f9b07f47aea64fce5c3dd151ea4a2e1cf3"
+    }
+   },
+   "raw_results_sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8",
+   "raw_results_bytes": 964444
+  },
+  {
+   "study_id": "RSI-HO-62-NEARMISS-BATTERY",
+   "directory": "CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13",
+   "commit": "dfdd8507d",
+   "verdict": "BAND_EFFECT_ONLY",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": false,
+    "H5": false
+   },
+   "external_replications": 0,
+   "wall_seconds": null,
+   "prereg_file": "RSI_HO62_PREREGISTRATION.json",
+   "prereg_sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+   },
+   "results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+   "report": "RSI_HO62_REPORT.md",
+   "title": "RSI-HO-62 \u2014 length-blind disagreement selection fails on a short-insufficient family; the ranking only helps once the band is known",
+   "report_verdict_line": "**`BAND_EFFECT_ONLY`** \u2014 GATE \u2705, H1 \u2705, H2 \u2705, H3 \u274c, H4 \u274c, H5 \u274c",
+   "bundle_files": {
+    "RSI_HO62_REPORT.md": {
+     "bytes": 9403,
+     "sha256": "bedd001773fa9b6a1536fa1020fac231bd70bb851a597239fe71ee3a933c4e3a"
+    },
+    "RSI_HO62_PREREGISTRATION.json": {
+     "bytes": 11793,
+     "sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 606,
+     "sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+    },
+    "verify_ho62_offline.py": {
+     "bytes": 7185,
+     "sha256": "6bae2ffb367a1c70aa9ecc9d296e00aa0e0be86a5b75022c810ddbb6ba943faf"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1614,
+     "sha256": "b176255cb492966f8efa6d483a3b8f3268dae76fd4f858df09426b4575644502"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "1aef0c6f9f7ce3f33db2b3f0c099ebb3f68e07d9b0ab2b9f1ca68840e5ce8acc"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 4628,
+     "sha256": "be6eb9dc941928570053b49aa4c0150f20573d6626e400694f6df27591e32318"
+    }
+   },
+   "raw_results_sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6",
+   "raw_results_bytes": 1384837
+  },
+  {
+   "study_id": "RSI-HO-63-CHEAP-DISCOVERY",
+   "directory": "CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13",
+   "commit": "1effa4bb0",
+   "verdict": "CHEAP_DISCOVERY_SUPPORTED",
+   "flags": {
+    "DISJOINT": true,
+    "C0_replicates_HO61": false,
+    "C1_noninferior_and_cheap": true,
+    "C2_ranking_causal": true,
+    "C3_beats_designed16": true,
+    "C4_label_efficient": false,
+    "C5_selection_dominated_on_ops": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 65.71,
+   "prereg_file": "RSI_HO63_PREREGISTRATION.json",
+   "prereg_sha256": "e7818c8e8bd613bea721e6d1717317b436ba83829b649a862395041aef3b5e6c",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
+   },
+   "results_sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b",
+   "report": "RSI_HO63_REPORT.md",
+   "title": "RSI-HO-63 \u2014 disagreement selection made cheap, and what it is actually worth",
+   "report_verdict_line": "**`CHEAP_DISCOVERY_SUPPORTED`** (C1 \u2705 C2 \u2705 C3 \u2705) \u2014 with two results that bound it: **C0 \u274c** (HO-61's own headline did not replicate) and **C5 \u2705** (selection is beaten on compute by simply buying more labels)",
+   "bundle_files": {
+    "RSI_HO63_REPORT.md": {
+     "bytes": 6489,
+     "sha256": "f6cd92d33a331883830ecfad216807b287aad1df8437bf421e35b83a6359f5b3"
+    },
+    "RSI_HO63_PREREGISTRATION.json": {
+     "bytes": 4860,
+     "sha256": "e7818c8e8bd613bea721e6d1717317b436ba83829b649a862395041aef3b5e6c"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 422,
+     "sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
+    },
+    "verify_ho63_offline.py": {
+     "bytes": 6289,
+     "sha256": "60c8d68619c436e3bc594c431985a1b882ebabb5dbbdc6c663f53b8dd9876eab"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1761,
+     "sha256": "c94f96bbc44373c22a1a6941f04f40a3d2639295b2370725dc5c85ed050d2e0e"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 722,
+     "sha256": "65060e32ebb4bfba138fff0f48477b43f3b437d55bdea77b1889851865f6d3b8"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 3186,
+     "sha256": "398f900e2aa4456117ea092791875863b2f3bcf2c352bdc90319d2f5ef6a2472"
+    }
+   },
+   "raw_results_sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b",
+   "raw_results_bytes": 1297552
+  },
+  {
+   "study_id": "RSI-HO-65-INDEPENDENT-SEQ",
+   "directory": "CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13",
+   "commit": "e11f52517",
+   "verdict": "BAND_DISCOVERY_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "S1": true,
+    "S2": true,
+    "S3": true,
+    "S4": true,
+    "S5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 133.01,
+   "prereg_file": "RSI_HO65_PREREGISTRATION.json",
+   "prereg_sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
+   },
+   "results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+   "report": "RSI_HO65_REPORT.md",
+   "title": "RSI-HO-65 \u2014 sequential version-space pruning discovers the band that one-shot selection misses",
+   "report_verdict_line": "**`BAND_DISCOVERY_SUPPORTED`** \u2014 GATE, S1\u2013S5 all pass",
+   "bundle_files": {
+    "RSI_HO65_REPORT.md": {
+     "bytes": 7223,
+     "sha256": "6f0c84955eae5a696c8962f515b87558902efffa452736629cd3104446cbc0bf"
+    },
+    "RSI_HO65_PREREGISTRATION.json": {
+     "bytes": 10574,
+     "sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 834,
+     "sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
+    },
+    "verify_ho65_offline.py": {
+     "bytes": 5174,
+     "sha256": "6bc6d1543fd6438cd305dcfd56cda00cf481f293d076b8399ac4ef239cc0c3a9"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1747,
+     "sha256": "7aa2203064d8ba2674fc01b5e7d65b790e0b59d5b4be764f4b0899ab14781a38"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 707,
+     "sha256": "55b484a452ed7903e8f6bc8be08bbd957a4002d14a94da4decc4d5792df00414"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 3117,
+     "sha256": "56ee790d5efa47bef6a28823c14015c40604b19abef49b9492d885be0d622db8"
+    }
+   },
+   "raw_results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+   "raw_results_bytes": 4282266
+  },
+  {
+   "study_id": "cain42.rsi_lfs1.results.v1",
+   "directory": "CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13",
+   "commit": "c9dd4733c",
+   "verdict": "BENEFIT_GENERALIZES",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "ratio_short": 0.9832775919732442
+   },
+   "external_replications": null,
+   "wall_seconds": 184.6,
+   "prereg_file": "RSI_LFS1_PREREGISTRATION.json",
+   "prereg_sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859",
+   "prereg_sha_match": true,
+   "rfc3161": null,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
+   },
+   "results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+   "report": "RSI_LFS1_REPORT.md",
+   "title": "RSI-LFS-1 \u2014 the HO battery results are not inflated by scoring leakage",
+   "report_verdict_line": "**`BENEFIT_GENERALIZES`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705, ratio 0.98) \u2014 as predicted \u00b7 **External replications: 0** \u00b7 **Model calls: 0**",
+   "bundle_files": {
+    "RSI_LFS1_REPORT.md": {
+     "bytes": 4053,
+     "sha256": "e7bfa07a62d75a92bd1fb8b0818bd19e77855a2c768a5d7f8a13cc570b3d2dbf"
+    },
+    "RSI_LFS1_PREREGISTRATION.json": {
+     "bytes": 4627,
+     "sha256": "28d7f5c7901be8539439535b0ed1794f80e47cac8ef80e5fba2b921427345859"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 2048,
+     "sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
+    },
+    "verify_lfs1_offline.py": {
+     "bytes": 3276,
+     "sha256": "9b7a05eb64c54990e443e769210f5c04a282a464ba583f8e4212ac25fc00a52b"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 899,
+     "sha256": "f7aa170c18e1a59e1281aac913a0150727b743eae4017fb473314de5695f71ea"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "6222bee032805721033b1da031aa5f074df8c7515304662a793463e04cb0deb0"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 642,
+     "sha256": "f88dc4ead30c47641235d971d2cbf6f55ab5561cf174f5c7da02f84f1a7bf2f0"
+    }
+   },
+   "raw_results_sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294",
+   "raw_results_bytes": 1204304
+  },
+  {
+   "study_id": "RSI-LFS-2-WITHIN-FAMILY",
+   "directory": "CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13",
+   "commit": "e9386aa4a",
+   "verdict": "PROTECTED_SELF_REPAIR_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "L1": true,
+    "L2": true,
+    "L3": true,
+    "L4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 137.27,
+   "prereg_file": "RSI_LFS2_PREREGISTRATION.json",
+   "prereg_sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
+   },
+   "results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+   "report": "RSI_LFS2_REPORT.md",
+   "title": "RSI-LFS-2 \u2014 online self-repair survives protected scoring, but a random short battery matches it",
+   "report_verdict_line": "**`PROTECTED_SELF_REPAIR_SUPPORTED`** (GATE \u2705 L1 \u2705 L2 \u2705 L3 \u2705 L4 \u2705) \u00b7 **`CONTENT_NOT_ESTABLISHED`**",
+   "bundle_files": {
+    "RSI_LFS2_REPORT.md": {
+     "bytes": 7464,
+     "sha256": "d368416f17fdf7ed18fbc1961b8df5be02ad1cf4d6449fbdf2cea235c44c1abf"
+    },
+    "RSI_LFS2_PREREGISTRATION.json": {
+     "bytes": 3498,
+     "sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 652,
+     "sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
+    },
+    "verify_lfs2_offline.py": {
+     "bytes": 7205,
+     "sha256": "cbd897872bc910e146f39d7059012c9aa3377ee90b90b6a1e9e1908b667e5a7c"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 2067,
+     "sha256": "b1e4e98ff76e7dcc03722b26ff4d0c4b772d71927b154eff163197c5bd9b6621"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 920,
+     "sha256": "f1b0e3a3584b55df9a2acfa643b01e58858c4d0cfe30213265dbb58a5afd9600"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 1569,
+     "sha256": "82b0d42de301b6e9a118813a93b21eb7b1de755a04b262850ed457462b1470d7"
+    }
+   },
+   "raw_results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+   "raw_results_bytes": 135908
+  },
+  {
+   "study_id": "RSI-LFS-3-WEAK-VISIBILITY",
+   "directory": "CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13",
+   "commit": "f49c313f0",
+   "verdict": "SELECTION_ADDS_VALUE",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 245.26,
+   "prereg_file": "RSI_LFS3_PREREGISTRATION.json",
+   "prereg_sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
+   },
+   "results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+   "report": "RSI_LFS3_REPORT.md",
+   "title": "RSI-LFS-3 \u2014 in a selection-favouring regime, harvested counterexamples beat a static short battery \u2014 but the causal contrast is only marginal",
+   "report_verdict_line": "**`SELECTION_ADDS_VALUE`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705) \u00b7 **attribution `SUGGESTIVE_NOT_CONFIRMED`**",
+   "bundle_files": {
+    "RSI_LFS3_REPORT.md": {
+     "bytes": 6247,
+     "sha256": "400d64301dd29798de7ee41b8a5d59b9a0ef5c628778fc09cf2ab12ff53819f7"
+    },
+    "RSI_LFS3_PREREGISTRATION.json": {
+     "bytes": 3099,
+     "sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 491,
+     "sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
+    },
+    "verify_lfs3_offline.py": {
+     "bytes": 6135,
+     "sha256": "4bca02f90def5cf4dea91a5e336f379b5653e96f9654e1abfd270ec079938b76"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1774,
+     "sha256": "729487e40f319fe344a4618c32100ea4b94298e20eab31666fca8a22c3ed407b"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 736,
+     "sha256": "46469b406d688b3d3ddfa4e2520b46c7b279fa985471f478f55dab918f23942b"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 1822,
+     "sha256": "9234a03867d733dfa028bcd9f128b0dad73cc1cbff7e6987495d5a3e50ef9b95"
+    }
+   },
+   "raw_results_sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6",
+   "raw_results_bytes": 182377
+  },
+  {
+   "study_id": "RSI-SEQ-2-FAMILY-C",
+   "directory": "CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13",
+   "commit": "be9c41bc3",
+   "verdict": "SEQUENTIAL_FAMILY_C_NOT_SUPPORTED",
+   "flags": {
+    "GATE": true,
+    "Q1": true,
+    "Q2": false,
+    "Q3": true,
+    "Q4": true,
+    "Q5": 1.086
+   },
+   "external_replications": 0,
+   "wall_seconds": 7.99,
+   "prereg_file": "RSI_SEQ2_PREREGISTRATION.json",
+   "prereg_sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
+   },
+   "results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+   "report": "RSI_SEQ2_REPORT.md",
+   "title": "RSI-SEQ-2 \u2014 sequential pruning makes the fewest wrong accepts on family C, but the frozen rule fails on a secondary metric",
+   "report_verdict_line": "",
+   "bundle_files": {
+    "RSI_SEQ2_REPORT.md": {
+     "bytes": 6718,
+     "sha256": "0777ae4d25cee18376d7ef062975817144e1b51b2f0715d7f333acb0117509d6"
+    },
+    "RSI_SEQ2_PREREGISTRATION.json": {
+     "bytes": 2795,
+     "sha256": "278ed74cbfca5034260e6865f32f74e5270d3f401bcc04beabf7cfd26ff05528"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 627,
+     "sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
+    },
+    "verify_seq2_offline.py": {
+     "bytes": 5428,
+     "sha256": "4f08440b2a3c842070aa5b37f175c9ae64e69da58f9f30b641192f28c18f9a7e"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1757,
+     "sha256": "60c9200726a3b652ea914d37896dc4b97cefdefad4118423d5edd59c401ed835"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 726,
+     "sha256": "6ebac01877016aec794bee146878a7453478f08caaaea5b465bb12e3a11bb269"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 1889,
+     "sha256": "b236b5a8b44dbbd85a816de9db61c5a129a56ae24e9abedcf9d34516df7b6652"
+    }
+   },
+   "raw_results_sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5",
+   "raw_results_bytes": 1539775
+  },
+  {
+   "study_id": "RSI-SEQ-3-REPLAY-VALIDATION",
+   "directory": "CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13",
+   "commit": "be9c41bc3",
+   "verdict": "REPLAY_VALIDATED",
+   "flags": {
+    "V1": true,
+    "V2": true,
+    "V3": true,
+    "V4": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 10.45,
+   "prereg_file": "RSI_SEQ3_PREREGISTRATION.json",
+   "prereg_sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "3919a7f68c2f1febce5989f5dcaf15ee1c17905ff6db928d273aa8ccd45f5d57"
+   },
+   "results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+   "report": "RSI_SEQ3_REPORT.md",
+   "title": "RSI-SEQ-3 \u2014 the replay endpoint is exact, but SEQ-2's margin over the band-hinted battery does not replicate",
+   "report_verdict_line": "**`REPLAY_VALIDATED`** (V1 \u2705 V2 \u2705) \u00b7 **SEQ-2 margin: `NOT REPLICATED`** \u00b7 **External replications: 0**",
+   "bundle_files": {
+    "RSI_SEQ3_REPORT.md": {
+     "bytes": 4770,
+     "sha256": "e6392b83b9bf955029bbfa249a5f7b84eacccd3bba438239cc85955e7b82dbff"
+    },
+    "RSI_SEQ3_PREREGISTRATION.json": {
+     "bytes": 2335,
+     "sha256": "74c97669d3bcfc5b7d9611cea9b95370153f076c40216ab4bfad8025284c80fa"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 376,
+     "sha256": "3919a7f68c2f1febce5989f5dcaf15ee1c17905ff6db928d273aa8ccd45f5d57"
+    },
+    "verify_seq3_offline.py": {
+     "bytes": 4033,
+     "sha256": "5c67e31fd2d9f182c85c7f5ea00b22373ae0b7d6dc83146ddd47fe09cbdab647"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1613,
+     "sha256": "7d17a5c7b638c08ccdcb14d8ae6f4a422ab555f878b7418709d5bf964d901cb0"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "ed691f33533c5c03156b800b09a2f8dfa06c6f394c7ffa3306ee39b819631d34"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 1233,
+     "sha256": "33d326ba88c25e6ca734a4f729e2c423eee6a9382414be864d3b597efa78cc9f"
+    }
+   },
+   "raw_results_sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c",
+   "raw_results_bytes": 150525
+  },
+  {
+   "study_id": "RSI-PGI-1-PRIOR-INDUCTION",
+   "directory": "CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13",
+   "commit": "119e72a84",
+   "verdict": "PRIOR_NOT_INDUCED",
+   "flags": {
+    "GATE": true,
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": false
+   },
+   "external_replications": 0,
+   "wall_seconds": 96.47,
+   "prereg_file": "RSI_PGI1_PREREGISTRATION.json",
+   "prereg_sha256": "4bf2d83f7eb7386490e2e11b577e4bd176969353d7a39005374559634ad669fc",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
+   },
+   "results_sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed",
+   "report": "RSI_PGI1_REPORT.md",
+   "title": "RSI-PGI-1 \u2014 a generator induced from the harvest does not beat an uninformed generator",
+   "report_verdict_line": "**`PRIOR_NOT_INDUCED`** (GATE \u2705 G1 \u2705 G2 \u2705 G3 \u274c G4 \u274c) \u2014 my preregistered prediction (all pass) was wrong",
+   "bundle_files": {
+    "RSI_PGI1_REPORT.md": {
+     "bytes": 4220,
+     "sha256": "ad51f32617c974f78da812de43ceca67bd64cadd026cdde041c8736d938ac5f5"
+    },
+    "RSI_PGI1_PREREGISTRATION.json": {
+     "bytes": 4764,
+     "sha256": "4bf2d83f7eb7386490e2e11b577e4bd176969353d7a39005374559634ad669fc"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 641,
+     "sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
+    },
+    "verify_pgi1_offline.py": {
+     "bytes": 4886,
+     "sha256": "4b0b71bd49d5d60352512999909e7082c177b052052d6d98411415712c74501e"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1612,
+     "sha256": "a46875b869ae12766d42bb15680e7426fc71366f3b27f0a62ee543979dbf7672"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "16fa161164f5e16815cb60728ea1d841da2756f8023f1980c8d4b02173265b58"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 8760,
+     "sha256": "351e084417f4f6cb5523203027ecdef2274cd6d79cf21d103da1d3a6abb8b77b"
+    }
+   },
+   "raw_results_sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed",
+   "raw_results_bytes": 1359484
+  },
+  {
+   "study_id": "RSI-PGI-2-ROBUST-INDUCTION",
+   "directory": "CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13",
+   "commit": "8a439288f",
+   "verdict": "LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "R": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 204.32,
+   "prereg_file": "RSI_PGI2_PREREGISTRATION.json",
+   "prereg_sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
+   },
+   "results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+   "report": "RSI_PGI2_REPORT.md",
+   "title": "RSI-PGI-2 \u2014 the evaluator can induce the short-input rule from its own harvest (length only)",
+   "report_verdict_line": "**`LENGTH_PRIOR_INDUCED_AND_REDISCOVERS_DESIGN`** (GATE \u2705 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 R \u2705) \u2014 as predicted",
+   "bundle_files": {
+    "RSI_PGI2_REPORT.md": {
+     "bytes": 3371,
+     "sha256": "c6c5293dc3179127bb33dbc7680a242275b53058920db38ffc1147763cfa66b1"
+    },
+    "RSI_PGI2_PREREGISTRATION.json": {
+     "bytes": 5697,
+     "sha256": "3b7afb7c886e454f57a3751cc5c9553f93b5fc8c392e56e7ffd0adc3cb79a219"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 665,
+     "sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
+    },
+    "verify_pgi2_offline.py": {
+     "bytes": 4603,
+     "sha256": "acd2ee466de526d2d61f76fd3c9e26813f9b0ede9a81bc21f348ee7e9ade1788"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1613,
+     "sha256": "21432d9683581cbf793dd961007f3921b72c65efb7d43111ff6b2e5cee0f2e29"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 629,
+     "sha256": "a3a9cb58dbfa3229a1d2178e84b6e78cc1c186c2de63101684b490e6e6805f8c"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 12251,
+     "sha256": "e75f315d4a9c58014e92e52f6e9596617cf1360f7df6e8a2bff713875939147b"
+    }
+   },
+   "raw_results_sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a",
+   "raw_results_bytes": 2323935
+  },
+  {
+   "study_id": "RSI-PGI-3-BAND-INDUCTION",
+   "directory": "CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13",
+   "commit": "593754449",
+   "verdict": "BAND_INDUCED_FROM_EXPERIENCE",
+   "flags": {
+    "GATE": true,
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true
+   },
+   "external_replications": 0,
+   "wall_seconds": 42.5,
+   "prereg_file": "RSI_PGI3_PREREGISTRATION.json",
+   "prereg_sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2",
+   "prereg_sha_match": true,
+   "rfc3161": true,
+   "merkle_sealed": true,
+   "offline_verifier": {
+    "present": true,
+    "result": "PASS",
+    "log_sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
+   },
+   "results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+   "report": "RSI_PGI3_REPORT.md",
+   "title": "RSI-PGI-3: the evaluator's own counterexamples find the band that length-blind disagreement selection missed",
+   "report_verdict_line": "**`BAND_INDUCED_FROM_EXPERIENCE`**. GATE \u2705 \u00b7 H1 \u2705 \u00b7 H2 \u2705 \u00b7 H3 \u2705 \u00b7 H4 \u2705 \u00b7 H5 \u2705.",
+   "bundle_files": {
+    "RSI_PGI3_REPORT.md": {
+     "bytes": 7387,
+     "sha256": "288c851dbeea4ba970b41e32716f05221dd748622f2b4d4c87cd908a162c90b9"
+    },
+    "RSI_PGI3_PREREGISTRATION.json": {
+     "bytes": 4122,
+     "sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 685,
+     "sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
+    },
+    "verify_pgi3_offline.py": {
+     "bytes": 5322,
+     "sha256": "164b77cb920ddba91e244baa2c5efc95140df6ed34a27af4dd2dc345c2df19a6"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1896,
+     "sha256": "fe5abb5bcccecd1746cbeeaffc289e595a55b8dd0c815e2d95e1690451e16af5"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 805,
+     "sha256": "20654a4c366337fbe4643ac0e733b2bb6dfa98662228f7bc4f8e469630c639d5"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 3297,
+     "sha256": "33d7a175fd9c73877d79ed1755ecd136d41f9abfbab5c538097a74d33e29290e"
+    }
+   },
+   "raw_results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+   "raw_results_bytes": 3168972
+  },
+  {
+   "directory": "CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13",
+   "study_id": "RSI-PGI-4-LONG-BAND",
+   "verdict": "LONG_BAND_INDUCED",
+   "external_replications": 0,
+   "title": "RSI-PGI-4 \u2014 the harvest-induced band rule finds a LONG band; band discovery is not a mid-band artifact",
+   "report_verdict_line": "**`LONG_BAND_INDUCED`** \u2014 GATE \u2705, H1 \u2705, H2 \u2705, H3 \u2705, H4 \u2705, H5 \u2705, H6 \u2705",
+   "bundle_files": {
+    "RSI_PGI4_REPORT.md": {
+     "bytes": 8219,
+     "sha256": "7f6feba15b085407305adc4cde8d826f1e88320a163df7ec24c92366c9a0f400"
+    },
+    "RSI_PGI4_PREREGISTRATION.json": {
+     "bytes": 3751,
+     "sha256": "cac881ef21223dd3f9a33655061a2eac9f5132a7ceef8bdfd171790038f7cfd7"
+    },
+    "VERIFY_LOG.txt": {
+     "bytes": 823,
+     "sha256": "11b8b910f825c93fb8a75b4f4eb5d037faf92f333ecf51a0eb6cc1bcd203cf97"
+    },
+    "verify_pgi4_offline.py": {
+     "bytes": 6590,
+     "sha256": "6191dee2e9654e1702132cc21cd8b4df2b76ca142867ea8b4a3fc66347c9dd48"
+    },
+    "MERKLE_MANIFEST.json": {
+     "bytes": 1891,
+     "sha256": "7b8f2ef66362c07e724b9317627a88dbab913edb48230bc2835456e51e9b420d"
+    },
+    "SHA256SUMS.txt": {
+     "bytes": 805,
+     "sha256": "2d3f12366693c0a16099da15164449c8a7419a6640d0ac562e2b73b753761899"
+    },
+    "RESULTS_SLIM.json": {
+     "bytes": 3381,
+     "sha256": "e88623c441fc94d670a5f909c7d439d4c60fa66ab8319cc0a1e48088a2be0fa0"
+    }
+   },
+   "raw_results_sha256": "93da782f344d78fab41447b169344d200e676d272189a00e24789efa8ea2eff5",
+   "raw_results_bytes": 3651398
+  }
+ ],
+ "all_studies_index": "MASTER_EVIDENCE_INDEX.json",
+ "counts": {
+  "curated": 18,
+  "all_indexed": 109
+ }
+}

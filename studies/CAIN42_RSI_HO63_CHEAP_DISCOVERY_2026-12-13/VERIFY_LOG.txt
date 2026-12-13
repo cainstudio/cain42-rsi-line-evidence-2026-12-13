@@ -1,0 +1,4 @@
+wrong {'BASE': 103, 'SHORT16': 39, 'RAND16': 47, 'DSB_FULL': 31, 'DSB_CHEAP': 29, 'CHEAP_CTRL': 45, 'SHORT64': 14, 'ALLU128': 12}
+cost ratio cheap/short16 1.813; flags {'DISJOINT': True, 'C0_replicates_HO61': False, 'C1_noninferior_and_cheap': True, 'C2_ranking_causal': True, 'C3_beats_designed16': True, 'C4_label_efficient': False, 'C5_selection_dominated_on_ops': True}
+VERDICT CHEAP_DISCOVERY_SUPPORTED
+HO63 VERIFIED

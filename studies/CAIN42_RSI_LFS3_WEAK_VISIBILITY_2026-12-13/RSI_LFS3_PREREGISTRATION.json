@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.rsi_lfs3.weak_visibility.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LFS-3-WEAK-VISIBILITY",
+ "frozen_at": "2026-12-13T04:38:16Z",
+ "question": "In a regime built to favour selection (weak visible checks, empty base battery, protected scoring), does online harvesting beat a static short battery?",
+ "design": {
+  "family": "B (HO-53 generator, depth 5)",
+  "budget": 51200,
+  "n_tasks": 192,
+  "visible_checks": "train[:1] + test[:1], adv removed",
+  "arms": {
+   "BASE": "empty battery",
+   "STATIC_SHORT": "all 155 length-1-3 family-B inputs",
+   "ONLINE": "own harvested counterexamples only (starts empty)",
+   "RAND_LONG": "volume-matched random long probe inputs"
+  },
+  "protected_P": "40 inputs len 4-9 + 20 long, disjoint from pool, truth and the two visible checks",
+  "cap_per_task": 40,
+  "cap_total": 800
+ },
+ "seeds": [
+  65012452,
+  65040764,
+  65037197,
+  65032158,
+  65066936,
+  65006250,
+  65029175,
+  65070927,
+  65025986,
+  65032409,
+  65076686,
+  65026937,
+  65022449,
+  65012362,
+  65084345,
+  65004362,
+  65038720,
+  65019066,
+  65008519,
+  65061470,
+  65021239,
+  65003458,
+  65038047,
+  65047450,
+  65071169,
+  65079571,
+  65017740,
+  65009263,
+  65035626,
+  65034938,
+  65003343,
+  65088522
+ ],
+ "endpoints": {
+  "primary": "P_wrong (accepted and fails a P input)",
+  "secondary": "T_wrong"
+ },
+ "hypotheses": {
+  "GATE": "BASE P_wrong >= 40",
+  "H1": "STATIC_SHORT vs BASE p<0.05 and reduction >=25%",
+  "H2": "ONLINE vs STATIC_SHORT p<0.05 and reduction >=25%",
+  "H3": "ONLINE vs RAND_LONG p<0.05",
+  "H4": "mean ops(ONLINE) <= 3.0 * mean ops(BASE)"
+ },
+ "decision": "HEADROOM_FAILED if not GATE; SELECTION_ADDS_VALUE iff H2 and H3; COVERAGE_SUFFICES_WEAK_VISIBILITY iff H1 and not H2; else MIXED.",
+ "prediction": "GATE and H1 pass; H2 and H3 fail. A static short battery should still dominate: the harvest's own output is 85% short (HO-51) but smaller than the 155-input static battery.",
+ "pilot_disclosure": "NON-SEALED seeds 1..4 x 4 tasks (16), same design: BASE 6, STATIC_SHORT 1, ONLINE 3, RAND_LONG 5 P_wrong.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6723522,
+  "randomness": "644a0da72afdd3fba8230fdb2350194cf8e2c036602745887c2f320e3227be51"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_lfs3_weak_visibility.py": "5177ae648443f06de320e0fd6be4198f124abd7e278f6b0097e3363c7545f094",
+  "cain/ho10_power/phase_lfs2_protected_selfrepair.py": "7e94e873ff10dba384c605d6ece975f25d763eb802bb361e2218b3a299ed54d2",
+  "cain/ho10_power/phase_ho55_fresh_transfer.py": "4e895e00b5712f77279de8a57ee8593a6d92b2797502637d2746b53e9686160c",
+  "cain/ho10_power/phase_ho47_calibration_transfer.py": "c50dae59b2140ae85e6b4dfb458dca5625a5c7ff8ba4a384d250b655098acbb3",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

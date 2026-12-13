@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.rsi_seq2.family_c.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-SEQ-2-FAMILY-C",
+ "frozen_at": "2026-12-13T12:11:51Z",
+ "question": "On the short-insufficient family C, does sequential version-space pruning recover a length-blind adaptive battery where one-shot DSB failed?",
+ "construction": {
+  "family": "C (HO-62 precomputed behaviour table, 10,956 programs)",
+  "checks": 8,
+  "truth": {
+   "mid": 40,
+   "short": 30,
+   "long": 30
+  },
+  "universe": {
+   "mid": 40,
+   "short": 40,
+   "long": 40
+  },
+  "k": 16,
+  "budget": 3200,
+  "fit_cap": 48,
+  "near_headroom_min": 8,
+  "seed_base": 70050342,
+  "task_scan": "first 480 with |N| >= 8",
+  "n_tasks": 480,
+  "scanned": 2341,
+  "pairwise_disjoint": "T, U and checks disjoint by index; batteries from U"
+ },
+ "mechanism": {
+  "SEQ": "V = budget-limited fits (cap 48), label argmax-distinct-outputs input from a 48-input per-task subsample of U, prune, repeat; fill remaining labels at random from U",
+  "selection_cost": "|V| per scored input + 1 per oracle label"
+ },
+ "arms": [
+  "SHORT",
+  "MID",
+  "LONG",
+  "RAND",
+  "DSB",
+  "DSBM",
+  "SEQ8",
+  "SEQ16",
+  "SEQ_CTRL"
+ ],
+ "endpoints": {
+  "primary": "wrong_accept_replay over tasks",
+  "secondary": "mean rejection rate on the near-miss set N"
+ },
+ "hypotheses": {
+  "GATE": "480 tasks and mean |N| >= 40",
+  "Q1": "SEQ16 wrong < DSB wrong, p<0.05",
+  "Q2": "mean rejection(SEQ16) >= mean rejection(MID) - 0.05",
+  "Q3": "SEQ16 wrong < SEQ_CTRL wrong, p<0.05",
+  "Q4": "SEQ8 wrong < DSB wrong, p<0.05",
+  "Q5": "reported: select_ops(SEQ16)/select_ops(DSB)"
+ },
+ "decision": "GATE_FAILED if not GATE; SEQUENTIAL_FAMILY_C_SUPPORTED iff Q1,Q2,Q3; LABEL_EFFICIENT additionally iff Q4; else NOT_SUPPORTED.",
+ "prediction": "Q1 and Q3 pass strongly, Q2 passes, Q4 likely passes: sequential labels should reject near-misses without a length hint.",
+ "pilot_disclosure": "NON-SEALED seed base 1, 40 tasks: MID rej 0.937/7 wrong; RAND 0.832/9; DSB 0.000/21; SEQ 0.878/5; SEQ mean select ops 9,252 vs DSB ~3,400; mean |fits| 161, |N| 160. Parameters fixed before the sealed run: V cap 48, per-step universe 48, K=16.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724424,
+  "randomness": "0960996b57146425eb7112056e0c10e4574b2bbd4b2b0bcae79e20ad509c11cd"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_seq2_family_c.py": "319ff1689d6dd0bc19198abfcdd22a5231c3ac14e0de653151934a4a525e4224",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

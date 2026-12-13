@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-PGI-3-BAND-INDUCTION",
+ "directory": "CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13",
+ "commit": "593754449",
+ "verdict": "BAND_INDUCED_FROM_EXPERIENCE",
+ "flags": {
+  "GATE": true,
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 42.5,
+ "prereg_file": "RSI_PGI3_PREREGISTRATION.json",
+ "prereg_sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
+ },
+ "results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+ "report": "RSI_PGI3_REPORT.md",
+ "title": "RSI-PGI-3: the evaluator's own counterexamples find the band that length-blind disagreement selection missed",
+ "report_verdict_line": "**`BAND_INDUCED_FROM_EXPERIENCE`**. GATE \u2705 \u00b7 H1 \u2705 \u00b7 H2 \u2705 \u00b7 H3 \u2705 \u00b7 H4 \u2705 \u00b7 H5 \u2705.",
+ "bundle_files": {
+  "RSI_PGI3_REPORT.md": {
+   "bytes": 7387,
+   "sha256": "288c851dbeea4ba970b41e32716f05221dd748622f2b4d4c87cd908a162c90b9"
+  },
+  "RSI_PGI3_PREREGISTRATION.json": {
+   "bytes": 4122,
+   "sha256": "7593e02b87acf9955d827d51c255c5e86aaf1c582555a5ee04398af2dc3e2bd2"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 685,
+   "sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
+  },
+  "verify_pgi3_offline.py": {
+   "bytes": 5322,
+   "sha256": "164b77cb920ddba91e244baa2c5efc95140df6ed34a27af4dd2dc345c2df19a6"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1896,
+   "sha256": "fe5abb5bcccecd1746cbeeaffc289e595a55b8dd0c815e2d95e1690451e16af5"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 805,
+   "sha256": "20654a4c366337fbe4643ac0e733b2bb6dfa98662228f7bc4f8e469630c639d5"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 3297,
+   "sha256": "33d7a175fd9c73877d79ed1755ecd136d41f9abfbab5c538097a74d33e29290e"
+  }
+ },
+ "raw_results_sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda",
+ "raw_results_bytes": 3168972
+}

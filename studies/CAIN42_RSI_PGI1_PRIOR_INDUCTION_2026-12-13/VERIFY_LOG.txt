@@ -1,0 +1,5 @@
+N=16 pooled P_wrong {'EMPTY': 53, 'GEN_LEARNED': 19, 'GEN_RANDPOOL': 35, 'GEN_UNIFORM': 18, 'DESIGNED_SHORT': 12, 'GEN_LEN_ONLY': 17, 'GEN_VAL_ONLY': 32}  L<E (35, 1) p=5.38e-10  L<R (27, 11) p=0.00693  L<U (7, 8) p=0.696  D<L (9, 2) p=0.0327
+N=8 pooled P_wrong {'EMPTY': 53, 'GEN_LEARNED': 29, 'GEN_RANDPOOL': 43, 'GEN_UNIFORM': 41, 'DESIGNED_SHORT': 20, 'GEN_LEN_ONLY': 18, 'GEN_VAL_ONLY': 36}  L<E (24, 0) p=5.96e-08  L<R (21, 7) p=0.00627  L<U (16, 4) p=0.00591  D<L (15, 6) p=0.0392
+harvest: n 62 lengths<=3 47 max|v| 990188
+flags {'GATE': True, 'G1': True, 'G2': True, 'G3': False, 'G4': False} verdict PRIOR_NOT_INDUCED
+PGI1 VERIFIED

@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.rsi_lfs2.within_family.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LFS-2-WITHIN-FAMILY",
+ "frozen_at": "2026-12-13T04:25:42Z",
+ "question": "Does HO-53's online self-repair effect survive scoring on a protected set that no battery contains and that is absent from the truth set?",
+ "motivation": "HO-53/54/55 score accepted programs on `truth`, which contains the probe pool and all 155 short inputs that the harvest draws from. A battery item that is also a scoring item is passed by construction. LFS-2 removes that overlap.",
+ "design": {
+  "family": "B (HO-53 generator, depth 5, ops diff/cummax/reverse/rle/prefix_sum)",
+  "budget": 51200,
+  "n_tasks": 192,
+  "stream": "one fixed beacon order",
+  "arms": {
+   "BASE": "pool(task)",
+   "ONLINE": "pool(task) + self-harvested counterexamples (starts EMPTY)",
+   "RANDACC": "pool(task) + volume-matched random probe inputs"
+  },
+  "protected_P": "per task: 40 inputs of length 4-9 + 20 of length 10-90, disjoint from pool and truth by tuple; shared by all arms",
+  "cap_per_task": 40,
+  "cap_total": 800
+ },
+ "seeds": [
+  64065072,
+  64041674,
+  64044269,
+  64044438,
+  64068361,
+  64022648,
+  64067442,
+  64007088,
+  64048239,
+  64015517,
+  64088845,
+  64028616,
+  64088690,
+  64066253,
+  64035962,
+  64001497,
+  64055860,
+  64061573,
+  64021040,
+  64083607,
+  64060889,
+  64036077,
+  64007711,
+  64002757,
+  64074572,
+  64015006,
+  64015362,
+  64016662,
+  64046403,
+  64051410,
+  64065427,
+  64020578
+ ],
+ "endpoints": {
+  "primary": "P_wrong count (accepted and fails a P input)",
+  "secondary": "T_wrong (old metric, reported only)",
+  "P_size_per_task": 60
+ },
+ "hypotheses": {
+  "GATE": "BASE P_wrong >= 20 over 192 tasks",
+  "L1": "ONLINE vs BASE P_wrong: one-sided exact sign test p<0.05 and relative reduction >= 25%",
+  "L2": "ONLINE vs RANDACC P_wrong: p<0.05",
+  "L3": "P_true(ONLINE)-P_true(BASE) >= -0.02",
+  "L4": "mean ops(ONLINE) <= 3.0 * mean ops(BASE)",
+  "S1": "T_wrong comparison, reported only"
+ },
+ "decision": "HEADROOM_FAILED if not GATE; PROTECTED_SELF_REPAIR_SUPPORTED iff L1,L3,L4; else PROTECTED_SELF_REPAIR_NOT_SUPPORTED. L2 -> CONTENT_SPECIFIC else VOLUME_NOT_EXCLUDED.",
+ "prediction": "L1 passes but the effect shrinks materially versus HO-53's T-based +10.4pp, because part of HO-53's gain was self-grading. L2 is the open question: counterexample content should still beat volume.",
+ "pilot_disclosure": "Non-sealed seeds 1..8 x 2 tasks, BASE only: P_wrong 3/16 at budget 3,200, 4/16 at 12,800, 4/16 at 51,200 (T_wrong 6/16 at 51,200). 51,200 chosen as HO-53's canonical budget.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6723497,
+  "randomness": "df6be3cadae54e66b8e59e49e11057261fe0c0b35786e31cc576b5f64248b3a9"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_lfs2_protected_selfrepair.py": "7e94e873ff10dba384c605d6ece975f25d763eb802bb361e2218b3a299ed54d2",
+  "cain/ho10_power/phase_ho55_fresh_transfer.py": "4e895e00b5712f77279de8a57ee8593a6d92b2797502637d2746b53e9686160c",
+  "cain/ho10_power/phase_ho47_calibration_transfer.py": "c50dae59b2140ae85e6b4dfb458dca5625a5c7ff8ba4a384d250b655098acbb3",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.rsi_pgi3.band_induction.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-3-BAND-INDUCTION",
+ "frozen_at": "2026-12-13T12:07:46Z",
+ "question": "On HO-62's short-insufficient family, does the length profile of the evaluator's own counterexample harvest induce a battery that finds the right band without a length hint?",
+ "construction": "HO-62 frozen construction, imported unchanged (code hash below); train and test tasks from disjoint beacon-derived seed bases, same headroom filter |N|>=8",
+ "harvest": "default battery SHORT16 (family-A induced rule); replay first unrejected fit; delayed truth labels; counterexample = truth input where accepted program differs from target; keep lengths only",
+ "generator": "per probe sample a length from the prior; nearest-length unused U input, uniform tie-break",
+ "arms": [
+  "SHORT",
+  "RAND",
+  "MID",
+  "LONG",
+  "LEN",
+  "LEN16",
+  "TRUTHRAND",
+  "IMPORT"
+ ],
+ "n_train": 120,
+ "n_small": 16,
+ "n_test": 480,
+ "k": 16,
+ "primary_endpoint": "rejection rate of near-miss set N; exact paired sign tests over test tasks",
+ "hypotheses": {
+  "GATE": ">= 480 test tasks, mean |N| >= 12, harvest >= 50 counterexample inputs from >= 20 wrong accepts",
+  "H1": "LEN > RAND (Holm-adjusted p<0.05 over H1,H3,H4)",
+  "H2": "mean(LEN) >= mean(MID) - 0.05",
+  "H3": "LEN > IMPORT (Holm)",
+  "H4": "LEN > TRUTHRAND (Holm)",
+  "H5": "mean(LEN16) >= mean(MID) - 0.05"
+ },
+ "decision": "BAND_INDUCED_FROM_EXPERIENCE iff GATE,H1,H2,H3,H4; BAND_INDUCTION_PARTIAL iff GATE,H1,H3; else NOT_SUPPORTED. H5 reported.",
+ "pilot_disclosure": {
+  "status": "PILOT_NOT_SEALED",
+  "seeds": {
+   "train_base": 62100000,
+   "test_base": 62200000
+  },
+  "n_train": 60,
+  "n_test": 120,
+  "mean_rejection": {
+   "SHORT": 0.0,
+   "RAND": 0.7731569250472511,
+   "MID": 0.9255911472922967,
+   "LONG": 0.2051737712713507,
+   "LEN": 0.9320591576653746,
+   "LEN16": 0.9092311882245384,
+   "TRUTHRAND": 0.8022093436526068,
+   "IMPORT": 0.28174974108356565
+  },
+  "pairs": {
+   "LEN_vs_RAND": [
+    80,
+    4,
+    1.0486354740972556e-19
+   ],
+   "LEN_vs_IMPORT": [
+    113,
+    0,
+    9.62964972193618e-35
+   ],
+   "LEN_vs_TRUTHRAND": [
+    72,
+    3,
+    1.86283720924902e-18
+   ],
+   "LEN_vs_MID": [
+    30,
+    36,
+    0.8054737697261036
+   ],
+   "LEN16_vs_RAND": [
+    77,
+    7,
+    2.5687823496812516e-16
+   ],
+   "MID_vs_RAND": [
+    79,
+    6,
+    1.2208211008930795e-17
+   ]
+  },
+  "harvest": {
+   "train_tasks": 60,
+   "wrong_accepts": 28,
+   "cex_inputs": 620,
+   "len_frac": {
+    "short": 0.016129032258064516,
+    "mid": 0.9048387096774193,
+    "long": 0.07903225806451612,
+    "n": 620
+   },
+   "len16_frac": {
+    "short": 0.0,
+    "mid": 0.9272727272727272,
+    "long": 0.07272727272727272,
+    "n": 220
+   },
+   "truthrand_frac": {
+    "short": 0.2870967741935484,
+    "mid": 0.42258064516129035,
+    "long": 0.2903225806451613,
+    "n": 620
+   }
+  },
+  "flags_all_true": true,
+  "note": "Pilot passed all hypotheses; thresholds and arms were written before the pilot and NOT changed after it. The confirmatory run uses fresh beacon-derived seeds, 120 train and 480 test tasks."
+ },
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724421,
+  "randomness": "e04e4972c63da4cbb1a872e13c4712d6209a605bafd58ae7c536d20a06555e3e"
+ },
+ "train_seed_base": 71075557,
+ "test_seed_base": 72010707,
+ "code_hashes": {
+  "cain/prior_induction/pgi3.py": "9de4ac93c88f25083cfbd5b3e22a91cf68dc9dc2cd685be8b3b070995d3b77e5",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ },
+ "import_prior_source": {
+  "file": "CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/RSI_PGI2_RESULTS.json",
+  "sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a"
+ }
+}

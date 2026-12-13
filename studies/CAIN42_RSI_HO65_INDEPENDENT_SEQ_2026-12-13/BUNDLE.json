@@ -1,0 +1,62 @@
+{
+ "study_id": "RSI-HO-65-INDEPENDENT-SEQ",
+ "directory": "CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13",
+ "commit": "e11f52517",
+ "verdict": "BAND_DISCOVERY_SUPPORTED",
+ "flags": {
+  "GATE": true,
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 133.01,
+ "prereg_file": "RSI_HO65_PREREGISTRATION.json",
+ "prereg_sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
+ },
+ "results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+ "report": "RSI_HO65_REPORT.md",
+ "title": "RSI-HO-65 \u2014 sequential version-space pruning discovers the band that one-shot selection misses",
+ "report_verdict_line": "**`BAND_DISCOVERY_SUPPORTED`** \u2014 GATE, S1\u2013S5 all pass",
+ "bundle_files": {
+  "RSI_HO65_REPORT.md": {
+   "bytes": 7223,
+   "sha256": "6f0c84955eae5a696c8962f515b87558902efffa452736629cd3104446cbc0bf"
+  },
+  "RSI_HO65_PREREGISTRATION.json": {
+   "bytes": 10574,
+   "sha256": "056948d0cbb347616fda2004d1bdbadab4f07aaa1425adb2a6219a34ee6a4e5d"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 834,
+   "sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
+  },
+  "verify_ho65_offline.py": {
+   "bytes": 5174,
+   "sha256": "6bc6d1543fd6438cd305dcfd56cda00cf481f293d076b8399ac4ef239cc0c3a9"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1747,
+   "sha256": "7aa2203064d8ba2674fc01b5e7d65b790e0b59d5b4be764f4b0899ab14781a38"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 707,
+   "sha256": "55b484a452ed7903e8f6bc8be08bbd957a4002d14a94da4decc4d5792df00414"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 3117,
+   "sha256": "56ee790d5efa47bef6a28823c14015c40604b19abef49b9492d885be0d622db8"
+  }
+ },
+ "raw_results_sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f",
+ "raw_results_bytes": 4282266
+}

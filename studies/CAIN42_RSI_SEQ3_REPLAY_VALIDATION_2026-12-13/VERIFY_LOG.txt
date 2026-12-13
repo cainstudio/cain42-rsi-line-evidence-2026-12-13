@@ -1,0 +1,8 @@
+tasks 96
+replay wrong {'SHORT': 56, 'MID': 16, 'RAND': 22, 'DSB': 57, 'SEQ16': 15}
+search wrong {'SHORT': 56, 'MID': 16, 'RAND': 22, 'DSB': 57, 'SEQ16': 15}
+agreement accepted-program 1.000000  wrong-status 1.000000
+V3 SEQ16 vs MID b=7 c=6 p=0.5
+V4 SEQ16 vs DSB b=42 c=0 p=2.27e-13
+flags {'V1': True, 'V2': True, 'V3': True, 'V4': True} verdict REPLAY_VALIDATED
+SEQ3 VERIFIED

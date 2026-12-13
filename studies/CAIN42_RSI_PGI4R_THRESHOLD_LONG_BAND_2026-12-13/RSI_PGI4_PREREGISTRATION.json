@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.rsi_pgi4.long_band.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-4-LONG-BAND",
+ "frozen_at": "2026-12-13T12:26:09Z",
+ "question": "Does the PGI-3 harvest-induced band rule find a LONG band, or only the mid band on which it was developed?",
+ "motivation": "PGI-3's own report names this falsification and says family C admits almost no long-only near-misses (3/3,000). Family D is built with explicit length-threshold atoms so the error band is long by construction.",
+ "family": {
+  "atoms": [
+   "bump16",
+   "bump24",
+   "bump32",
+   "bump40",
+   "id",
+   "always2",
+   "always3",
+   "neg16",
+   "rev16",
+   "sort16",
+   "shift3",
+   "shiftm1",
+   "abs16",
+   "clamp16",
+   "square16",
+   "gated48",
+   "gated56",
+   "gated64",
+   "gated72",
+   "gated80"
+  ],
+  "reducers": [
+   "last",
+   "first",
+   "sum",
+   "max",
+   "min",
+   "count_pos",
+   "count_neg",
+   "max_prefix_zero"
+  ],
+  "programs": 160,
+  "gates": [
+   "bump16",
+   "bump24",
+   "bump32",
+   "bump40"
+  ],
+  "checks": "8 MID (4-9)",
+  "truth": {
+   "mid": 30,
+   "short": 30,
+   "long": 40
+  },
+  "universe": {
+   "mid": 64,
+   "short": 64,
+   "long": 64
+  },
+  "k": 16
+ },
+ "rule": "PGI-3 unchanged: harvest LENGTHS of counterexamples on training tasks accepted with SHORT16; generate probes by nearest length to a sampled prior length.",
+ "arms": [
+  "SHORT",
+  "MID",
+  "LONG",
+  "RAND",
+  "LEN",
+  "LEN16",
+  "TRUTHRAND",
+  "IMPORT_C",
+  "ORACLE"
+ ],
+ "primary_endpoint": "rejection of N = check-consistent programs wrong on T; exact paired sign tests over tasks, Holm over the four mechanism contrasts",
+ "hypotheses": {
+  "GATE": ">=180 tasks, mean|N|>=12, >=20 wrong accepts, >=50 cex, >=80% cex long",
+  "H1": "LEN > RAND (p<0.05)",
+  "H2": "LEN > MID (p<0.05)",
+  "H3": "mean LEN probe length >= 32",
+  "H4": "LEN >= LONG - 0.05",
+  "H5": "LEN > IMPORT_C (p<0.05)",
+  "H6": "LEN > TRUTHRAND (p<0.05)"
+ },
+ "decision": "LONG_BAND_INDUCED iff GATE,H2,H3,H4,H5 (H1/H6 reported: LEN vs RAND and TRUTHRAND can ceiling); PARTIAL iff GATE,H3,H5; else NOT_SUPPORTED.",
+ "prediction": "The wrong accepted programs differ from the truth only on long inputs, so the harvest lengths should be long and LEN should beat MID and approach LONG. If H2 fails, PGI-3's generality claim is deflated.",
+ "pilot_disclosure": {
+  "status": "NON_SEALED_DESIGN_CALIBRATION",
+  "seeds": "64000000+ (disjoint from the confirmatory beacon base)",
+  "note": "An initial version used 10 atoms and catalog-order replay; it produced mean |N| = 6 and an empty harvest because the first fit was always a correct bump variant. The replay order was corrected to a per-task shuffled version space (as the real search does) and the catalog was enlarged to 16 long-only wrong atoms, 5 of them length-gated. The sealed run uses fresh beacon seeds.",
+  "pilot_result": {
+   "GATE": true,
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "H5": true,
+   "H6": true,
+   "verdict": "LONG_BAND_INDUCED",
+   "mean_rejection": {
+    "LEN": 0.9739,
+    "LONG": 0.9697,
+    "RAND": 0.9281,
+    "MID": 0.0,
+    "IMPORT_C": 0.794
+   },
+   "prior_mean_len": 59.45,
+   "mean_near_n": 15.66,
+   "wrong_accepts": 101,
+   "cex_inputs": 3379
+  }
+ },
+ "seeds": {
+  "train_base": 70080376,
+  "test_base": 70048483,
+  "train_tasks": 120,
+  "test_tasks": 480
+ },
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724458,
+  "randomness": "4ca70a6d3d4a09eef5eb30ba187c69321b9ec7b6391c06eba7d19fba7afe4b18"
+ },
+ "code_hashes": {
+  "cain/prior_induction/pgi4_long_band.py": "3d1c39947ade9a97ae47662e83414b025856c5ac6cf0e709e41814956abf864b"
+ }
+}

@@ -1,0 +1,11 @@
+RFC-3161 prereg token: OK (frozen before execution)
+P_wrong {'BASE': 25, 'ONLINE': 3, 'RANDACC': 21}  (BASE headroom 25/192)
+T_wrong {'BASE': 38, 'ONLINE': 5, 'RANDACC': 33}  -> old-metric reduction 0.868, protected reduction 0.880
+ONLINE vs BASE   b=22 c=0 p=2.38e-07
+ONLINE vs RANDACC b=20 c=2 p=6.06e-05
+T ONLINE vs BASE  b=33 c=0 p=1.16e-10
+P_true {'BASE': 0.8438, 'ONLINE': 0.9531, 'RANDACC': 0.8646}  diff +0.1094
+ops ratio 1.1998
+EXPLORATORY RANDACC_SHORT P_wrong 5  ONLINE vs SHORT b=2 c=0 p=0.25  volume matched exactly
+flags {'GATE': True, 'L1': True, 'L2': True, 'L3': True, 'L4': True} verdict PROTECTED_SELF_REPAIR_SUPPORTED
+LFS2 VERIFIED

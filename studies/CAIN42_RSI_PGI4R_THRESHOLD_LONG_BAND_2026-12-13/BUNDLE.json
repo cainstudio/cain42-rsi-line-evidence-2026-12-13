@@ -1,0 +1,40 @@
+{
+ "directory": "CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13",
+ "study_id": "RSI-PGI-4-LONG-BAND",
+ "verdict": "LONG_BAND_INDUCED",
+ "external_replications": 0,
+ "title": "RSI-PGI-4 \u2014 the harvest-induced band rule finds a LONG band; band discovery is not a mid-band artifact",
+ "report_verdict_line": "**`LONG_BAND_INDUCED`** \u2014 GATE \u2705, H1 \u2705, H2 \u2705, H3 \u2705, H4 \u2705, H5 \u2705, H6 \u2705",
+ "bundle_files": {
+  "RSI_PGI4_REPORT.md": {
+   "bytes": 8219,
+   "sha256": "7f6feba15b085407305adc4cde8d826f1e88320a163df7ec24c92366c9a0f400"
+  },
+  "RSI_PGI4_PREREGISTRATION.json": {
+   "bytes": 3751,
+   "sha256": "cac881ef21223dd3f9a33655061a2eac9f5132a7ceef8bdfd171790038f7cfd7"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 823,
+   "sha256": "11b8b910f825c93fb8a75b4f4eb5d037faf92f333ecf51a0eb6cc1bcd203cf97"
+  },
+  "verify_pgi4_offline.py": {
+   "bytes": 6590,
+   "sha256": "6191dee2e9654e1702132cc21cd8b4df2b76ca142867ea8b4a3fc66347c9dd48"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1891,
+   "sha256": "7b8f2ef66362c07e724b9317627a88dbab913edb48230bc2835456e51e9b420d"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 805,
+   "sha256": "2d3f12366693c0a16099da15164449c8a7419a6640d0ac562e2b73b753761899"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 3381,
+   "sha256": "e88623c441fc94d670a5f909c7d439d4c60fa66ab8319cc0a1e48088a2be0fa0"
+  }
+ },
+ "raw_results_sha256": "93da782f344d78fab41447b169344d200e676d272189a00e24789efa8ea2eff5",
+ "raw_results_bytes": 3651398
+}

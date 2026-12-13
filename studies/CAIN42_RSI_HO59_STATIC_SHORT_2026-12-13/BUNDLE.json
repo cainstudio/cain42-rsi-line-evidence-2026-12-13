@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-HO-59-STATIC-SHORT",
+ "directory": "CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13",
+ "commit": "af44a09ef",
+ "verdict": "STATIC_SHORT_DOMINATES",
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": false,
+  "H5": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 80.32,
+ "prereg_file": "RSI_HO59_PREREGISTRATION.json",
+ "prereg_sha256": "33c153c074dd4df1284183bdedf12ae0d359a35976b50807110f890715f4e159",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
+ },
+ "results_sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396",
+ "report": "RSI_HO59_REPORT.md",
+ "title": "RSI-HO-59B \u2014 the short-input advantage is length-specific, not battery volume; static short dominates the harvest",
+ "report_verdict_line": "**`STATIC_SHORT_DOMINATES`** (H1, H2, H3 all pass; H4 fails; H5 passes)",
+ "bundle_files": {
+  "RSI_HO59_REPORT.md": {
+   "bytes": 4965,
+   "sha256": "07d9af5e0130dc3ffdad57b0400821d7e85e7071909f2f2a21f09fb2b77e07cc"
+  },
+  "RSI_HO59_PREREGISTRATION.json": {
+   "bytes": 29329,
+   "sha256": "33c153c074dd4df1284183bdedf12ae0d359a35976b50807110f890715f4e159"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 591,
+   "sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
+  },
+  "verify_ho59_offline.py": {
+   "bytes": 6339,
+   "sha256": "613a4fd64b8851cbd3c960f30e1435533e85af137b3135463ea4347d3a4ac097"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 1609,
+   "sha256": "e219414545f27cde70b3c7a0d78dcd294586e53e9613f0b06f10e4ca071faa87"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 629,
+   "sha256": "bbcd343e332fc0d401803b2ea9be06da04ce0817abaf7d7a2d8003623f868904"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 2703,
+   "sha256": "1ceb5c3b79262333d04222ddcd9f8b5b69566c1e4a461f6001a35dd3e9703fae"
+  }
+ },
+ "raw_results_sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396",
+ "raw_results_bytes": 982551
+}

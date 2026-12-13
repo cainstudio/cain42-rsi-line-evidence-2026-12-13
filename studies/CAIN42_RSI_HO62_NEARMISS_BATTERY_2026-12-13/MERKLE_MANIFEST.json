@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T05:14:59Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 7,
+ "merkle_root": "57ec72a9fd48863f63dd83d2f619ec9edf215414074ce5673bd8a7963114fe6f",
+ "files": [
+  {
+   "path": "RSI_HO62_PREREGISTRATION.json",
+   "bytes": 11793,
+   "sha256": "076e9ef53c2725e719caa5177c9e383f7534cbd226c53a2ef2620353a9bf58e2"
+  },
+  {
+   "path": "RSI_HO62_PREREGISTRATION.tsq",
+   "bytes": 69,
+   "sha256": "72b8526585c1a5b0c491611279ca5174809d093e19b689f87abf3bf47c09ccd3"
+  },
+  {
+   "path": "RSI_HO62_PREREGISTRATION.tsr",
+   "bytes": 6635,
+   "sha256": "689d012c964c2c9548ba75d9cbc766384da376ceca36782f8f8dfe200d8d907a"
+  },
+  {
+   "path": "RSI_HO62_REPORT.md",
+   "bytes": 9403,
+   "sha256": "bedd001773fa9b6a1536fa1020fac231bd70bb851a597239fe71ee3a933c4e3a"
+  },
+  {
+   "path": "RSI_HO62_RESULTS.json",
+   "bytes": 1384837,
+   "sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 606,
+   "sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
+  },
+  {
+   "path": "verify_ho62_offline.py",
+   "bytes": 7185,
+   "sha256": "6bae2ffb367a1c70aa9ecc9d296e00aa0e0be86a5b75022c810ddbb6ba943faf"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+P_wrong {'BASE': 76, 'STATIC_SHORT': 15, 'ONLINE': 6, 'RAND_LONG': 29}; P_true BASE=0.5990, STATIC_SHORT=0.9062, ONLINE=0.9531, RAND_LONG=0.8385
+STATIC vs BASE   b=61 c=0 p=4.34e-19 rel=0.803
+ONLINE vs STATIC b=12 c=3 p=0.0176 rel=0.600
+ONLINE vs RAND   b=26 c=3 p=7.62e-06
+ops ratio 1.9231
+EXPLORATORY LEN_MATCHED P_wrong 12; ONLINE vs LEN_MATCHED b=8 c=2 p=0.0547; fallbacks 6
+flags {'GATE': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True} verdict SELECTION_ADDS_VALUE
+LFS3 VERIFIED

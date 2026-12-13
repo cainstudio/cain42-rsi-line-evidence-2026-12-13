@@ -1,0 +1,61 @@
+{
+ "study_id": "RSI-LFS-2-WITHIN-FAMILY",
+ "directory": "CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13",
+ "commit": "e9386aa4a",
+ "verdict": "PROTECTED_SELF_REPAIR_SUPPORTED",
+ "flags": {
+  "GATE": true,
+  "L1": true,
+  "L2": true,
+  "L3": true,
+  "L4": true
+ },
+ "external_replications": 0,
+ "wall_seconds": 137.27,
+ "prereg_file": "RSI_LFS2_PREREGISTRATION.json",
+ "prereg_sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576",
+ "prereg_sha_match": true,
+ "rfc3161": true,
+ "merkle_sealed": true,
+ "offline_verifier": {
+  "present": true,
+  "result": "PASS",
+  "log_sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
+ },
+ "results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+ "report": "RSI_LFS2_REPORT.md",
+ "title": "RSI-LFS-2 \u2014 online self-repair survives protected scoring, but a random short battery matches it",
+ "report_verdict_line": "**`PROTECTED_SELF_REPAIR_SUPPORTED`** (GATE \u2705 L1 \u2705 L2 \u2705 L3 \u2705 L4 \u2705) \u00b7 **`CONTENT_NOT_ESTABLISHED`**",
+ "bundle_files": {
+  "RSI_LFS2_REPORT.md": {
+   "bytes": 7464,
+   "sha256": "d368416f17fdf7ed18fbc1961b8df5be02ad1cf4d6449fbdf2cea235c44c1abf"
+  },
+  "RSI_LFS2_PREREGISTRATION.json": {
+   "bytes": 3498,
+   "sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576"
+  },
+  "VERIFY_LOG.txt": {
+   "bytes": 652,
+   "sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
+  },
+  "verify_lfs2_offline.py": {
+   "bytes": 7205,
+   "sha256": "cbd897872bc910e146f39d7059012c9aa3377ee90b90b6a1e9e1908b667e5a7c"
+  },
+  "MERKLE_MANIFEST.json": {
+   "bytes": 2067,
+   "sha256": "b1e4e98ff76e7dcc03722b26ff4d0c4b772d71927b154eff163197c5bd9b6621"
+  },
+  "SHA256SUMS.txt": {
+   "bytes": 920,
+   "sha256": "f1b0e3a3584b55df9a2acfa643b01e58858c4d0cfe30213265dbb58a5afd9600"
+  },
+  "RESULTS_SLIM.json": {
+   "bytes": 1569,
+   "sha256": "82b0d42de301b6e9a118813a93b21eb7b1de755a04b262850ed457462b1470d7"
+  }
+ },
+ "raw_results_sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc",
+ "raw_results_bytes": 135908
+}

@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.rsi_ho58.length_falsification.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-58-LENGTH-FALSIFICATION",
+ "prereg_sha256": "6357b37df25d90411ab68c12a71029edb02360ab36dc9ee09c09c6f5677e9b1a",
+ "rfc3161_verified": null,
+ "wall_seconds": 131.92,
+ "external_replications": 0,
+ "verdict": "LENGTH_EXPLAINS",
+ "flags": {
+  "GATE": true,
+  "R": true,
+  "F1": false,
+  "F2": false,
+  "G_FULL_F1": false
+ },
+ "stats": {
+  "THIN": {
+   "n_tasks": 384,
+   "wrong": {
+    "BASE": 92,
+    "EMPTY": 55,
+    "CARRY": 6,
+    "CARRY_LEN": 13,
+    "CARRY_SHORT": 2,
+    "CARRY_ALLSHORT": 2
+   },
+   "true": {
+    "BASE": 160,
+    "EMPTY": 184,
+    "CARRY": 209,
+    "CARRY_LEN": 203,
+    "CARRY_SHORT": 212,
+    "CARRY_ALLSHORT": 212
+   },
+   "carry_vs_empty": {
+    "b": 49,
+    "c": 0,
+    "p_one_sided": 1.7763568394002505e-15
+   },
+   "carry_vs_len": {
+    "b": 13,
+    "c": 6,
+    "p_one_sided": 0.08353424072265625
+   },
+   "carry_vs_short": {
+    "b": 1,
+    "c": 5,
+    "p_one_sided": 0.984375
+   },
+   "carry_vs_allshort": {
+    "b": 1,
+    "c": 5,
+    "p_one_sided": 0.984375
+   },
+   "rel_reduction": 0.8909090909090909,
+   "ops_ratio": 1.2141793479689555
+  },
+  "FULL": {
+   "n_tasks": 384,
+   "wrong": {
+    "BASE": 42,
+    "EMPTY": 36,
+    "CARRY": 6,
+    "CARRY_LEN": 11,
+    "CARRY_SHORT": 1,
+    "CARRY_ALLSHORT": 1
+   },
+   "true": {
+    "BASE": 187,
+    "EMPTY": 191,
+    "CARRY": 209,
+    "CARRY_LEN": 204,
+    "CARRY_SHORT": 212,
+    "CARRY_ALLSHORT": 212
+   },
+   "carry_vs_empty": {
+    "b": 30,
+    "c": 0,
+    "p_one_sided": 9.313225746154785e-10
+   },
+   "carry_vs_len": {
+    "b": 11,
+    "c": 6,
+    "p_one_sided": 0.1661529541015625
+   },
+   "carry_vs_short": {
+    "b": 0,
+    "c": 5,
+    "p_one_sided": 1.0
+   },
+   "carry_vs_allshort": {
+    "b": 0,
+    "c": 5,
+    "p_one_sided": 1.0
+   },
+   "rel_reduction": 0.8333333333333334,
+   "ops_ratio": 1.117707425615056
+  }
+ },
+ "omitted_fields": [
+  "carried",
+  "carried_sizes",
+  "execution",
+  "h_b_lengths",
+  "raw_rows"
+ ],
+ "raw_rows_omitted": true,
+ "raw_results_sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176",
+ "raw_results_bytes": 1018509
+}
