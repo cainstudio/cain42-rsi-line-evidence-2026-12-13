@@ -1,12 +1,12 @@
 {
  "schema": "cain42.rfc6962_merkle_manifest.v1",
- "generated_at": "2026-12-13T12:42:42Z",
+ "generated_at": "2026-12-13T12:44:18Z",
  "organization": "FIRME AI CORPORATION",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "study_dir": "publications/CAIN42_RSI_LINE_EVIDENCE_2026-12-13",
  "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
- "file_count": 373,
- "merkle_root": "4bda49a0906f292375e584a25686200f05d0c1d971a2ed68a3951c3ae6b0e2ce",
+ "file_count": 375,
+ "merkle_root": "1187cd2f221c06567c20598d6962e3d7e3949e2fa2cb3ed7b7c62e23971d3ebc",
  "files": [
   {
    "path": "BUNDLE_MANIFEST.json",
@@ -17,6 +17,16 @@
    "path": "CODE_PROVENANCE.json",
    "bytes": 23127,
    "sha256": "bad5cbd2db10a39ad0c89da196a5f8ebdc7d65e80719622712660e322167d31c"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "bytes": 2082,
+   "sha256": "4eed8c750cf1d2fd4da83ef1f2cebb180350e7ded2888bd27ced659ca756a367"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 11350,
+   "sha256": "b15632aca779f9504099de522a39c6f2140f5414a24be4991cd073a902472440"
   },
   {
    "path": "LIMITATIONS.md",
