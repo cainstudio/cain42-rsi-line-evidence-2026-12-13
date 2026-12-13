@@ -52,6 +52,30 @@
    "bytes": 805,
    "sha256": "20654a4c366337fbe4643ac0e733b2bb6dfa98662228f7bc4f8e469630c639d5"
   },
+  "RSI_PGI3_PREREGISTRATION.tsq": {
+   "bytes": 69,
+   "sha256": "496ff6c393d2fcc96002f04473d2e9f3bfda176177c6e6dbb9715de0f3153d50"
+  },
+  "RSI_PGI3_PREREGISTRATION.tsr": {
+   "bytes": 6635,
+   "sha256": "41b5e6bb0522401272c18e571af248358930a49244ae5000f7b28fe5da342dc4"
+  },
+  "PGI3_PILOT_NOT_SEALED.json": {
+   "bytes": 1468,
+   "sha256": "be9090d375951d8bf7c31004d86e4f41a692417207213359fc66a88af6700cb7"
+  },
+  "PGI3_TAMPER.json": {
+   "bytes": 211,
+   "sha256": "fdcb2a6add73c1c76fd56d6d0ce1e9327f5683fd188e8e1752e66417792a14ba"
+  },
+  "PUBLICATION_LOG.json": {
+   "bytes": 989,
+   "sha256": "7cbeed761ab79870bb26835dd306aaa290be7c919d4b89531098944ca0111a0f"
+  },
+  "RSI_PGI3_RESULTS.json": {
+   "bytes": 3168972,
+   "sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda"
+  },
   "RESULTS_SLIM.json": {
    "bytes": 3297,
    "sha256": "33d7a175fd9c73877d79ed1755ecd136d41f9abfbab5c538097a74d33e29290e"

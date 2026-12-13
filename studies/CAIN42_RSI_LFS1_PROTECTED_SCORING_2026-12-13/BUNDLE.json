@@ -51,6 +51,18 @@
    "bytes": 629,
    "sha256": "6222bee032805721033b1da031aa5f074df8c7515304662a793463e04cb0deb0"
   },
+  "RSI_LFS1_PREREGISTRATION.tsq": {
+   "bytes": 70,
+   "sha256": "109d1125ed7bb3f7b47f742e06043ff19fe830026d4562163ebdc53cb44bb762"
+  },
+  "RSI_LFS1_PREREGISTRATION.tsr": {
+   "bytes": 6636,
+   "sha256": "2856f06fccf63b102b81a03b383342d0b6efc783242bc81f1afcbf4bc4e726e2"
+  },
+  "RSI_LFS1_RESULTS.json": {
+   "bytes": 1204304,
+   "sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294"
+  },
   "RESULTS_SLIM.json": {
    "bytes": 642,
    "sha256": "f88dc4ead30c47641235d971d2cbf6f55ab5561cf174f5c7da02f84f1a7bf2f0"

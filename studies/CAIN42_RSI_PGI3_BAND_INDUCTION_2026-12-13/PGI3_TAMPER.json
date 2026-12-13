@@ -1,0 +1,14 @@
+{
+ "mutations": {
+  "m1": "REJECTED",
+  "m2": "REJECTED",
+  "m3": "REJECTED",
+  "m4": "REJECTED",
+  "m5": "REJECTED",
+  "m6": "REJECTED",
+  "m7": "REJECTED",
+  "m8": "REJECTED"
+ },
+ "rejected": 8,
+ "total": 8
+}

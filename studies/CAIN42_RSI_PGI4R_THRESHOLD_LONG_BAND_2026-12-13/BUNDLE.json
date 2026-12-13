@@ -23,12 +23,28 @@
    "sha256": "6191dee2e9654e1702132cc21cd8b4df2b76ca142867ea8b4a3fc66347c9dd48"
   },
   "MERKLE_MANIFEST.json": {
-   "bytes": 1891,
-   "sha256": "7b8f2ef66362c07e724b9317627a88dbab913edb48230bc2835456e51e9b420d"
+   "bytes": 1758,
+   "sha256": "f50c02d38ec65b46d8a7665007952cb50efee1cc4ecf4ae8f858d7a9e7d318d3"
   },
   "SHA256SUMS.txt": {
-   "bytes": 805,
-   "sha256": "2d3f12366693c0a16099da15164449c8a7419a6640d0ac562e2b73b753761899"
+   "bytes": 715,
+   "sha256": "7d07e1622501a6e0dc2a171f09729f2ca618f62409a6d897d6404b848d0a5688"
+  },
+  "RSI_PGI4_PREREGISTRATION.tsq": {
+   "bytes": 69,
+   "sha256": "b72e26e5603d3c00ac3ee8e23eab159c13cdd1630edbcdbbd464dcef86c3a6f1"
+  },
+  "RSI_PGI4_PREREGISTRATION.tsr": {
+   "bytes": 6635,
+   "sha256": "4d682a56e16538ee1fa7d8828d900a83f1957dc897a450259da30804bf493133"
+  },
+  "PUBLICATION_LOG.json": {
+   "bytes": 995,
+   "sha256": "f0451d5307dc3eeef14419e3989e3830825380a0a51586c4039a9900b2db3bd8"
+  },
+  "RSI_PGI4_RESULTS.json": {
+   "bytes": 3651398,
+   "sha256": "93da782f344d78fab41447b169344d200e676d272189a00e24789efa8ea2eff5"
   },
   "RESULTS_SLIM.json": {
    "bytes": 3381,

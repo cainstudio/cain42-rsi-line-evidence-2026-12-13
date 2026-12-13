@@ -1,10 +1,10 @@
 {
  "schema": "cain42.publication_log.v1",
- "generated_at": "2026-12-13T12:31:51Z",
+ "generated_at": "2026-12-13T12:42:42Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "directory": "publications/CAIN42_RSI_LINE_EVIDENCE_2026-12-13",
- "sealed_files": 118,
- "merkle_root": "b1ded6fb39de1ce46578091591ea152f2f71217163437043a5bd8bb55a823bcf",
+ "sealed_files": 373,
+ "merkle_root": "4bda49a0906f292375e584a25686200f05d0c1d971a2ed68a3951c3ae6b0e2ce",
  "signature_verified_locally": true,
  "code_hashes": {
   "cain/ho10_power/board_power.py": "a46390fca5665842862db21705f9bcee36425d62670bf2dcef292908a2737e2c",

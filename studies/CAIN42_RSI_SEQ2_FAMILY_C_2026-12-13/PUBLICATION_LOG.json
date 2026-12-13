@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-13T12:25:56Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "directory": "CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13",
+ "sealed_files": 8,
+ "merkle_root": "49ce00c783a557a0114163cbc003c4970d8263de8d034694530a5252a08a0493",
+ "signature_verified_locally": true,
+ "code_hashes": {
+  "cain/ho10_power/board_power.py": "a46390fca5665842862db21705f9bcee36425d62670bf2dcef292908a2737e2c",
+  "cain/ho10_power/phase_ho10_instrument_power.py": "0d910760fe9d913e8e40718af46d1197e1ef0d496a873cf013f72b12f0bd885a",
+  "cain/ho10_power/phase_ho11_holdout.py": "32c5de1ed46e7718e32c6ea4dc2d2f96f7db5665ed00267f4137cd76b369e5ea",
+  "cain/ho10_power/holdout_pool.py": "efa4cb243f9dc9caa88f6d04da1d2c9b3b825e0a75ba98834829367d373d25ba"
+ },
+ "external_replications": 0,
+ "external_review": "NOT OBTAINED",
+ "note": "Internal integrity only. No external replication. No AGI/RSI upgrade."
+}

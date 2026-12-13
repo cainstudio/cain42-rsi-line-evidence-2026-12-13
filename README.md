@@ -11,8 +11,9 @@ negative results are preserved alongside the positive ones.
 ## What this is
 
 - A frozen snapshot of **18 studies**, each with its preregistration, report,
-  zero-dependency verifier, verification log, Merkle manifest and a results file with `raw_rows`
-  removed (the raw file's SHA-256 and size are recorded).
+  zero-dependency verifier, verification log, Merkle manifest and
+  the **full raw results file**, so every bundled verifier runs in place.
+- An exact **code snapshot** (`cain/`) with `CODE_PROVENANCE.json`, so the experiments themselves can be re-run, not only verified.
 - Independently checkable: every bundled file has a SHA-256 in `BUNDLE_MANIFEST.json`; the package
   itself carries a Merkle manifest and a detached Ed25519 signature.
 - Chronological and honest: verdicts are stored exactly as the frozen decision rules computed them,

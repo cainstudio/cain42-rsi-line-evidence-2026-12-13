@@ -1,0 +1,615 @@
+{
+ "note": "NON-SEALED pilot; pilot seeds base 81000000; used only to fix DSB_CHEAP parameters before preregistration.",
+ "seeds": [
+  81006151,
+  81039838,
+  81019352,
+  81039344,
+  81022148,
+  81063121,
+  81029484,
+  81001640,
+  81078813,
+  81056581,
+  81022301,
+  81073113,
+  81014448,
+  81062166,
+  81008797,
+  81007999,
+  81018326,
+  81041650,
+  81077673,
+  81005319
+ ],
+ "grid": [
+  {
+   "params": {
+    "M": 2,
+    "CAP": 1600,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 14,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 57,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3033,
+    "CHEAP_CTRL": 3067,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.626,
+   "cheap_vs_ctrl": {
+    "b": 6,
+    "c": 6,
+    "p": 0.61279296875
+   },
+   "cheap_vs_short16": {
+    "b": 8,
+    "c": 6,
+    "p": 0.395263671875
+   },
+   "wall": 12.1
+  },
+  {
+   "params": {
+    "M": 2,
+    "CAP": 1600,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 13,
+    "CHEAP_CTRL": 15,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 58,
+    "CHEAP_CTRL": 58,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3120,
+    "CHEAP_CTRL": 3117,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.672,
+   "cheap_vs_ctrl": {
+    "b": 7,
+    "c": 5,
+    "p": 0.38720703125
+   },
+   "cheap_vs_short16": {
+    "b": 11,
+    "c": 8,
+    "p": 0.3238029479980469
+   },
+   "wall": 12.4
+  },
+  {
+   "params": {
+    "M": 2,
+    "CAP": 3200,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 13,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 58,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3906,
+    "CHEAP_CTRL": 3931,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.093,
+   "cheap_vs_ctrl": {
+    "b": 6,
+    "c": 5,
+    "p": 0.5
+   },
+   "cheap_vs_short16": {
+    "b": 8,
+    "c": 5,
+    "p": 0.29052734375
+   },
+   "wall": 23.1
+  },
+  {
+   "params": {
+    "M": 2,
+    "CAP": 3200,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 11,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 60,
+    "CHEAP_CTRL": 59,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 4023,
+    "CHEAP_CTRL": 4012,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.156,
+   "cheap_vs_ctrl": {
+    "b": 7,
+    "c": 4,
+    "p": 0.2744140625
+   },
+   "cheap_vs_short16": {
+    "b": 11,
+    "c": 6,
+    "p": 0.1661529541015625
+   },
+   "wall": 12.2
+  },
+  {
+   "params": {
+    "M": 4,
+    "CAP": 1600,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 11,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 59,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3266,
+    "CHEAP_CTRL": 3267,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.75,
+   "cheap_vs_ctrl": {
+    "b": 8,
+    "c": 5,
+    "p": 0.29052734375
+   },
+   "cheap_vs_short16": {
+    "b": 9,
+    "c": 4,
+    "p": 0.1334228515625
+   },
+   "wall": 16.3
+  },
+  {
+   "params": {
+    "M": 4,
+    "CAP": 1600,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 11,
+    "CHEAP_CTRL": 15,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 59,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3409,
+    "CHEAP_CTRL": 3389,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.827,
+   "cheap_vs_ctrl": {
+    "b": 8,
+    "c": 4,
+    "p": 0.19384765625
+   },
+   "cheap_vs_short16": {
+    "b": 11,
+    "c": 6,
+    "p": 0.1661529541015625
+   },
+   "wall": 23.8
+  },
+  {
+   "params": {
+    "M": 4,
+    "CAP": 3200,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 10,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 60,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 4391,
+    "CHEAP_CTRL": 4384,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.353,
+   "cheap_vs_ctrl": {
+    "b": 8,
+    "c": 4,
+    "p": 0.19384765625
+   },
+   "cheap_vs_short16": {
+    "b": 9,
+    "c": 3,
+    "p": 0.072998046875
+   },
+   "wall": 29.8
+  },
+  {
+   "params": {
+    "M": 4,
+    "CAP": 3200,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 8,
+    "CHEAP_CTRL": 15,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 62,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 4595,
+    "CHEAP_CTRL": 4544,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.462,
+   "cheap_vs_ctrl": {
+    "b": 9,
+    "c": 2,
+    "p": 0.03271484375
+   },
+   "cheap_vs_short16": {
+    "b": 11,
+    "c": 3,
+    "p": 0.0286865234375
+   },
+   "wall": 35.1
+  },
+  {
+   "params": {
+    "M": 8,
+    "CAP": 1600,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 10,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 59,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3447,
+    "CHEAP_CTRL": 3424,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.847,
+   "cheap_vs_ctrl": {
+    "b": 9,
+    "c": 5,
+    "p": 0.21197509765625
+   },
+   "cheap_vs_short16": {
+    "b": 9,
+    "c": 3,
+    "p": 0.072998046875
+   },
+   "wall": 14.5
+  },
+  {
+   "params": {
+    "M": 8,
+    "CAP": 1600,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 13,
+    "CHEAP_CTRL": 15,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 56,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 3645,
+    "CHEAP_CTRL": 3621,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 1.953,
+   "cheap_vs_ctrl": {
+    "b": 7,
+    "c": 5,
+    "p": 0.38720703125
+   },
+   "cheap_vs_short16": {
+    "b": 9,
+    "c": 6,
+    "p": 0.303619384765625
+   },
+   "wall": 13.1
+  },
+  {
+   "params": {
+    "M": 8,
+    "CAP": 3200,
+    "USUB": 48
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 9,
+    "CHEAP_CTRL": 14,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 60,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 4688,
+    "CHEAP_CTRL": 4655,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.512,
+   "cheap_vs_ctrl": {
+    "b": 9,
+    "c": 4,
+    "p": 0.1334228515625
+   },
+   "cheap_vs_short16": {
+    "b": 9,
+    "c": 2,
+    "p": 0.03271484375
+   },
+   "wall": 15.5
+  },
+  {
+   "params": {
+    "M": 8,
+    "CAP": 3200,
+    "USUB": 128
+   },
+   "wrong": {
+    "BASE": 37,
+    "SHORT16": 16,
+    "RAND16": 15,
+    "DSB_FULL": 9,
+    "DSB_CHEAP": 9,
+    "CHEAP_CTRL": 15,
+    "SHORT64": 6,
+    "ALLU128": 3
+   },
+   "true": {
+    "BASE": 44,
+    "SHORT16": 57,
+    "RAND16": 58,
+    "DSB_FULL": 62,
+    "DSB_CHEAP": 59,
+    "CHEAP_CTRL": 57,
+    "SHORT64": 62,
+    "ALLU128": 63
+   },
+   "total_ops": {
+    "BASE": 1549,
+    "SHORT16": 1866,
+    "RAND16": 1899,
+    "DSB_FULL": 6969,
+    "DSB_CHEAP": 4973,
+    "CHEAP_CTRL": 4907,
+    "SHORT64": 2054,
+    "ALLU128": 2209
+   },
+   "cost_ratio": 2.665,
+   "cheap_vs_ctrl": {
+    "b": 9,
+    "c": 3,
+    "p": 0.072998046875
+   },
+   "cheap_vs_short16": {
+    "b": 10,
+    "c": 3,
+    "p": 0.046142578125
+   },
+   "wall": 13.9
+  }
+ ]
+}

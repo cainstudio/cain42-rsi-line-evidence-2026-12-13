@@ -1,0 +1,1955 @@
+{
+ "schema": "cain42.rsi_lfs3.length_matched_control.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "label": "EXPLORATORY_POST_HOC_NOT_PREREGISTERED",
+ "parent_prereg_sha256": "e16266e5e9a19cecd19c5c2c0e42a5bab8c0a4702dd08ad476227f5111f025b3",
+ "question": "Is LFS-3's ONLINE advantage over STATIC_SHORT/RAND_LONG due to the harvest's selection, or only to its length mix?",
+ "volume_matched_exactly": true,
+ "length_fallback_items": 6,
+ "P_wrong": {
+  "BASE": 76,
+  "STATIC_SHORT": 15,
+  "ONLINE": 6,
+  "RAND_LONG": 29,
+  "LEN_MATCHED": 12
+ },
+ "online_vs_len_matched": {
+  "b": 8,
+  "c": 2,
+  "p_one_sided": 0.0546875
+ },
+ "len_matched_vs_static": {
+  "b": 7,
+  "c": 4,
+  "p_one_sided": 0.2744140625
+ },
+ "len_matched_vs_rand": {
+  "b": 24,
+  "c": 7,
+  "p_one_sided": 0.0016634464263916016
+ },
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "pos": 0,
+   "seed": 65012452,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 0,
+   "ops": 1883
+  },
+  {
+   "pos": 1,
+   "seed": 65012452,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 0,
+   "ops": 2634
+  },
+  {
+   "pos": 2,
+   "seed": 65012452,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 40,
+   "ops": 128
+  },
+  {
+   "pos": 3,
+   "seed": 65012452,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 40,
+   "ops": 315
+  },
+  {
+   "pos": 4,
+   "seed": 65012452,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 40,
+   "ops": 1696
+  },
+  {
+   "pos": 5,
+   "seed": 65012452,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 40,
+   "ops": 1410
+  },
+  {
+   "pos": 6,
+   "seed": 65040764,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 45,
+   "ops": 90
+  },
+  {
+   "pos": 7,
+   "seed": 65040764,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 45,
+   "ops": 637
+  },
+  {
+   "pos": 8,
+   "seed": 65040764,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 45,
+   "ops": 3997
+  },
+  {
+   "pos": 9,
+   "seed": 65040764,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 45,
+   "ops": 2917
+  },
+  {
+   "pos": 10,
+   "seed": 65040764,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 45,
+   "ops": 195
+  },
+  {
+   "pos": 11,
+   "seed": 65040764,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 45,
+   "ops": 2794
+  },
+  {
+   "pos": 12,
+   "seed": 65037197,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 50,
+   "ops": 4766
+  },
+  {
+   "pos": 13,
+   "seed": 65037197,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 50,
+   "ops": 6498
+  },
+  {
+   "pos": 14,
+   "seed": 65037197,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 6147
+  },
+  {
+   "pos": 15,
+   "seed": 65037197,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 2739
+  },
+  {
+   "pos": 16,
+   "seed": 65037197,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 3110
+  },
+  {
+   "pos": 17,
+   "seed": 65037197,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 479
+  },
+  {
+   "pos": 18,
+   "seed": 65032158,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 7569
+  },
+  {
+   "pos": 19,
+   "seed": 65032158,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 4509
+  },
+  {
+   "pos": 20,
+   "seed": 65032158,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 2809
+  },
+  {
+   "pos": 21,
+   "seed": 65032158,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 2301
+  },
+  {
+   "pos": 22,
+   "seed": 65032158,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 77,
+   "ops": 3901
+  },
+  {
+   "pos": 23,
+   "seed": 65032158,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 7400
+  },
+  {
+   "pos": 24,
+   "seed": 65066936,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 19530
+  },
+  {
+   "pos": 25,
+   "seed": 65066936,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 990
+  },
+  {
+   "pos": 26,
+   "seed": 65066936,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 13472
+  },
+  {
+   "pos": 27,
+   "seed": 65066936,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 13673
+  },
+  {
+   "pos": 28,
+   "seed": 65066936,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 11096
+  },
+  {
+   "pos": 29,
+   "seed": 65066936,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 4546
+  },
+  {
+   "pos": 30,
+   "seed": 65006250,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1240
+  },
+  {
+   "pos": 31,
+   "seed": 65006250,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 77,
+   "ops": 1341
+  },
+  {
+   "pos": 32,
+   "seed": 65006250,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 2714
+  },
+  {
+   "pos": 33,
+   "seed": 65006250,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1693
+  },
+  {
+   "pos": 34,
+   "seed": 65006250,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 2978
+  },
+  {
+   "pos": 35,
+   "seed": 65006250,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 105
+  },
+  {
+   "pos": 36,
+   "seed": 65029175,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 751
+  },
+  {
+   "pos": 37,
+   "seed": 65029175,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 11026
+  },
+  {
+   "pos": 38,
+   "seed": 65029175,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1634
+  },
+  {
+   "pos": 39,
+   "seed": 65029175,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 3492
+  },
+  {
+   "pos": 40,
+   "seed": 65029175,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 462
+  },
+  {
+   "pos": 41,
+   "seed": 65029175,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 18856
+  },
+  {
+   "pos": 42,
+   "seed": 65070927,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1499
+  },
+  {
+   "pos": 43,
+   "seed": 65070927,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1982
+  },
+  {
+   "pos": 44,
+   "seed": 65070927,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1755
+  },
+  {
+   "pos": 45,
+   "seed": 65070927,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 537
+  },
+  {
+   "pos": 46,
+   "seed": 65070927,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 852
+  },
+  {
+   "pos": 47,
+   "seed": 65070927,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 132
+  },
+  {
+   "pos": 48,
+   "seed": 65025986,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 1505
+  },
+  {
+   "pos": 49,
+   "seed": 65025986,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 851
+  },
+  {
+   "pos": 50,
+   "seed": 65025986,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 5435
+  },
+  {
+   "pos": 51,
+   "seed": 65025986,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 957
+  },
+  {
+   "pos": 52,
+   "seed": 65025986,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 228
+  },
+  {
+   "pos": 53,
+   "seed": 65025986,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 851
+  },
+  {
+   "pos": 54,
+   "seed": 65032409,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 77,
+   "ops": 5295
+  },
+  {
+   "pos": 55,
+   "seed": 65032409,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 77,
+   "ops": 4526
+  },
+  {
+   "pos": 56,
+   "seed": 65032409,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 82,
+   "ops": 2962
+  },
+  {
+   "pos": 57,
+   "seed": 65032409,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 2930
+  },
+  {
+   "pos": 58,
+   "seed": 65032409,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 129
+  },
+  {
+   "pos": 59,
+   "seed": 65032409,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 5570
+  },
+  {
+   "pos": 60,
+   "seed": 65076686,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 971
+  },
+  {
+   "pos": 61,
+   "seed": 65076686,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 2618
+  },
+  {
+   "pos": 62,
+   "seed": 65076686,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 1442
+  },
+  {
+   "pos": 63,
+   "seed": 65076686,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 6702
+  },
+  {
+   "pos": 64,
+   "seed": 65076686,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 1201
+  },
+  {
+   "pos": 65,
+   "seed": 65076686,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 204
+  },
+  {
+   "pos": 66,
+   "seed": 65026937,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 91,
+   "ops": 1137
+  },
+  {
+   "pos": 67,
+   "seed": 65026937,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 91,
+   "ops": 6540
+  },
+  {
+   "pos": 68,
+   "seed": 65026937,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 138
+  },
+  {
+   "pos": 69,
+   "seed": 65026937,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 567
+  },
+  {
+   "pos": 70,
+   "seed": 65026937,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 2147
+  },
+  {
+   "pos": 71,
+   "seed": 65026937,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 770
+  },
+  {
+   "pos": 72,
+   "seed": 65022449,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 2751
+  },
+  {
+   "pos": 73,
+   "seed": 65022449,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 276
+  },
+  {
+   "pos": 74,
+   "seed": 65022449,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 6113
+  },
+  {
+   "pos": 75,
+   "seed": 65022449,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 3888
+  },
+  {
+   "pos": 76,
+   "seed": 65022449,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 3550
+  },
+  {
+   "pos": 77,
+   "seed": 65022449,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 8977
+  },
+  {
+   "pos": 78,
+   "seed": 65012362,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 3329
+  },
+  {
+   "pos": 79,
+   "seed": 65012362,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1195
+  },
+  {
+   "pos": 80,
+   "seed": 65012362,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1440
+  },
+  {
+   "pos": 81,
+   "seed": 65012362,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 9187
+  },
+  {
+   "pos": 82,
+   "seed": 65012362,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 806
+  },
+  {
+   "pos": 83,
+   "seed": 65012362,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 760
+  },
+  {
+   "pos": 84,
+   "seed": 65084345,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 112,
+   "ops": 7983
+  },
+  {
+   "pos": 85,
+   "seed": 65084345,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 680
+  },
+  {
+   "pos": 86,
+   "seed": 65084345,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 2178
+  },
+  {
+   "pos": 87,
+   "seed": 65084345,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 2942
+  },
+  {
+   "pos": 88,
+   "seed": 65084345,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 9034
+  },
+  {
+   "pos": 89,
+   "seed": 65084345,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 609
+  },
+  {
+   "pos": 90,
+   "seed": 65004362,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 112,
+   "ops": 164
+  },
+  {
+   "pos": 91,
+   "seed": 65004362,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 13903
+  },
+  {
+   "pos": 92,
+   "seed": 65004362,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 807
+  },
+  {
+   "pos": 93,
+   "seed": 65004362,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 112,
+   "ops": 2198
+  },
+  {
+   "pos": 94,
+   "seed": 65004362,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 12932
+  },
+  {
+   "pos": 95,
+   "seed": 65004362,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 4217
+  },
+  {
+   "pos": 96,
+   "seed": 65038720,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 566
+  },
+  {
+   "pos": 97,
+   "seed": 65038720,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 163
+  },
+  {
+   "pos": 98,
+   "seed": 65038720,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 15441
+  },
+  {
+   "pos": 99,
+   "seed": 65038720,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1339
+  },
+  {
+   "pos": 100,
+   "seed": 65038720,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 5518
+  },
+  {
+   "pos": 101,
+   "seed": 65038720,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1335
+  },
+  {
+   "pos": 102,
+   "seed": 65019066,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 2492
+  },
+  {
+   "pos": 103,
+   "seed": 65019066,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 119
+  },
+  {
+   "pos": 104,
+   "seed": 65019066,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 12671
+  },
+  {
+   "pos": 105,
+   "seed": 65019066,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 5153
+  },
+  {
+   "pos": 106,
+   "seed": 65019066,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1312
+  },
+  {
+   "pos": 107,
+   "seed": 65019066,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 112,
+   "ops": 1819
+  },
+  {
+   "pos": 108,
+   "seed": 65008519,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 593
+  },
+  {
+   "pos": 109,
+   "seed": 65008519,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 204
+  },
+  {
+   "pos": 110,
+   "seed": 65008519,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5460
+  },
+  {
+   "pos": 111,
+   "seed": 65008519,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 6640
+  },
+  {
+   "pos": 112,
+   "seed": 65008519,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 6649
+  },
+  {
+   "pos": 113,
+   "seed": 65008519,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 4251
+  },
+  {
+   "pos": 114,
+   "seed": 65061470,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5771
+  },
+  {
+   "pos": 115,
+   "seed": 65061470,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1774
+  },
+  {
+   "pos": 116,
+   "seed": 65061470,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 136
+  },
+  {
+   "pos": 117,
+   "seed": 65061470,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1934
+  },
+  {
+   "pos": 118,
+   "seed": 65061470,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 15906
+  },
+  {
+   "pos": 119,
+   "seed": 65061470,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1567
+  },
+  {
+   "pos": 120,
+   "seed": 65021239,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1874
+  },
+  {
+   "pos": 121,
+   "seed": 65021239,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 341
+  },
+  {
+   "pos": 122,
+   "seed": 65021239,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 3612
+  },
+  {
+   "pos": 123,
+   "seed": 65021239,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 16177
+  },
+  {
+   "pos": 124,
+   "seed": 65021239,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 13781
+  },
+  {
+   "pos": 125,
+   "seed": 65021239,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 11232
+  },
+  {
+   "pos": 126,
+   "seed": 65003458,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 2680
+  },
+  {
+   "pos": 127,
+   "seed": 65003458,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 7989
+  },
+  {
+   "pos": 128,
+   "seed": 65003458,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 9569
+  },
+  {
+   "pos": 129,
+   "seed": 65003458,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 469
+  },
+  {
+   "pos": 130,
+   "seed": 65003458,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 135
+  },
+  {
+   "pos": 131,
+   "seed": 65003458,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 4619
+  },
+  {
+   "pos": 132,
+   "seed": 65038047,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 10096
+  },
+  {
+   "pos": 133,
+   "seed": 65038047,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 4505
+  },
+  {
+   "pos": 134,
+   "seed": 65038047,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 7336
+  },
+  {
+   "pos": 135,
+   "seed": 65038047,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 9399
+  },
+  {
+   "pos": 136,
+   "seed": 65038047,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 3743
+  },
+  {
+   "pos": 137,
+   "seed": 65038047,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5488
+  },
+  {
+   "pos": 138,
+   "seed": 65047450,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1706
+  },
+  {
+   "pos": 139,
+   "seed": 65047450,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1354
+  },
+  {
+   "pos": 140,
+   "seed": 65047450,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5478
+  },
+  {
+   "pos": 141,
+   "seed": 65047450,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 2458
+  },
+  {
+   "pos": 142,
+   "seed": 65047450,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5898
+  },
+  {
+   "pos": 143,
+   "seed": 65047450,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 8146
+  },
+  {
+   "pos": 144,
+   "seed": 65071169,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 5657
+  },
+  {
+   "pos": 145,
+   "seed": 65071169,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": false,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 16942
+  },
+  {
+   "pos": 146,
+   "seed": 65071169,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 8176
+  },
+  {
+   "pos": 147,
+   "seed": 65071169,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1184
+  },
+  {
+   "pos": 148,
+   "seed": 65071169,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 120,
+   "ops": 4764
+  },
+  {
+   "pos": 149,
+   "seed": 65071169,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 7525
+  },
+  {
+   "pos": 150,
+   "seed": 65079571,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 911
+  },
+  {
+   "pos": 151,
+   "seed": 65079571,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 970
+  },
+  {
+   "pos": 152,
+   "seed": 65079571,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 8919
+  },
+  {
+   "pos": 153,
+   "seed": 65079571,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 3742
+  },
+  {
+   "pos": 154,
+   "seed": 65079571,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 606
+  },
+  {
+   "pos": 155,
+   "seed": 65079571,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 7510
+  },
+  {
+   "pos": 156,
+   "seed": 65017740,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1644
+  },
+  {
+   "pos": 157,
+   "seed": 65017740,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 1555
+  },
+  {
+   "pos": 158,
+   "seed": 65017740,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": false,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 16938
+  },
+  {
+   "pos": 159,
+   "seed": 65017740,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 120,
+   "ops": 6026
+  },
+  {
+   "pos": 160,
+   "seed": 65017740,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": true,
+   "battery_size": 120,
+   "ops": 4596
+  },
+  {
+   "pos": 161,
+   "seed": 65017740,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 82325
+  },
+  {
+   "pos": 162,
+   "seed": 65009263,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 14773
+  },
+  {
+   "pos": 163,
+   "seed": 65009263,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 7336
+  },
+  {
+   "pos": 164,
+   "seed": 65009263,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 260
+  },
+  {
+   "pos": 165,
+   "seed": 65009263,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 503
+  },
+  {
+   "pos": 166,
+   "seed": 65009263,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 2786
+  },
+  {
+   "pos": 167,
+   "seed": 65009263,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 1026
+  },
+  {
+   "pos": 168,
+   "seed": 65035626,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 2704
+  },
+  {
+   "pos": 169,
+   "seed": 65035626,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": false,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 17976
+  },
+  {
+   "pos": 170,
+   "seed": 65035626,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 153
+  },
+  {
+   "pos": 171,
+   "seed": 65035626,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 5129
+  },
+  {
+   "pos": 172,
+   "seed": 65035626,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 5199
+  },
+  {
+   "pos": 173,
+   "seed": 65035626,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 6780
+  },
+  {
+   "pos": 174,
+   "seed": 65034938,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 131
+  },
+  {
+   "pos": 175,
+   "seed": 65034938,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 14151
+  },
+  {
+   "pos": 176,
+   "seed": 65034938,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 4913
+  },
+  {
+   "pos": 177,
+   "seed": 65034938,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 1830
+  },
+  {
+   "pos": 178,
+   "seed": 65034938,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 1287
+  },
+  {
+   "pos": 179,
+   "seed": 65034938,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 1791
+  },
+  {
+   "pos": 180,
+   "seed": 65003343,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 435
+  },
+  {
+   "pos": 181,
+   "seed": 65003343,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 3594
+  },
+  {
+   "pos": 182,
+   "seed": 65003343,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 1987
+  },
+  {
+   "pos": 183,
+   "seed": 65003343,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 3756
+  },
+  {
+   "pos": 184,
+   "seed": 65003343,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 175
+  },
+  {
+   "pos": 185,
+   "seed": 65003343,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 732
+  },
+  {
+   "pos": 186,
+   "seed": 65088522,
+   "idx": 0,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 4795
+  },
+  {
+   "pos": 187,
+   "seed": 65088522,
+   "idx": 1,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 2022
+  },
+  {
+   "pos": 188,
+   "seed": 65088522,
+   "idx": 2,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 10868
+  },
+  {
+   "pos": 189,
+   "seed": 65088522,
+   "idx": 3,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 130
+  },
+  {
+   "pos": 190,
+   "seed": 65088522,
+   "idx": 4,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 14865
+  },
+  {
+   "pos": 191,
+   "seed": 65088522,
+   "idx": 5,
+   "arm": "LEN_MATCHED",
+   "accepted": true,
+   "P_wrong": false,
+   "battery_size": 123,
+   "ops": 126
+  }
+ ]
+}

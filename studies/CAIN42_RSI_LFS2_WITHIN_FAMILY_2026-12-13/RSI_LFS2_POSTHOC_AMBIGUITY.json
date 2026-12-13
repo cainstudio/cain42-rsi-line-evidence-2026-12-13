@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.rsi_lfs2.posthoc_ambiguity.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "label": "POST_HOC_NOT_PREREGISTERED",
+ "parent_prereg_sha256": "d6a51b4908547d6b6149b678424963f929568d3b2dfa03a791297c0330b49576",
+ "question": "How much room is there for any battery-selection mechanism to beat mere short-input coverage on these families?",
+ "ambiguity": {
+  "A": {
+   "catalog_atoms": 2411,
+   "reducers": 11,
+   "tasks": [
+    63077829,
+    63084582,
+    63080794,
+    63050832,
+    63000988,
+    63066816
+   ],
+   "short_consistent": [
+    7,
+    8,
+    8,
+    17,
+    6,
+    16
+   ],
+   "short_and_P_consistent": [
+    7,
+    4,
+    8,
+    10,
+    3,
+    16
+   ],
+   "short_consistent_mean": 10.33
+  },
+  "B": {
+   "catalog_atoms": 1539,
+   "reducers": 11,
+   "tasks": [
+    63077829,
+    63084582,
+    63080794,
+    63050832,
+    63000988,
+    63066816
+   ],
+   "short_consistent": [
+    46,
+    2921,
+    2921,
+    11,
+    15,
+    4
+   ],
+   "short_and_P_consistent": [
+    1,
+    1,
+    706,
+    11,
+    0,
+    4
+   ],
+   "short_consistent_mean": 986.33
+  }
+ },
+ "residual_headroom": {
+  "n_tasks": 192,
+  "wrong_after_random_short_battery": 5,
+  "short_insufficient_prevalence": 0.026,
+  "max_tasks_any_selector_could_win": 5,
+  "note": "A program that passes a random 86-input short battery and still fails P is an error the short space cannot see; only an error of this kind can distinguish selection from coverage."
+ },
+ "external_replications": 0
+}

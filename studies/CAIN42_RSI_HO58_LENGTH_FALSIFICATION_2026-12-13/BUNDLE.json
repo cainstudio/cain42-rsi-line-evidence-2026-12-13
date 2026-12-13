@@ -51,6 +51,22 @@
    "bytes": 895,
    "sha256": "8c3809c05b61110ac4c49d8816156c8c4b4d4f5b3a750b373e109098ecd7d9e5"
   },
+  "RSI_HO58_PREREGISTRATION.tsq": {
+   "bytes": 69,
+   "sha256": "f6a4f74e440d8caca4870b83c73ffe4eaacf41f6977afcb44d4fd25b7395d031"
+  },
+  "RSI_HO58_PREREGISTRATION.tsr": {
+   "bytes": 6636,
+   "sha256": "38a18cc76e47f0d96cc00444c4d17fdf3953d236736ae8157096510f8e86967e"
+  },
+  "PUBLICATION_LOG.json": {
+   "bytes": 996,
+   "sha256": "648f3f86cc1565050f7596e78d93f4f42150a9ce48bdb25266e438e0dd59e6eb"
+  },
+  "RSI_HO58_RESULTS.json": {
+   "bytes": 1018509,
+   "sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176"
+  },
   "RESULTS_SLIM.json": {
    "bytes": 2283,
    "sha256": "4de51681180b35f98a2d0d175ef548775788e59b85bc9fc8c209a21671c88d17"

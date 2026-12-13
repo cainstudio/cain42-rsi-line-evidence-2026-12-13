@@ -51,6 +51,30 @@
    "bytes": 920,
    "sha256": "f1b0e3a3584b55df9a2acfa643b01e58858c4d0cfe30213265dbb58a5afd9600"
   },
+  "RSI_LFS2_PREREGISTRATION.tsq": {
+   "bytes": 69,
+   "sha256": "73863aad3f82d90461c9619590bac5c6805538f41aa0d68b6a6d80099dbec20b"
+  },
+  "RSI_LFS2_PREREGISTRATION.tsr": {
+   "bytes": 6636,
+   "sha256": "c6788975ea5bfa9db932f0e8a7bc1a9bdec4c4ae4cd4bf6031a661d0f732d3c8"
+  },
+  "PUBLICATION_LOG.json": {
+   "bytes": 989,
+   "sha256": "516893bc25cdc5c540e965038529be8bbc12ae024cc4fd693fc61c423ab93d04"
+  },
+  "RSI_LFS2_EXPLORATORY_SHORT_CONTROL.json": {
+   "bytes": 36407,
+   "sha256": "d0d390d50806e02f9106be9785eb6a7cf8c410617f1c5195b3da5f070d2c3abf"
+  },
+  "RSI_LFS2_POSTHOC_AMBIGUITY.json": {
+   "bytes": 1572,
+   "sha256": "b83a8965f955c7a46261bc41b9f629b7b89221d331d275a8eb75bd70b82a458e"
+  },
+  "RSI_LFS2_RESULTS.json": {
+   "bytes": 135908,
+   "sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc"
+  },
   "RESULTS_SLIM.json": {
    "bytes": 1569,
    "sha256": "82b0d42de301b6e9a118813a93b21eb7b1de755a04b262850ed457462b1470d7"
