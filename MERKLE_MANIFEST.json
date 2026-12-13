@@ -1,12 +1,12 @@
 {
  "schema": "cain42.rfc6962_merkle_manifest.v1",
- "generated_at": "2026-12-13T12:44:18Z",
+ "generated_at": "2026-12-13T12:45:25Z",
  "organization": "FIRME AI CORPORATION",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "study_dir": "publications/CAIN42_RSI_LINE_EVIDENCE_2026-12-13",
  "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
- "file_count": 375,
- "merkle_root": "1187cd2f221c06567c20598d6962e3d7e3949e2fa2cb3ed7b7c62e23971d3ebc",
+ "file_count": 428,
+ "merkle_root": "2151afd552f83940bde5258f6e3262204ee0050bd50998989c6798111a9e7fa2",
  "files": [
   {
    "path": "BUNDLE_MANIFEST.json",
@@ -554,6 +554,16 @@
    "sha256": "21c9efdb0e3e363137d700ef546a56796e98580df244806edc70e9a72c02a263"
   },
   {
+   "path": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1754,
+   "sha256": "9adfe25d2b848e2c2b656070ec6a4bdda6583a839460b57ab24f64524b08ecdf"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 993,
+   "sha256": "e7572c120ceb17b785438298627ed7f7d4c1cab1278c2a7d14ee2cc630a960f4"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/RESULTS_SLIM.json",
    "bytes": 2774,
    "sha256": "a17958b954a418764fb4293e9e8afeeaf794142b36610468fde8373ba6ac6417"
@@ -584,6 +594,11 @@
    "sha256": "519f85cc9608d6dcb1c2de938811ea7fe9a82b5c8cf10fa62e715c53e5460822"
   },
   {
+   "path": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/SHA256SUMS.txt",
+   "bytes": 714,
+   "sha256": "a284c68b1e1bfaab9ca69d5ec80a1f3a7ff5476b3995573f6f9d7342c3e9d7d8"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO57_HEADROOM_CARRYOVER_2026-12-13/VERIFY_LOG.txt",
    "bytes": 392,
    "sha256": "3c7dcd618316132c06dc4b86b29ac34a07b15a77e441b3184c0da2b1794a1ace"
@@ -597,6 +612,16 @@
    "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/BUNDLE.json",
    "bytes": 2651,
    "sha256": "6d08a513a8503c1f3ee036f8ece378edbd755d33f6711c5d4ac6dcabf0a05815"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 2049,
+   "sha256": "3407ac1baae12f9b6492298fd4284070d678092b240b4a00e5698f5a1c258236"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 996,
+   "sha256": "648f3f86cc1565050f7596e78d93f4f42150a9ce48bdb25266e438e0dd59e6eb"
   },
   {
    "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/RESULTS_SLIM.json",
@@ -629,6 +654,11 @@
    "sha256": "35bfab75d231420d8f4b029ab78aac12e010c3048854a1618c382be9cb7e0176"
   },
   {
+   "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/SHA256SUMS.txt",
+   "bytes": 895,
+   "sha256": "8c3809c05b61110ac4c49d8816156c8c4b4d4f5b3a750b373e109098ecd7d9e5"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO58_LENGTH_FALSIFICATION_2026-12-13/VERIFY_LOG.txt",
    "bytes": 696,
    "sha256": "95d05e81930e223a7e0835807368f7300dfa01d59dc08d95d5e483202b771920"
@@ -642,6 +672,16 @@
    "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/BUNDLE.json",
    "bytes": 2610,
    "sha256": "f85cee3732ea40d0b06f958d43ee672db5c3248f96d4feabc62d948ca4975cff"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1614,
+   "sha256": "1ae13b83fe38ae95ca82760a607c3ca2d53f58533d3dc8e1e618738fe7ddaf1e"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 993,
+   "sha256": "ecc4e4d5242c517f68b2ace77ab7830d03f3eeee9af07203bbd70c468e0e1a2d"
   },
   {
    "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/RESULTS_SLIM.json",
@@ -674,6 +714,11 @@
    "sha256": "7b80a0ce9ea4ed85b67f77e8ca306bf069dc15fec1f6497229b96eadbc253fb8"
   },
   {
+   "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "3de4d53f48c79c78aa9ee84372d1c5b1a6706adcf2f4f8e0e504b3bf6121f009"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO59_LEARNING_VS_DESIGN_2026-12-13/VERIFY_LOG.txt",
    "bytes": 624,
    "sha256": "c92d4337af0b9219ed0ef047725ee7ff1b71925ad0a4fdf532bbf9a7aa022316"
@@ -687,6 +732,16 @@
    "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/BUNDLE.json",
    "bytes": 2597,
    "sha256": "94bda6b09444f7d4ea7dd8af88f4174c281493d14ca8598193153f715665e1e9"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1609,
+   "sha256": "e219414545f27cde70b3c7a0d78dcd294586e53e9613f0b06f10e4ca071faa87"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 987,
+   "sha256": "0c50da78e925e43da3399ac00f6ffe27cffe20d4f87ea5f3af8e6adc6714e0dd"
   },
   {
    "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/RESULTS_SLIM.json",
@@ -719,6 +774,11 @@
    "sha256": "076db83d03c7488e4823001d7d3845fd15ed3ed7495c38e4c09b377ccfdf4396"
   },
   {
+   "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "bbcd343e332fc0d401803b2ea9be06da04ce0817abaf7d7a2d8003623f868904"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO59_STATIC_SHORT_2026-12-13/VERIFY_LOG.txt",
    "bytes": 591,
    "sha256": "bb2c589def7f6ac405454fcc61814fa081916ce4c46b280edfdc863f02d62355"
@@ -732,6 +792,16 @@
    "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/BUNDLE.json",
    "bytes": 2746,
    "sha256": "23505e9654001e0736586e3403b3b36d93e0a5e0b48c54e7dd19af97c1251bf9"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1616,
+   "sha256": "64e5128a40084495790d15fd797d8276388751e32afed6eee8ad7521ef1413eb"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 992,
+   "sha256": "ee39d4e36d789949774c1b0c87af4b80e6439680cbcbde63f75b1b54ecffb6cb"
   },
   {
    "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/RESULTS_SLIM.json",
@@ -764,6 +834,11 @@
    "sha256": "f5545f35b8aac3168897e93b1df2e6377db41c8fe4b2edb18a2203142867308d"
   },
   {
+   "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "00eabfe096ad066c083b89cef7be700b76656f37d59ee0c548f12ee782b17c46"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO60_DISJOINT_COVERAGE_2026-12-13/VERIFY_LOG.txt",
    "bytes": 903,
    "sha256": "8bfaf03c3ccfc048d6cf41c1be284837c6f07de5dcdf3d653abb947f8cb5fffe"
@@ -782,6 +857,16 @@
    "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/HO61_COMPUTE_CONTROL.json",
    "bytes": 121573,
    "sha256": "d2bc9dfe71c43947bd97087f5a2db381d6cb77b6737cdf619bd109adf0cb4926"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 2067,
+   "sha256": "54bf1c172865fc89f0905e18545114b8041953c7ee415d413a7ea147036344ac"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 994,
+   "sha256": "79bd8c5d99fa4768675d7a18e6b05a2605a68acdbb6c23ab330b10de0171fcc7"
   },
   {
    "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/RESULTS_SLIM.json",
@@ -814,6 +899,11 @@
    "sha256": "251630c6a36945d2fd54660fd64b551335830f6ffb9b194212f7e03728cb46b8"
   },
   {
+   "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/SHA256SUMS.txt",
+   "bytes": 914,
+   "sha256": "817a6d3afe00fb20267decaabe8cbd30749bd037488c1c2b3643ec2f9c3530e3"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO61_DISJOINT_DISCOVERY_2026-12-13/VERIFY_LOG.txt",
    "bytes": 441,
    "sha256": "dae4245a68ca2279d7e6e7f791ea7911efb5cdde06fe4e2fe0992172c4ffbe51"
@@ -827,6 +917,16 @@
    "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/BUNDLE.json",
    "bytes": 2661,
    "sha256": "54c92afd45d416f36bb183c87a9347328ea03de8306e026b2dba5ab68e336526"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1614,
+   "sha256": "b176255cb492966f8efa6d483a3b8f3268dae76fd4f858df09426b4575644502"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 991,
+   "sha256": "59e8dee51716afdffaf7fbc60657c89603e2907b97296f604843714b4001e54c"
   },
   {
    "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/RESULTS_SLIM.json",
@@ -859,6 +959,11 @@
    "sha256": "eb69960a1b1a0e9a4d879deb663a6aaa393aaf1b48f9bc798e1ca8b847e782a6"
   },
   {
+   "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "1aef0c6f9f7ce3f33db2b3f0c099ebb3f68e07d9b0ab2b9f1ca68840e5ce8acc"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO62_NEARMISS_BATTERY_2026-12-13/VERIFY_LOG.txt",
    "bytes": 606,
    "sha256": "8c3423b8b29e744a5d39de412691b6fc576cb6defe924ec939508f79732a0d4b"
@@ -877,6 +982,16 @@
    "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/HO63_PILOT_NOT_SEALED.json",
    "bytes": 10044,
    "sha256": "fe1e2bce2bcd3dadc895c7faab85d76f8d8c551eaf80800b68d68bd53fb4f544"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1761,
+   "sha256": "c94f96bbc44373c22a1a6941f04f40a3d2639295b2370725dc5c85ed050d2e0e"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 990,
+   "sha256": "071e68c78c30776899ed6467e8ea72ec19c17b379016f021d4fe1ef0a26d73ed"
   },
   {
    "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/RESULTS_SLIM.json",
@@ -909,6 +1024,11 @@
    "sha256": "ee802c470e1e9465b7bffa83afcb16cbd0765bcc1b5695fdf0bad56767cc3d5b"
   },
   {
+   "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/SHA256SUMS.txt",
+   "bytes": 722,
+   "sha256": "65060e32ebb4bfba138fff0f48477b43f3b437d55bdea77b1889851865f6d3b8"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO63_CHEAP_DISCOVERY_2026-12-13/VERIFY_LOG.txt",
    "bytes": 422,
    "sha256": "18f152842c1898b0d3e74a86b26b359fee81ac8756b4e6a95cf91f5b14fdce08"
@@ -922,6 +1042,16 @@
    "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/BUNDLE.json",
    "bytes": 2596,
    "sha256": "538926158369020c29dc3353ca54c4bafeb23b7ff8e193b1b3172877620c9594"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1747,
+   "sha256": "7aa2203064d8ba2674fc01b5e7d65b790e0b59d5b4be764f4b0899ab14781a38"
+  },
+  {
+   "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 990,
+   "sha256": "757801f31f62d8a7020811933c56c02c73f9beb78a3db31660d09a13f714357e"
   },
   {
    "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/RESULTS_SLIM.json",
@@ -954,6 +1084,11 @@
    "sha256": "4280dbfec93dc3655889c690bf838462fda5be16138458e77f8b1d2b479e892f"
   },
   {
+   "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/SHA256SUMS.txt",
+   "bytes": 707,
+   "sha256": "55b484a452ed7903e8f6bc8be08bbd957a4002d14a94da4decc4d5792df00414"
+  },
+  {
    "path": "studies/CAIN42_RSI_HO65_INDEPENDENT_SEQ_2026-12-13/VERIFY_LOG.txt",
    "bytes": 834,
    "sha256": "9cd9bc0fdab03fd1b9c6d7164600a664aacb308807a87d166831eaa966482e75"
@@ -967,6 +1102,11 @@
    "path": "studies/CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13/BUNDLE.json",
    "bytes": 2549,
    "sha256": "31ecc0c76644aaa1adb873692cccf612f8262b4af2a1303ab2f90ce9652d3980"
+  },
+  {
+   "path": "studies/CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 899,
+   "sha256": "f7aa170c18e1a59e1281aac913a0150727b743eae4017fb473314de5695f71ea"
   },
   {
    "path": "studies/CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13/RESULTS_SLIM.json",
@@ -999,6 +1139,11 @@
    "sha256": "ec9dee9327950d1132b1b19079ba41b1e56dbf45f09738daef8a99be01cdf294"
   },
   {
+   "path": "studies/CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "6222bee032805721033b1da031aa5f074df8c7515304662a793463e04cb0deb0"
+  },
+  {
    "path": "studies/CAIN42_RSI_LFS1_PROTECTED_SCORING_2026-12-13/VERIFY_LOG.txt",
    "bytes": 2048,
    "sha256": "188d39cdb8da71c9b5314f212a1d0ea3cac906cff3d0a3029d787b6fafbc31c5"
@@ -1012,6 +1157,16 @@
    "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/BUNDLE.json",
    "bytes": 2942,
    "sha256": "d4b2b5ddb940a5275fd5bebe781f2f353fb3f1553b0593a5a86f0bcdf2d53e86"
+  },
+  {
+   "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 2067,
+   "sha256": "b1e4e98ff76e7dcc03722b26ff4d0c4b772d71927b154eff163197c5bd9b6621"
+  },
+  {
+   "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 989,
+   "sha256": "516893bc25cdc5c540e965038529be8bbc12ae024cc4fd693fc61c423ab93d04"
   },
   {
    "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/RESULTS_SLIM.json",
@@ -1054,6 +1209,11 @@
    "sha256": "f008c6a2d573fbc1d62f0505951be46dc5a61225313defa63bb65becc0ccbddc"
   },
   {
+   "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/SHA256SUMS.txt",
+   "bytes": 920,
+   "sha256": "f1b0e3a3584b55df9a2acfa643b01e58858c4d0cfe30213265dbb58a5afd9600"
+  },
+  {
    "path": "studies/CAIN42_RSI_LFS2_WITHIN_FAMILY_2026-12-13/VERIFY_LOG.txt",
    "bytes": 652,
    "sha256": "90e9996a50e29ede0c3d1a720d5e58bfa6bc168fa1e8f45934ed78eefcb84e48"
@@ -1067,6 +1227,16 @@
    "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/BUNDLE.json",
    "bytes": 2846,
    "sha256": "d4b26810e4d804648b1fe3fc7b418d853028d439e7c84147efbf835e353932af"
+  },
+  {
+   "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1774,
+   "sha256": "729487e40f319fe344a4618c32100ea4b94298e20eab31666fca8a22c3ed407b"
+  },
+  {
+   "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 990,
+   "sha256": "cf4f0130df41de45409110bd5abe7e65556e843005816039d5302ad371858872"
   },
   {
    "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/RESULTS_SLIM.json",
@@ -1104,6 +1274,11 @@
    "sha256": "be0c73f9e9fc0a1e72e7260a1c2608a8c1567110e60eab5a3726d33f781cedb6"
   },
   {
+   "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/SHA256SUMS.txt",
+   "bytes": 736,
+   "sha256": "46469b406d688b3d3ddfa4e2520b46c7b279fa985471f478f55dab918f23942b"
+  },
+  {
    "path": "studies/CAIN42_RSI_LFS3_WEAK_VISIBILITY_2026-12-13/VERIFY_LOG.txt",
    "bytes": 491,
    "sha256": "c664cea93b526a14eaabc4e3f660a635300ff419bf93dad25d43b3c8875a7a15"
@@ -1117,6 +1292,16 @@
    "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/BUNDLE.json",
    "bytes": 2637,
    "sha256": "788f4385e3d739c81508d661b67b35e4b4923920cddcc7f48a53eee0f8594690"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1612,
+   "sha256": "a46875b869ae12766d42bb15680e7426fc71366f3b27f0a62ee543979dbf7672"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 990,
+   "sha256": "fa78772eecbb00a1f6ea54f18d644c053f647a3b577eaee54aaf1e0a7808a7a1"
   },
   {
    "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/RESULTS_SLIM.json",
@@ -1149,6 +1334,11 @@
    "sha256": "e9fbbc32954a8f76a370d4f8eebc5b227d43cc2967bf85474efba6a164c73aed"
   },
   {
+   "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "16fa161164f5e16815cb60728ea1d841da2756f8023f1980c8d4b02173265b58"
+  },
+  {
    "path": "studies/CAIN42_RSI_PGI1_PRIOR_INDUCTION_2026-12-13/VERIFY_LOG.txt",
    "bytes": 641,
    "sha256": "cfac6d5fbf0e680d9e3bf3793472908e203c593b060fbb1765a825e05dd0416e"
@@ -1162,6 +1352,16 @@
    "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/BUNDLE.json",
    "bytes": 2683,
    "sha256": "534839d0c4e41bdfe07df45b052da8153a9a69ab2631204eb97589cb79b532db"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1613,
+   "sha256": "21432d9683581cbf793dd961007f3921b72c65efb7d43111ff6b2e5cee0f2e29"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 991,
+   "sha256": "0afc79e60f3c80a21fad424cdb41e3fec4bd711ade1505610d453c2c20558dab"
   },
   {
    "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/RESULTS_SLIM.json",
@@ -1194,6 +1394,11 @@
    "sha256": "8582cefe62bcdb6f0e7d8de315d4cc59c4570a80efb2be5c9f32322ddd393b9a"
   },
   {
+   "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "a3a9cb58dbfa3229a1d2178e84b6e78cc1c186c2de63101684b490e6e6805f8c"
+  },
+  {
    "path": "studies/CAIN42_RSI_PGI2_ROBUST_INDUCTION_2026-12-13/VERIFY_LOG.txt",
    "bytes": 665,
    "sha256": "bd0b0aa1db38627f7a7c77cedd947820354f247c9fba92a9af0f8934b00b3616"
@@ -1209,6 +1414,11 @@
    "sha256": "1517231d03e8c93f03a8469c53bda15f6a3726784aee10649febbc618dc325f0"
   },
   {
+   "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1896,
+   "sha256": "fe5abb5bcccecd1746cbeeaffc289e595a55b8dd0c815e2d95e1690451e16af5"
+  },
+  {
    "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/PGI3_PILOT_NOT_SEALED.json",
    "bytes": 1468,
    "sha256": "be9090d375951d8bf7c31004d86e4f41a692417207213359fc66a88af6700cb7"
@@ -1217,6 +1427,11 @@
    "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/PGI3_TAMPER.json",
    "bytes": 211,
    "sha256": "fdcb2a6add73c1c76fd56d6d0ce1e9327f5683fd188e8e1752e66417792a14ba"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 989,
+   "sha256": "7cbeed761ab79870bb26835dd306aaa290be7c919d4b89531098944ca0111a0f"
   },
   {
    "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/RESULTS_SLIM.json",
@@ -1249,6 +1464,11 @@
    "sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda"
   },
   {
+   "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/SHA256SUMS.txt",
+   "bytes": 805,
+   "sha256": "20654a4c366337fbe4643ac0e733b2bb6dfa98662228f7bc4f8e469630c639d5"
+  },
+  {
    "path": "studies/CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/VERIFY_LOG.txt",
    "bytes": 685,
    "sha256": "852c6b3ac5441891ffd1ffb0a536bdb94406cda3baaa473e0aa2869c2851ade2"
@@ -1262,6 +1482,16 @@
    "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/BUNDLE.json",
    "bytes": 2017,
    "sha256": "7a0a1cf3e9cb7b330abf5ad024cdd722bcaffbc30cf78e9d6f5f78f261a06e13"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1758,
+   "sha256": "f50c02d38ec65b46d8a7665007952cb50efee1cc4ecf4ae8f858d7a9e7d318d3"
+  },
+  {
+   "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 995,
+   "sha256": "f0451d5307dc3eeef14419e3989e3830825380a0a51586c4039a9900b2db3bd8"
   },
   {
    "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/RESULTS_SLIM.json",
@@ -1294,6 +1524,11 @@
    "sha256": "93da782f344d78fab41447b169344d200e676d272189a00e24789efa8ea2eff5"
   },
   {
+   "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/SHA256SUMS.txt",
+   "bytes": 715,
+   "sha256": "7d07e1622501a6e0dc2a171f09729f2ca618f62409a6d897d6404b848d0a5688"
+  },
+  {
    "path": "studies/CAIN42_RSI_PGI4R_THRESHOLD_LONG_BAND_2026-12-13/VERIFY_LOG.txt",
    "bytes": 823,
    "sha256": "11b8b910f825c93fb8a75b4f4eb5d037faf92f333ecf51a0eb6cc1bcd203cf97"
@@ -1307,6 +1542,16 @@
    "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/BUNDLE.json",
    "bytes": 2555,
    "sha256": "ff3125acf247369ad4607af0b37bf791e87f2dcf1383e131d4543e0d2c94c0b2"
+  },
+  {
+   "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1757,
+   "sha256": "60c9200726a3b652ea914d37896dc4b97cefdefad4118423d5edd59c401ed835"
+  },
+  {
+   "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 983,
+   "sha256": "ae4f855b6d23192b8b15f6fd3c5c1b119d3563e2bf4d65d8eff7edc9862a32c1"
   },
   {
    "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/RESULTS_SLIM.json",
@@ -1339,6 +1584,11 @@
    "sha256": "90ceb8c92396110788b82c8ef7d3af5fda5cca902b4390823d98ea82e0b54ad5"
   },
   {
+   "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/SHA256SUMS.txt",
+   "bytes": 726,
+   "sha256": "6ebac01877016aec794bee146878a7453478f08caaaea5b465bb12e3a11bb269"
+  },
+  {
    "path": "studies/CAIN42_RSI_SEQ2_FAMILY_C_2026-12-13/VERIFY_LOG.txt",
    "bytes": 627,
    "sha256": "99c66dede8890e0684f1ec41ac96115c4bd9323fdc811ee3b18c3247e071e4d1"
@@ -1352,6 +1602,16 @@
    "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/BUNDLE.json",
    "bytes": 2631,
    "sha256": "9a3fa14d02b426a69d0b8754015e116d96c7d8b9ca357a8f78b9922e38679ce8"
+  },
+  {
+   "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/MERKLE_MANIFEST.json",
+   "bytes": 1613,
+   "sha256": "7d17a5c7b638c08ccdcb14d8ae6f4a422ab555f878b7418709d5bf964d901cb0"
+  },
+  {
+   "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/PUBLICATION_LOG.json",
+   "bytes": 992,
+   "sha256": "6e99015b1d0c1f5db7ab3d30e5287e6b44a72c6e1f24e01221bd68c8d845765e"
   },
   {
    "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/RESULTS_SLIM.json",
@@ -1382,6 +1642,11 @@
    "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/RSI_SEQ3_RESULTS.json",
    "bytes": 150525,
    "sha256": "19d735ec3c03dd125106d56cd7cd6739fc8e669a7a76c9bee8c293e4111b654c"
+  },
+  {
+   "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/SHA256SUMS.txt",
+   "bytes": 629,
+   "sha256": "ed691f33533c5c03156b800b09a2f8dfa06c6f394c7ffa3306ee39b819631d34"
   },
   {
    "path": "studies/CAIN42_RSI_SEQ3_REPLAY_VALIDATION_2026-12-13/VERIFY_LOG.txt",
